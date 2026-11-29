@@ -799,7 +799,26 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_182345537_3768787/ss_20261129_182345537_3768787.mp4",
    "hls916": null
+  },
+  {
+   "id": 50638931,
+   "headline": "Why fantasy managers can depend on Jonathan Taylor despite Colts' offensive struggles",
+   "published": "2026-11-29T23:24:24Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 53,
+   "athletes": [
+    {
+     "id": "4242335",
+     "name": "Jonathan Taylor"
+    }
+   ],
+   "teams": [
+    "IND"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_182424940_3768789/ss_20261129_182424940_3768789.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-11-29T23:35:39.966Z"
+ "updated": "2026-11-29T23:39:58.253Z"
 }
