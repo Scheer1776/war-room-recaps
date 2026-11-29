@@ -818,7 +818,49 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_182424940_3768789/ss_20261129_182424940_3768789.mp4",
    "hls916": null
+  },
+  {
+   "id": 50639103,
+   "headline": "Falcons' equipment staff gift Kirk Cousins pound cake",
+   "published": "2026-11-29T23:36:27Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 43,
+   "athletes": [
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_183628462_3768826/ss_20261129_183628462_3768826.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50639032,
+   "headline": "Live on CBS: Rhamondre Stevenson scores his fourth TD for Patriots",
+   "published": "2026-11-29T23:33:03Z",
+   "gameId": "401873093",
+   "playIds": [
+    "4018730933123"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "4569173",
+     "name": "Rhamondre Stevenson"
+    }
+   ],
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/acea316f-3dfd-4427-beae-8c137e9ff95c/acea316f-3dfd-4427-beae-8c137e9ff95c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/acea316f-3dfd-4427-beae-8c137e9ff95c/acea316f-3dfd-4427-beae-8c137e9ff95c/playlist.m3u8"
   }
  ],
- "updated": "2026-11-29T23:39:58.253Z"
+ "updated": "2026-11-29T23:42:15.487Z"
 }
