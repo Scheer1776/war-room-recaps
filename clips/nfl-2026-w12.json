@@ -743,7 +743,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/7bba13ff-bf13-45a7-80e9-2c3377007b1f/7bba13ff-bf13-45a7-80e9-2c3377007b1f.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/7bba13ff-bf13-45a7-80e9-2c3377007b1f/7bba13ff-bf13-45a7-80e9-2c3377007b1f/playlist.m3u8"
+  },
+  {
+   "id": 50638457,
+   "headline": "Live on FOX: Jaxon Smith-Njigba hauls in 56-yard TD pass for Seahawks",
+   "published": "2026-11-29T22:44:55Z",
+   "gameId": "401873091",
+   "playIds": [
+    "4018730911673"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "3912547",
+     "name": "Sam Darnold"
+    }
+   ],
+   "teams": [
+    "SF",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a19627b5-7646-49c9-b19e-d7c90049e6dc/a19627b5-7646-49c9-b19e-d7c90049e6dc.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/a19627b5-7646-49c9-b19e-d7c90049e6dc/a19627b5-7646-49c9-b19e-d7c90049e6dc/playlist.m3u8"
   }
  ],
- "updated": "2026-11-29T22:54:42.751Z"
+ "updated": "2026-11-29T22:56:59.823Z"
 }
