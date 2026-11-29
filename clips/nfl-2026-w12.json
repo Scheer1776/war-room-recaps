@@ -495,7 +495,255 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1127/4f5a4748-cf79-4e31-9d08-a37a58aad430/4f5a4748-cf79-4e31-9d08-a37a58aad430.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1127/4f5a4748-cf79-4e31-9d08-a37a58aad430/4f5a4748-cf79-4e31-9d08-a37a58aad430/playlist.m3u8"
+  },
+  {
+   "id": 50638286,
+   "headline": "Live on CBS: Tommy DeVito hits Mack Hollins to pad the Patriots' lead",
+   "published": "2026-11-29T22:33:00Z",
+   "gameId": "401873093",
+   "playIds": [
+    "4018730931921"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "2991662",
+     "name": "Mack Hollins"
+    }
+   ],
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a1df52fc-3668-4c94-b1cd-5110e9226052/a1df52fc-3668-4c94-b1cd-5110e9226052.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/a1df52fc-3668-4c94-b1cd-5110e9226052/a1df52fc-3668-4c94-b1cd-5110e9226052/playlist.m3u8"
+  },
+  {
+   "id": 50638101,
+   "headline": "Live on FOX: Tyler Allgeier scores unbelievable TD after fumbled snap",
+   "published": "2026-11-29T22:25:40Z",
+   "gameId": "401873092",
+   "playIds": [
+    "4018730921250"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4373626",
+     "name": "Tyler Allgeier"
+    }
+   ],
+   "teams": [
+    "WSH",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/a1771e38-6d5a-4719-8593-0d6a70e5490f/a1771e38-6d5a-4719-8593-0d6a70e5490f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/a1771e38-6d5a-4719-8593-0d6a70e5490f/a1771e38-6d5a-4719-8593-0d6a70e5490f/playlist.m3u8"
+  },
+  {
+   "id": 50638024,
+   "headline": "Live on FOX: Cooper Kupp tumbles into end zone after catching pass from Sam Darnold",
+   "published": "2026-11-29T22:21:43Z",
+   "gameId": "401873091",
+   "playIds": [
+    "401873091955"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "2977187",
+     "name": "Cooper Kupp"
+    }
+   ],
+   "teams": [
+    "SF",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/d2bcb1a6-8fb0-4053-af55-0013cd20feb8/d2bcb1a6-8fb0-4053-af55-0013cd20feb8.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/d2bcb1a6-8fb0-4053-af55-0013cd20feb8/d2bcb1a6-8fb0-4053-af55-0013cd20feb8/playlist.m3u8"
+  },
+  {
+   "id": 50637822,
+   "headline": "Live on CBS: Rhamondre Stevenson's second TD gives the Patriots the lead",
+   "published": "2026-11-29T22:04:25Z",
+   "gameId": "401873093",
+   "playIds": [
+    "4018730931258"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4569173",
+     "name": "Rhamondre Stevenson"
+    }
+   ],
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/07c9a7fd-15a0-4688-8adc-633c9f14b4d3/07c9a7fd-15a0-4688-8adc-633c9f14b4d3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/07c9a7fd-15a0-4688-8adc-633c9f14b4d3/07c9a7fd-15a0-4688-8adc-633c9f14b4d3/playlist.m3u8"
+  },
+  {
+   "id": 50637793,
+   "headline": "Live on FOX: Josh Johnson throws second INT of the game",
+   "published": "2026-11-29T22:00:30Z",
+   "gameId": "401873092",
+   "playIds": [
+    "401873092749"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "4426403",
+     "name": "Nick Cross"
+    }
+   ],
+   "teams": [
+    "WSH",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/7a520af0-1363-450a-99b0-d1049f040bf4/7a520af0-1363-450a-99b0-d1049f040bf4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/7a520af0-1363-450a-99b0-d1049f040bf4/7a520af0-1363-450a-99b0-d1049f040bf4/playlist.m3u8"
+  },
+  {
+   "id": 50637776,
+   "headline": "Live on CBS: Rhamondre Stevenson's TD run ties it for the Patriots",
+   "published": "2026-11-29T21:57:39Z",
+   "gameId": "401873093",
+   "playIds": [
+    "4018730931050"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4569173",
+     "name": "Rhamondre Stevenson"
+    }
+   ],
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/32c3a5f8-944e-4791-b1a0-79208197db85/32c3a5f8-944e-4791-b1a0-79208197db85.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/32c3a5f8-944e-4791-b1a0-79208197db85/32c3a5f8-944e-4791-b1a0-79208197db85/playlist.m3u8"
+  },
+  {
+   "id": 50637586,
+   "headline": "New York Jets vs. Miami Dolphins: Game Highlights",
+   "published": "2026-11-29T21:40:06Z",
+   "gameId": "401873089",
+   "playIds": [
+    "401873089772"
+   ],
+   "duration": 62,
+   "athletes": [
+    {
+     "id": "4367209",
+     "name": "Greg Dulcich"
+    },
+    {
+     "id": "4685248",
+     "name": "David Bailey"
+    },
+    {
+     "id": "3125107",
+     "name": "Andrew Beck"
+    },
+    {
+     "id": "4259804",
+     "name": "Willie Gay Jr"
+    },
+    {
+     "id": "4597500",
+     "name": "Adonai Mitchell"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/4c1cbc76-3156-46fc-b0d5-9f7ea33ce187/4c1cbc76-3156-46fc-b0d5-9f7ea33ce187.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/4c1cbc76-3156-46fc-b0d5-9f7ea33ce187/4c1cbc76-3156-46fc-b0d5-9f7ea33ce187/playlist.m3u8"
+  },
+  {
+   "id": 50637585,
+   "headline": "Live on CBS: Omarion Hampton gets the Chargers on the board with a 4-yard TD",
+   "published": "2026-11-29T21:39:58Z",
+   "gameId": "401873093",
+   "playIds": [
+    "401873093717"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4685382",
+     "name": "Omarion Hampton"
+    }
+   ],
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/42576931-ce1c-4061-aa93-70a1ec790d15/42576931-ce1c-4061-aa93-70a1ec790d15.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/42576931-ce1c-4061-aa93-70a1ec790d15/42576931-ce1c-4061-aa93-70a1ec790d15/playlist.m3u8"
+  },
+  {
+   "id": 50637468,
+   "headline": "New York Giants vs. Indianapolis Colts: Game Highlights",
+   "published": "2026-11-29T21:32:38Z",
+   "gameId": "401873088",
+   "playIds": [
+    "401873088183"
+   ],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4682648",
+     "name": "Malachi Fields"
+    },
+    {
+     "id": "4429084",
+     "name": "Anthony Richardson Sr"
+    },
+    {
+     "id": "4242335",
+     "name": "Jonathan Taylor"
+    },
+    {
+     "id": "4427278",
+     "name": "Xavier Gipson"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "IND"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/cf9c40db-9c1d-476e-8386-4db8f7f3597a/cf9c40db-9c1d-476e-8386-4db8f7f3597a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/cf9c40db-9c1d-476e-8386-4db8f7f3597a/cf9c40db-9c1d-476e-8386-4db8f7f3597a/playlist.m3u8"
+  },
+  {
+   "id": 50637455,
+   "headline": "Texans drill a walk-off 57-yard field goal to complete OT comeback",
+   "published": "2026-11-29T21:31:26Z",
+   "gameId": "401873085",
+   "playIds": [
+    "4018730854642"
+   ],
+   "duration": 51,
+   "athletes": [
+    {
+     "id": "2971573",
+     "name": "Ka'imi Fairbairn"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/7bba13ff-bf13-45a7-80e9-2c3377007b1f/7bba13ff-bf13-45a7-80e9-2c3377007b1f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/7bba13ff-bf13-45a7-80e9-2c3377007b1f/7bba13ff-bf13-45a7-80e9-2c3377007b1f/playlist.m3u8"
   }
  ],
- "updated": "2026-11-27T15:11:00.354Z"
+ "updated": "2026-11-29T22:54:42.751Z"
 }
