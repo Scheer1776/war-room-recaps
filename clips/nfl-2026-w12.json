@@ -860,7 +860,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/acea316f-3dfd-4427-beae-8c137e9ff95c/acea316f-3dfd-4427-beae-8c137e9ff95c.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/acea316f-3dfd-4427-beae-8c137e9ff95c/acea316f-3dfd-4427-beae-8c137e9ff95c/playlist.m3u8"
+  },
+  {
+   "id": 50639310,
+   "headline": "Live on FOX: George Kittle reels sweet one-handed TD catch for 49ers",
+   "published": "2026-11-29T23:51:45Z",
+   "gameId": "401873091",
+   "playIds": [
+    "4018730912909"
+   ],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "3040151",
+     "name": "George Kittle"
+    }
+   ],
+   "teams": [
+    "SF",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/3e2b8887-f723-4e32-9403-392fba48bf2b/3e2b8887-f723-4e32-9403-392fba48bf2b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/3e2b8887-f723-4e32-9403-392fba48bf2b/3e2b8887-f723-4e32-9403-392fba48bf2b/playlist.m3u8"
   }
  ],
- "updated": "2026-11-29T23:42:15.487Z"
+ "updated": "2026-11-29T23:56:33.700Z"
 }
