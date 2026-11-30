@@ -921,7 +921,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/df0c0e64-1343-4a1a-b025-b574002d56d3/df0c0e64-1343-4a1a-b025-b574002d56d3.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/df0c0e64-1343-4a1a-b025-b574002d56d3/df0c0e64-1343-4a1a-b025-b574002d56d3/playlist.m3u8"
+  },
+  {
+   "id": 50639151,
+   "headline": "Is it time for fantasy managers to panic about Isaiah Likely?",
+   "published": "2026-11-29T23:39:44Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 58,
+   "athletes": [
+    {
+     "id": "4361050",
+     "name": "Isaiah Likely"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_183945387_3768831/ss_20261129_183945387_3768831.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-11-30T00:03:08.207Z"
+ "updated": "2026-11-30T00:05:24.942Z"
 }
