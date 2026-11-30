@@ -1255,7 +1255,103 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/dm_261129_juice_presser/dm_261129_juice_presser.mp4",
    "hls916": null
+  },
+  {
+   "id": 50641740,
+   "headline": "New York Jets vs. Miami Dolphins: Game Highlights",
+   "published": "2026-11-30T04:47:14Z",
+   "gameId": "401873089",
+   "playIds": [
+    "4018730891606"
+   ],
+   "duration": 57,
+   "athletes": [
+    {
+     "id": "15864",
+     "name": "Geno Smith"
+    },
+    {
+     "id": "4685248",
+     "name": "David Bailey"
+    },
+    {
+     "id": "3925345",
+     "name": "Minkah Fitzpatrick"
+    },
+    {
+     "id": "4433971",
+     "name": "Kyle McCord"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a/88ae97b8-4da8-4d14-ba2b-a15e69fbbb5a/playlist.m3u8"
+  },
+  {
+   "id": 50641720,
+   "headline": "Mendoza gets first win as the Raiders beat the Browns on the road",
+   "published": "2026-11-30T04:39:00Z",
+   "gameId": "401873086",
+   "playIds": [
+    "4018730862033"
+   ],
+   "duration": 78,
+   "athletes": [
+    {
+     "id": "4043169",
+     "name": "Jeremy Chinn"
+    },
+    {
+     "id": "3122840",
+     "name": "Deshaun Watson"
+    },
+    {
+     "id": "4241463",
+     "name": "Jerry Jeudy"
+    },
+    {
+     "id": "4250393",
+     "name": "Tristin McCollum"
+    },
+    {
+     "id": "4429086",
+     "name": "Michael Mayer"
+    }
+   ],
+   "teams": [
+    "LV",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/3915c8bc-9fec-487c-82df-83c74f8155a1/3915c8bc-9fec-487c-82df-83c74f8155a1.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/3915c8bc-9fec-487c-82df-83c74f8155a1/3915c8bc-9fec-487c-82df-83c74f8155a1/playlist.m3u8"
+  },
+  {
+   "id": 50641660,
+   "headline": "Deshaun Watson carted off after hit; Shedeur Sanders can't extend drive on fourth down",
+   "published": "2026-11-30T04:31:40Z",
+   "gameId": "401873086",
+   "playIds": [],
+   "duration": 53,
+   "athletes": [
+    {
+     "id": "3122840",
+     "name": "Deshaun Watson"
+    },
+    {
+     "id": "4432762",
+     "name": "Shedeur Sanders"
+    }
+   ],
+   "teams": [
+    "LV",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/6444db1a-ee40-4079-ad7a-fe77bc10d3b9/6444db1a-ee40-4079-ad7a-fe77bc10d3b9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/6444db1a-ee40-4079-ad7a-fe77bc10d3b9/6444db1a-ee40-4079-ad7a-fe77bc10d3b9/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T04:26:02.737Z"
+ "updated": "2026-11-30T09:48:22.363Z"
 }
