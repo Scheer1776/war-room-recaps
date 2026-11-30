@@ -1142,7 +1142,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/defec622-87a8-454d-926b-87b135801ee7/defec622-87a8-454d-926b-87b135801ee7.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/defec622-87a8-454d-926b-87b135801ee7/defec622-87a8-454d-926b-87b135801ee7/playlist.m3u8"
+  },
+  {
+   "id": 50640808,
+   "headline": "Live on NBC: KC Concepcion breaks free for a big-time Browns gain",
+   "published": "2026-11-30T02:32:36Z",
+   "gameId": "401873086",
+   "playIds": [
+    "4018730861311"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4870653",
+     "name": "KC Concepcion"
+    }
+   ],
+   "teams": [
+    "LV",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/c3a0f2c1-560d-45b1-9431-8110ba45f42b/c3a0f2c1-560d-45b1-9431-8110ba45f42b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/c3a0f2c1-560d-45b1-9431-8110ba45f42b/c3a0f2c1-560d-45b1-9431-8110ba45f42b/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T01:35:54.359Z"
+ "updated": "2026-11-30T02:36:20.840Z"
 }
