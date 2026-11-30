@@ -1108,7 +1108,41 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/574b6b79-5c0f-4e27-a9eb-450c711960c3/574b6b79-5c0f-4e27-a9eb-450c711960c3.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/574b6b79-5c0f-4e27-a9eb-450c711960c3/574b6b79-5c0f-4e27-a9eb-450c711960c3/playlist.m3u8"
+  },
+  {
+   "id": 50640287,
+   "headline": "Washington Commanders vs Arizona Cardinals: Game Highlights",
+   "published": "2026-11-30T01:27:10Z",
+   "gameId": "401873092",
+   "playIds": [
+    "4018730921019"
+   ],
+   "duration": 83,
+   "athletes": [
+    {
+     "id": "4568617",
+     "name": "Jordan Magee"
+    },
+    {
+     "id": "4575131",
+     "name": "Jacory Croskey-Merritt"
+    },
+    {
+     "id": "4373626",
+     "name": "Tyler Allgeier"
+    },
+    {
+     "id": "4361307",
+     "name": "Trey McBride"
+    }
+   ],
+   "teams": [
+    "WSH",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/defec622-87a8-454d-926b-87b135801ee7/defec622-87a8-454d-926b-87b135801ee7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/defec622-87a8-454d-926b-87b135801ee7/defec622-87a8-454d-926b-87b135801ee7/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T01:01:32.101Z"
+ "updated": "2026-11-30T01:35:54.359Z"
 }
