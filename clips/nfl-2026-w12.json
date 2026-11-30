@@ -1231,7 +1231,31 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_225418836_3769250/ss_20261129_225418836_3769250.mp4",
    "hls916": null
+  },
+  {
+   "id": 50641517,
+   "headline": "Kyle Juszczyk discusses events that led up to postgame scuffle",
+   "published": "2026-11-30T04:09:38Z",
+   "gameId": "401873091",
+   "playIds": [],
+   "duration": 45,
+   "athletes": [
+    {
+     "id": "16002",
+     "name": "Kyle Juszczyk"
+    },
+    {
+     "id": "4869523",
+     "name": "Nick Emmanwori"
+    }
+   ],
+   "teams": [
+    "SF",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/dm_261129_juice_presser/dm_261129_juice_presser.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-11-30T03:59:25.082Z"
+ "updated": "2026-11-30T04:13:44.243Z"
 }
