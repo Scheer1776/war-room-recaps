@@ -1032,7 +1032,49 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/dm_261129_Chris_Olave_Moody/dm_261129_Chris_Olave_Moody.mp4",
    "hls916": null
+  },
+  {
+   "id": 50639938,
+   "headline": "49ers erase 14-point deficit for thrilling win over the Seahawks",
+   "published": "2026-11-30T00:48:32Z",
+   "gameId": "401873091",
+   "playIds": [
+    "401873091955"
+   ],
+   "duration": 96,
+   "athletes": [
+    {
+     "id": "3040151",
+     "name": "George Kittle"
+    },
+    {
+     "id": "3912547",
+     "name": "Sam Darnold"
+    },
+    {
+     "id": "3117251",
+     "name": "Christian McCaffrey"
+    },
+    {
+     "id": "4693644",
+     "name": "Ji'Ayir Brown"
+    },
+    {
+     "id": "2971282",
+     "name": "DeForest Buckner"
+    },
+    {
+     "id": "2977187",
+     "name": "Cooper Kupp"
+    }
+   ],
+   "teams": [
+    "SF",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T00:42:56.242Z"
+ "updated": "2026-11-30T00:55:14.399Z"
 }
