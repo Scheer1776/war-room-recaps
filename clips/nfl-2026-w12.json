@@ -1164,7 +1164,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/c3a0f2c1-560d-45b1-9431-8110ba45f42b/c3a0f2c1-560d-45b1-9431-8110ba45f42b.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/c3a0f2c1-560d-45b1-9431-8110ba45f42b/c3a0f2c1-560d-45b1-9431-8110ba45f42b/playlist.m3u8"
+  },
+  {
+   "id": 50640976,
+   "headline": "Live on NBC: Deshaun Watson finds a sliding Jerry Jeudy for a Browns TD",
+   "published": "2026-11-30T02:55:05Z",
+   "gameId": "401873086",
+   "playIds": [
+    "4018730862033"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4241463",
+     "name": "Jerry Jeudy"
+    }
+   ],
+   "teams": [
+    "LV",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/ba2762f3-3883-447a-99cf-8f0585d313ed/ba2762f3-3883-447a-99cf-8f0585d313ed.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/ba2762f3-3883-447a-99cf-8f0585d313ed/ba2762f3-3883-447a-99cf-8f0585d313ed/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T02:36:20.840Z"
+ "updated": "2026-11-30T02:58:41.159Z"
 }
