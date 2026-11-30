@@ -1397,7 +1397,21 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1130/ss_20261130_084948021_3769424/ss_20261130_084948021_3769424.mp4",
    "hls916": null
+  },
+  {
+   "id": 50644672,
+   "headline": "Do the Giants have a chance to win the NFC East?",
+   "published": "2026-11-30T14:44:02Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 87,
+   "athletes": [],
+   "teams": [
+    "NYG"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1130/ss_20261130_094404330_3769435/ss_20261130_094404330_3769435.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-11-30T13:59:36.388Z"
+ "updated": "2026-11-30T14:52:11.184Z"
 }
