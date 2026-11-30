@@ -899,7 +899,29 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1129/ss_20261129_183619813_3768825/ss_20261129_183619813_3768825.mp4",
    "hls916": null
+  },
+  {
+   "id": 50639434,
+   "headline": "Live on FOX: Jacory Croskey-Merritt's second TD extends Commanders' lead",
+   "published": "2026-11-29T23:57:35Z",
+   "gameId": "401873092",
+   "playIds": [
+    "4018730923186"
+   ],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "4575131",
+     "name": "Jacory Croskey-Merritt"
+    }
+   ],
+   "teams": [
+    "WSH",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1129/df0c0e64-1343-4a1a-b025-b574002d56d3/df0c0e64-1343-4a1a-b025-b574002d56d3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1129/df0c0e64-1343-4a1a-b025-b574002d56d3/df0c0e64-1343-4a1a-b025-b574002d56d3/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T00:00:50.967Z"
+ "updated": "2026-11-30T00:03:08.207Z"
 }
