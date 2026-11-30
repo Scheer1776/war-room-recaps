@@ -1074,7 +1074,41 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/2a994ce8-4d0b-4544-bbe9-b072e1f26ed6/playlist.m3u8"
+  },
+  {
+   "id": 50640029,
+   "headline": "Tempers flare between 49ers and Seahawks as game ends in scuffle",
+   "published": "2026-11-30T00:58:18Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 23,
+   "athletes": [],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/4274fb26-d83a-4ec0-a2dd-f53c08446da5/4274fb26-d83a-4ec0-a2dd-f53c08446da5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/4274fb26-d83a-4ec0-a2dd-f53c08446da5/4274fb26-d83a-4ec0-a2dd-f53c08446da5/playlist.m3u8"
+  },
+  {
+   "id": 50640027,
+   "headline": "Ji'Ayir Brown's INT seals 49ers' 20-17 win over Seahawks",
+   "published": "2026-11-30T00:58:04Z",
+   "gameId": "401873091",
+   "playIds": [
+    "4018730914276"
+   ],
+   "duration": 36,
+   "athletes": [
+    {
+     "id": "4693644",
+     "name": "Ji'Ayir Brown"
+    }
+   ],
+   "teams": [
+    "SF",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/574b6b79-5c0f-4e27-a9eb-450c711960c3/574b6b79-5c0f-4e27-a9eb-450c711960c3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/574b6b79-5c0f-4e27-a9eb-450c711960c3/574b6b79-5c0f-4e27-a9eb-450c711960c3/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T00:55:14.399Z"
+ "updated": "2026-11-30T01:01:32.101Z"
 }
