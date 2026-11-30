@@ -1351,7 +1351,30 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/6444db1a-ee40-4079-ad7a-fe77bc10d3b9/6444db1a-ee40-4079-ad7a-fe77bc10d3b9.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/6444db1a-ee40-4079-ad7a-fe77bc10d3b9/6444db1a-ee40-4079-ad7a-fe77bc10d3b9/playlist.m3u8"
+  },
+  {
+   "id": 50644391,
+   "headline": "Could the Seahawks really bench Sam Darnold?",
+   "published": "2026-11-30T13:28:49Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 61,
+   "athletes": [
+    {
+     "id": "3912547",
+     "name": "Sam Darnold"
+    },
+    {
+     "id": "2055",
+     "name": "Jeff Saturday"
+    }
+   ],
+   "teams": [
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1130/ss_20261130_082851710_3769418/ss_20261130_082851710_3769418.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-11-30T09:48:22.363Z"
+ "updated": "2026-11-30T13:35:15.725Z"
 }
