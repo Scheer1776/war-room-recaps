@@ -972,7 +972,33 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/f2a71b10-720f-4199-bd1a-58d4b0ca0aac/f2a71b10-720f-4199-bd1a-58d4b0ca0aac.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/f2a71b10-720f-4199-bd1a-58d4b0ca0aac/f2a71b10-720f-4199-bd1a-58d4b0ca0aac/playlist.m3u8"
+  },
+  {
+   "id": 50639710,
+   "headline": "New England Patriots vs. Los Angeles Chargers: Game Highlights",
+   "published": "2026-11-30T00:21:52Z",
+   "gameId": "401873093",
+   "playIds": [
+    "4018730931050"
+   ],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4569173",
+     "name": "Rhamondre Stevenson"
+    },
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    }
+   ],
+   "teams": [
+    "NE",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/bd9d4178-2a22-444f-b4fa-b24945756886/bd9d4178-2a22-444f-b4fa-b24945756886.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/bd9d4178-2a22-444f-b4fa-b24945756886/bd9d4178-2a22-444f-b4fa-b24945756886/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T00:18:02.127Z"
+ "updated": "2026-11-30T00:26:19.830Z"
 }
