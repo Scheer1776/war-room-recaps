@@ -1186,7 +1186,33 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/ba2762f3-3883-447a-99cf-8f0585d313ed/ba2762f3-3883-447a-99cf-8f0585d313ed.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/ba2762f3-3883-447a-99cf-8f0585d313ed/ba2762f3-3883-447a-99cf-8f0585d313ed/playlist.m3u8"
+  },
+  {
+   "id": 50641212,
+   "headline": "Live on NBC: Raiders cash in kick-off fumble recovery with Michael Mayer TD",
+   "published": "2026-11-30T03:17:18Z",
+   "gameId": "401873086",
+   "playIds": [
+    "4018730862175"
+   ],
+   "duration": 54,
+   "athletes": [
+    {
+     "id": "4250393",
+     "name": "Tristin McCollum"
+    },
+    {
+     "id": "4429086",
+     "name": "Michael Mayer"
+    }
+   ],
+   "teams": [
+    "LV",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1130/aa687acf-8dda-420e-ba11-b696ba5ed84f/aa687acf-8dda-420e-ba11-b696ba5ed84f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1130/aa687acf-8dda-420e-ba11-b696ba5ed84f/aa687acf-8dda-420e-ba11-b696ba5ed84f/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T02:58:41.159Z"
+ "updated": "2026-11-30T03:21:01.528Z"
 }
