@@ -1411,7 +1411,395 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1130/ss_20261130_094404330_3769435/ss_20261130_094404330_3769435.mp4",
    "hls916": null
+  },
+  {
+   "id": 50654702,
+   "headline": "Why Stephen A. has no faith in Brian Schottenheimer as Cowboys coach",
+   "published": "2026-12-01T16:29:10Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 174,
+   "athletes": [],
+   "teams": [
+    "DAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_112911531_3770570/ss_20261201_112911531_3770570.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50654675,
+   "headline": "Why Mike Clay feels good about Raiders' upcoming schedule for fantasy",
+   "published": "2026-12-01T16:21:28Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 57,
+   "athletes": [],
+   "teams": [
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_112129907_3770564/ss_20261201_112129907_3770564.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50654634,
+   "headline": "Why Field Yates is concerned about Jeremiyah Love being shut down",
+   "published": "2026-12-01T16:12:19Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 45,
+   "athletes": [
+    {
+     "id": "4870808",
+     "name": "Jeremiyah Love"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_111220635_3770556/ss_20261201_111220635_3770556.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50654606,
+   "headline": "Is Sam Roush worth picking up off the waiver wire this week?",
+   "published": "2026-12-01T16:07:13Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 133,
+   "athletes": [
+    {
+     "id": "4685504",
+     "name": "Sam Roush"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_110714561_3770553/ss_20261201_110714561_3770553.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50654579,
+   "headline": "Should fantasy managers hold or drop Matthew Stafford?",
+   "published": "2026-12-01T16:00:21Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 53,
+   "athletes": [
+    {
+     "id": "12483",
+     "name": "Matthew Stafford"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_110022399_3770547/ss_20261201_110022399_3770547.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50654351,
+   "headline": "Stephen A.: Todd Bowles is going to lose his job with Buccaneers",
+   "published": "2026-12-01T15:33:24Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 91,
+   "athletes": [],
+   "teams": [
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_103325420_3770519/ss_20261201_103325420_3770519.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50653966,
+   "headline": "Which team is the biggest threat to the Bills in the AFC?",
+   "published": "2026-12-01T14:39:01Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 134,
+   "athletes": [],
+   "teams": [
+    "KC",
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_093901918_3770493/ss_20261201_093901918_3770493.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50653708,
+   "headline": "Domonique Foxworth pays tribute to former teammate Haloti Ngata",
+   "published": "2026-12-01T13:56:34Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 103,
+   "athletes": [
+    {
+     "id": "9598",
+     "name": "Haloti Ngata"
+    },
+    {
+     "id": "8511",
+     "name": "Domonique Foxworth"
+    }
+   ],
+   "teams": [
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_085635059_3770479/ss_20261201_085635059_3770479.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50653489,
+   "headline": "Does Aaron Rodgers deserve credit for calling out Mike McCarthy?",
+   "published": "2026-12-01T13:31:09Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 119,
+   "athletes": [
+    {
+     "id": "8439",
+     "name": "Aaron Rodgers"
+    }
+   ],
+   "teams": [
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1201/ss_20261201_083110494_3770459/ss_20261201_083110494_3770459.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50650455,
+   "headline": "Bryce Young brags on Chuba Hubbard after wild performance on MNF",
+   "published": "2026-12-01T04:27:46Z",
+   "gameId": "401873094",
+   "playIds": [],
+   "duration": 77,
+   "athletes": [
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    },
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1130/ss_20261130_232747827_3770324/ss_20261130_232747827_3770324.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50650380,
+   "headline": "Chuba Hubbard rushes for three scores as Panthers take down Bucs",
+   "published": "2026-12-01T04:10:49Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730941007"
+   ],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4596448",
+     "name": "Bucky Irving"
+    },
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    },
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/28aea26f-3ac8-4b02-b243-d5cd30966b0e/28aea26f-3ac8-4b02-b243-d5cd30966b0e/playlist.m3u8"
+  },
+  {
+   "id": 50650334,
+   "headline": "Baker Mayfield picked off at goal line for 2nd INT",
+   "published": "2026-12-01T04:02:35Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730943782"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4035232",
+     "name": "Tyrel Dodson"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/bd8bf34d-b53f-4fe1-9adb-dd30de8bf045/bd8bf34d-b53f-4fe1-9adb-dd30de8bf045.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/bd8bf34d-b53f-4fe1-9adb-dd30de8bf045/bd8bf34d-b53f-4fe1-9adb-dd30de8bf045/playlist.m3u8"
+  },
+  {
+   "id": 50650280,
+   "headline": "Chuba Hubbard crosses the goal line for his 3rd TD",
+   "published": "2026-12-01T03:53:45Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730943464"
+   ],
+   "duration": 35,
+   "athletes": [
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/ef7cb752-6f1a-47de-b064-44b730708549/ef7cb752-6f1a-47de-b064-44b730708549.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/ef7cb752-6f1a-47de-b064-44b730708549/ef7cb752-6f1a-47de-b064-44b730708549/playlist.m3u8"
+  },
+  {
+   "id": 50650165,
+   "headline": "Bucky Irving's 2nd rushing TD pulls the Bucs closer",
+   "published": "2026-12-01T03:40:41Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730943236"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4596448",
+     "name": "Bucky Irving"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/cf770ab0-396f-47d1-9ffe-020e227eb995/cf770ab0-396f-47d1-9ffe-020e227eb995.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/cf770ab0-396f-47d1-9ffe-020e227eb995/cf770ab0-396f-47d1-9ffe-020e227eb995/playlist.m3u8"
+  },
+  {
+   "id": 50650101,
+   "headline": "Jalen Coker makes an amazing TD grab to pad the Panthers' lead",
+   "published": "2026-12-01T03:30:51Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730942901"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4695883",
+     "name": "Jalen Coker"
+    },
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/e45d4bca-89d3-4b08-905f-8a41e198d559/e45d4bca-89d3-4b08-905f-8a41e198d559.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/e45d4bca-89d3-4b08-905f-8a41e198d559/e45d4bca-89d3-4b08-905f-8a41e198d559/playlist.m3u8"
+  },
+  {
+   "id": 50650037,
+   "headline": "Chuba Hubbard plows into the end zone for his 2nd TD",
+   "published": "2026-12-01T03:20:00Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730942637"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/2b05d2cd-8dea-49a1-81f7-be9dd6286234/2b05d2cd-8dea-49a1-81f7-be9dd6286234.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/2b05d2cd-8dea-49a1-81f7-be9dd6286234/2b05d2cd-8dea-49a1-81f7-be9dd6286234/playlist.m3u8"
+  },
+  {
+   "id": 50649950,
+   "headline": "Bucky Irving takes it 69 yards to the house for a Bucs TD",
+   "published": "2026-12-01T03:12:05Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730942292"
+   ],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4596448",
+     "name": "Bucky Irving"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/3ae06138-3854-4ce3-b529-e77af59688fe/3ae06138-3854-4ce3-b529-e77af59688fe.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/3ae06138-3854-4ce3-b529-e77af59688fe/3ae06138-3854-4ce3-b529-e77af59688fe/playlist.m3u8"
+  },
+  {
+   "id": 50649839,
+   "headline": "Panthers nearly score as time expires to end 1st half",
+   "published": "2026-12-01T02:55:16Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730942219"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "4695883",
+     "name": "Jalen Coker"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/c97400d6-ba04-4cb4-b9be-392c5370b8c8/c97400d6-ba04-4cb4-b9be-392c5370b8c8.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/c97400d6-ba04-4cb4-b9be-392c5370b8c8/c97400d6-ba04-4cb4-b9be-392c5370b8c8/playlist.m3u8"
+  },
+  {
+   "id": 50649803,
+   "headline": "Emeka Egbuka hauls in the strike from Baker Mayfield for a Bucs TD",
+   "published": "2026-12-01T02:46:56Z",
+   "gameId": "401873094",
+   "playIds": [
+    "4018730942114"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4567750",
+     "name": "Emeka Egbuka"
+    },
+    {
+     "id": "3052587",
+     "name": "Baker Mayfield"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1201/93df5b83-5291-44d0-9a55-82083ee9854c/93df5b83-5291-44d0-9a55-82083ee9854c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1201/93df5b83-5291-44d0-9a55-82083ee9854c/93df5b83-5291-44d0-9a55-82083ee9854c/playlist.m3u8"
   }
  ],
- "updated": "2026-11-30T15:18:32.053Z"
+ "updated": "2026-12-01T17:16:54.075Z"
 }
