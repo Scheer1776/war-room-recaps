@@ -1,0 +1,300 @@
+{
+ "platform": "espn",
+ "league": "Dylons League 26-27",
+ "week": 12,
+ "myTeamId": 2,
+ "games": [
+  {
+   "win": {
+    "id": 3,
+    "name": "Fly Eagles Fly ",
+    "pts": 173,
+    "left": 6.4
+   },
+   "lose": {
+    "id": 9,
+    "name": "Fourth and Freaking Out",
+    "pts": 96.2,
+    "left": 19.8
+   },
+   "margin": 76.8
+  },
+  {
+   "win": {
+    "id": 12,
+    "name": "Rocco's Rowdy Team",
+    "pts": 148.6,
+    "left": 23.6
+   },
+   "lose": {
+    "id": 10,
+    "name": "Trust the Process... Again ",
+    "pts": 98.6,
+    "left": 26.1
+   },
+   "margin": 50.1
+  },
+  {
+   "win": {
+    "id": 4,
+    "name": "JAHMYRACLE WORKERS",
+    "pts": 143,
+    "left": 25
+   },
+   "lose": {
+    "id": 11,
+    "name": "Belt To Ass",
+    "pts": 141.4,
+    "left": 18.2
+   },
+   "margin": 1.5
+  },
+  {
+   "win": {
+    "id": 1,
+    "name": "Dictators Death Squad",
+    "pts": 137.7,
+    "left": 33.1
+   },
+   "lose": {
+    "id": 6,
+    "name": "FORE RIGHT ",
+    "pts": 99.2,
+    "left": 45.2
+   },
+   "margin": 38.5
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "Codys team",
+    "pts": 115.8,
+    "left": 8.9
+   },
+   "lose": {
+    "id": 2,
+    "name": "4th and Delusional",
+    "pts": 111,
+    "left": 19.5
+   },
+   "margin": 4.8
+  },
+  {
+   "win": {
+    "id": 8,
+    "name": "The goat ",
+    "pts": 88.6,
+    "left": 18
+   },
+   "lose": {
+    "id": 7,
+    "name": "My Ball Zach Ertz",
+    "pts": 78.6,
+    "left": 19.2
+   },
+   "margin": 10
+  }
+ ],
+ "high": {
+  "id": 3,
+  "name": "Fly Eagles Fly ",
+  "pts": 173,
+  "left": 6.4,
+  "star": {
+   "id": "4569173",
+   "n": "Rhamondre Stevenson",
+   "pos": "RB",
+   "nfl": "NE",
+   "act": 42
+  }
+ },
+ "low": {
+  "id": 7,
+  "name": "My Ball Zach Ertz",
+  "pts": 78.6,
+  "left": 19.2
+ },
+ "close": {
+  "win": {
+   "id": 4,
+   "name": "JAHMYRACLE WORKERS",
+   "pts": 143,
+   "left": 25
+  },
+  "lose": {
+   "id": 11,
+   "name": "Belt To Ass",
+   "pts": 141.4,
+   "left": 18.2
+  },
+  "margin": 1.5
+ },
+ "blow": {
+  "win": {
+   "id": 3,
+   "name": "Fly Eagles Fly ",
+   "pts": 173,
+   "left": 6.4
+  },
+  "lose": {
+   "id": 9,
+   "name": "Fourth and Freaking Out",
+   "pts": 96.2,
+   "left": 19.8
+  },
+  "margin": 76.8
+ },
+ "mvp": {
+  "player": {
+   "id": "4429795",
+   "n": "Jahmyr Gibbs",
+   "pos": "RB",
+   "nfl": "DET",
+   "act": 48.2
+  },
+  "team": {
+   "id": 4,
+   "name": "JAHMYRACLE WORKERS",
+   "pts": 143,
+   "left": 25
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 6,
+   "name": "FORE RIGHT ",
+   "pts": 99.2,
+   "left": 45.2
+  },
+  "bench": {
+   "id": "4362619",
+   "n": "Chris Rodriguez Jr.",
+   "pos": "RB",
+   "nfl": "JAX",
+   "act": 21.8
+  }
+ },
+ "standings": [
+  {
+   "id": 3,
+   "name": "Fly Eagles Fly ",
+   "w": 11,
+   "l": 1,
+   "t": 0,
+   "pf": 1502.9,
+   "odds": 100
+  },
+  {
+   "id": 12,
+   "name": "Rocco's Rowdy Team",
+   "w": 9,
+   "l": 3,
+   "t": 0,
+   "pf": 1613.7,
+   "odds": 100
+  },
+  {
+   "id": 9,
+   "name": "Fourth and Freaking Out",
+   "w": 9,
+   "l": 3,
+   "t": 0,
+   "pf": 1337,
+   "odds": 100
+  },
+  {
+   "id": 2,
+   "name": "4th and Delusional",
+   "w": 7,
+   "l": 5,
+   "t": 0,
+   "pf": 1502,
+   "odds": 99.8
+  },
+  {
+   "id": 10,
+   "name": "Trust the Process... Again ",
+   "w": 7,
+   "l": 5,
+   "t": 0,
+   "pf": 1330.3,
+   "odds": 72.2
+  },
+  {
+   "id": 4,
+   "name": "JAHMYRACLE WORKERS",
+   "w": 6,
+   "l": 6,
+   "t": 0,
+   "pf": 1403.8,
+   "odds": 80.7
+  },
+  {
+   "id": 1,
+   "name": "Dictators Death Squad",
+   "w": 6,
+   "l": 6,
+   "t": 0,
+   "pf": 1379.8,
+   "odds": 47.2
+  },
+  {
+   "id": 8,
+   "name": "The goat ",
+   "w": 5,
+   "l": 7,
+   "t": 0,
+   "pf": 1230.4,
+   "odds": 0.1
+  },
+  {
+   "id": 11,
+   "name": "Belt To Ass",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1381.2,
+   "odds": 0
+  },
+  {
+   "id": 7,
+   "name": "My Ball Zach Ertz",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1152.1,
+   "odds": 0
+  },
+  {
+   "id": 6,
+   "name": "FORE RIGHT ",
+   "w": 3,
+   "l": 9,
+   "t": 0,
+   "pf": 1335.4,
+   "odds": 0
+  },
+  {
+   "id": 5,
+   "name": "Codys team",
+   "w": 1,
+   "l": 11,
+   "t": 0,
+   "pf": 1148.4,
+   "odds": 0
+  }
+ ],
+ "next": {
+  "week": 13,
+  "a": "JAHMYRACLE WORKERS",
+  "b": "Dictators Death Squad",
+  "pa": 131,
+  "pb": 116.3,
+  "wa": 0.671
+ },
+ "roast": {
+  "highlow": "Fly Eagles Fly dropped 173, My Ball Zach Ertz managed 78.6",
+  "mvp": "Jahmyr Gibbs dropped 48.2 and JAHMYRACLE WORKERS gets the credit",
+  "blunder": "FORE RIGHT benched Chris Rodriguez Jr. and left 45.2 points on the bench"
+ }
+}
