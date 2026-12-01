@@ -1,0 +1,265 @@
+{
+ "platform": "sleeper",
+ "league": "JV Gooners ",
+ "week": 12,
+ "myTeamId": 10,
+ "games": [
+  {
+   "win": {
+    "id": 9,
+    "name": "Ocho",
+    "pts": 203.6,
+    "left": 5.4
+   },
+   "lose": {
+    "id": 4,
+    "name": "Pharoh20",
+    "pts": 150.2,
+    "left": 26.7
+   },
+   "margin": 53.5
+  },
+  {
+   "win": {
+    "id": 3,
+    "name": "perez411",
+    "pts": 184.4,
+    "left": 6.3
+   },
+   "lose": {
+    "id": 1,
+    "name": "Steeler Virginity ",
+    "pts": 171,
+    "left": 5.8
+   },
+   "margin": 13.4
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "danny879",
+    "pts": 183.4,
+    "left": 36.5
+   },
+   "lose": {
+    "id": 8,
+    "name": "K1rkOchainz",
+    "pts": 170.2,
+    "left": 61.5
+   },
+   "margin": 13.1
+  },
+  {
+   "win": {
+    "id": 6,
+    "name": "carsonismylilho",
+    "pts": 144.8,
+    "left": 25
+   },
+   "lose": {
+    "id": 7,
+    "name": "galardih",
+    "pts": 126.2,
+    "left": 31.4
+   },
+   "margin": 18.5
+  },
+  {
+   "win": {
+    "id": 2,
+    "name": "Shaw has feet for hands ",
+    "pts": 125.5,
+    "left": 45.6
+   },
+   "lose": {
+    "id": 10,
+    "name": "WhyBebe805",
+    "pts": 112.9,
+    "left": 69.7
+   },
+   "margin": 12.5
+  }
+ ],
+ "high": {
+  "id": 9,
+  "name": "Ocho",
+  "pts": 203.6,
+  "left": 5.4,
+  "star": {
+   "id": "7525",
+   "n": "DeVonta Smith",
+   "pos": "WR",
+   "nfl": "PHI",
+   "act": 72.5
+  }
+ },
+ "low": {
+  "id": 10,
+  "name": "WhyBebe805",
+  "pts": 112.9,
+  "left": 69.7
+ },
+ "close": {
+  "win": {
+   "id": 2,
+   "name": "Shaw has feet for hands ",
+   "pts": 125.5,
+   "left": 45.6
+  },
+  "lose": {
+   "id": 10,
+   "name": "WhyBebe805",
+   "pts": 112.9,
+   "left": 69.7
+  },
+  "margin": 12.5
+ },
+ "blow": {
+  "win": {
+   "id": 9,
+   "name": "Ocho",
+   "pts": 203.6,
+   "left": 5.4
+  },
+  "lose": {
+   "id": 4,
+   "name": "Pharoh20",
+   "pts": 150.2,
+   "left": 26.7
+  },
+  "margin": 53.5
+ },
+ "mvp": {
+  "player": {
+   "id": "7525",
+   "n": "DeVonta Smith",
+   "pos": "WR",
+   "nfl": "PHI",
+   "act": 72.5
+  },
+  "team": {
+   "id": 9,
+   "name": "Ocho",
+   "pts": 203.6,
+   "left": 5.4
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 10,
+   "name": "WhyBebe805",
+   "pts": 112.9,
+   "left": 69.7
+  },
+  "bench": {
+   "id": "4943",
+   "n": "Sam Darnold",
+   "pos": "QB",
+   "nfl": "SEA",
+   "act": 35.7
+  }
+ },
+ "standings": [
+  {
+   "id": 6,
+   "name": "carsonismylilho",
+   "w": 9,
+   "l": 3,
+   "t": 0,
+   "pf": 2433.9,
+   "odds": 100
+  },
+  {
+   "id": 5,
+   "name": "danny879",
+   "w": 9,
+   "l": 3,
+   "t": 0,
+   "pf": 2076.1,
+   "odds": 100
+  },
+  {
+   "id": 8,
+   "name": "K1rkOchainz",
+   "w": 8,
+   "l": 4,
+   "t": 0,
+   "pf": 1960.1,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "WhyBebe805",
+   "w": 8,
+   "l": 4,
+   "t": 0,
+   "pf": 1931.6,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Pharoh20",
+   "w": 6,
+   "l": 6,
+   "t": 0,
+   "pf": 1821.4,
+   "odds": 92.1
+  },
+  {
+   "id": 2,
+   "name": "Shaw has feet for hands ",
+   "w": 5,
+   "l": 7,
+   "t": 0,
+   "pf": 1829.4,
+   "odds": 78.7
+  },
+  {
+   "id": 3,
+   "name": "perez411",
+   "w": 5,
+   "l": 7,
+   "t": 0,
+   "pf": 1618,
+   "odds": 11.1
+  },
+  {
+   "id": 1,
+   "name": "Steeler Virginity ",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1808.9,
+   "odds": 15.6
+  },
+  {
+   "id": 9,
+   "name": "Ocho",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1403.8,
+   "odds": 2.4
+  },
+  {
+   "id": 7,
+   "name": "galardih",
+   "w": 2,
+   "l": 10,
+   "t": 0,
+   "pf": 1145.1,
+   "odds": 0
+  }
+ ],
+ "next": {
+  "week": 13,
+  "a": "carsonismylilho",
+  "b": "WhyBebe805",
+  "pa": 214.3,
+  "pb": 191,
+  "wa": 0.665
+ },
+ "roast": {
+  "mvp": "DeVonta Smith dropped 72.5 and Ocho started him, shocking nobody"
+ }
+}
