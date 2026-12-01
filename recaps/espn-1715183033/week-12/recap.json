@@ -1,0 +1,267 @@
+{
+ "platform": "espn",
+ "league": "Pittsburgh Beginner H2H Points PPR League",
+ "week": 12,
+ "myTeamId": 5,
+ "games": [
+  {
+   "win": {
+    "id": 4,
+    "name": "Siphilis Seals",
+    "pts": 169,
+    "left": 38.4
+   },
+   "lose": {
+    "id": 8,
+    "name": "Brittney's Best Team",
+    "pts": 80.4,
+    "left": 72.3
+   },
+   "margin": 88.6
+  },
+  {
+   "win": {
+    "id": 10,
+    "name": "Aotearoa Team ",
+    "pts": 148.3,
+    "left": 0
+   },
+   "lose": {
+    "id": 9,
+    "name": "Dalton's Daring Team",
+    "pts": 89.7,
+    "left": 18.8
+   },
+   "margin": 58.6
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "Diddy plower",
+    "pts": 131.4,
+    "left": 14.1
+   },
+   "lose": {
+    "id": 3,
+    "name": "Red Tide",
+    "pts": 19.7,
+    "left": 18.8
+   },
+   "margin": 111.7
+  },
+  {
+   "win": {
+    "id": 2,
+    "name": "Rizzy Ryan",
+    "pts": 125.2,
+    "left": 11.1
+   },
+   "lose": {
+    "id": 7,
+    "name": "Aiden's Astounding Team",
+    "pts": 45.9,
+    "left": 43.8
+   },
+   "margin": 79.3
+  },
+  {
+   "win": {
+    "id": 6,
+    "name": "Jordan Loves to throw meatballs",
+    "pts": 120.4,
+    "left": 17.3
+   },
+   "lose": {
+    "id": 1,
+    "name": "014",
+    "pts": 106.2,
+    "left": 45
+   },
+   "margin": 14.3
+  }
+ ],
+ "high": {
+  "id": 4,
+  "name": "Siphilis Seals",
+  "pts": 169,
+  "left": 38.4,
+  "star": {
+   "id": "4429795",
+   "n": "Jahmyr Gibbs",
+   "pos": "RB",
+   "nfl": "DET",
+   "act": 48.2
+  }
+ },
+ "low": {
+  "id": 3,
+  "name": "Red Tide",
+  "pts": 19.7,
+  "left": 18.8
+ },
+ "close": {
+  "win": {
+   "id": 6,
+   "name": "Jordan Loves to throw meatballs",
+   "pts": 120.4,
+   "left": 17.3
+  },
+  "lose": {
+   "id": 1,
+   "name": "014",
+   "pts": 106.2,
+   "left": 45
+  },
+  "margin": 14.3
+ },
+ "blow": {
+  "win": {
+   "id": 5,
+   "name": "Diddy plower",
+   "pts": 131.4,
+   "left": 14.1
+  },
+  "lose": {
+   "id": 3,
+   "name": "Red Tide",
+   "pts": 19.7,
+   "left": 18.8
+  },
+  "margin": 111.7
+ },
+ "mvp": {
+  "player": {
+   "id": "4429795",
+   "n": "Jahmyr Gibbs",
+   "pos": "RB",
+   "nfl": "DET",
+   "act": 48.2
+  },
+  "team": {
+   "id": 4,
+   "name": "Siphilis Seals",
+   "pts": 169,
+   "left": 38.4
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 8,
+   "name": "Brittney's Best Team",
+   "pts": 80.4,
+   "left": 72.3
+  },
+  "bench": {
+   "id": "4241416",
+   "n": "Chuba Hubbard",
+   "pos": "RB",
+   "nfl": "CAR",
+   "act": 44
+  }
+ },
+ "standings": [
+  {
+   "id": 2,
+   "name": "Rizzy Ryan",
+   "w": 10,
+   "l": 2,
+   "t": 0,
+   "pf": 1602.9,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Siphilis Seals",
+   "w": 9,
+   "l": 3,
+   "t": 0,
+   "pf": 1797.5,
+   "odds": 100
+  },
+  {
+   "id": 6,
+   "name": "Jordan Loves to throw meatballs",
+   "w": 9,
+   "l": 3,
+   "t": 0,
+   "pf": 1390.2,
+   "odds": 100
+  },
+  {
+   "id": 5,
+   "name": "Diddy plower",
+   "w": 8,
+   "l": 4,
+   "t": 0,
+   "pf": 1529.9,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Aotearoa Team ",
+   "w": 7,
+   "l": 5,
+   "t": 0,
+   "pf": 1377.2,
+   "odds": 100
+  },
+  {
+   "id": 1,
+   "name": "014",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1319.9,
+   "odds": 64.5
+  },
+  {
+   "id": 9,
+   "name": "Dalton's Daring Team",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1295.7,
+   "odds": 32.9
+  },
+  {
+   "id": 3,
+   "name": "Red Tide",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1103.1,
+   "odds": 1.1
+  },
+  {
+   "id": 7,
+   "name": "Aiden's Astounding Team",
+   "w": 4,
+   "l": 8,
+   "t": 0,
+   "pf": 1064.2,
+   "odds": 1.5
+  },
+  {
+   "id": 8,
+   "name": "Brittney's Best Team",
+   "w": 1,
+   "l": 11,
+   "t": 0,
+   "pf": 940.1,
+   "odds": 0
+  }
+ ],
+ "next": {
+  "week": 13,
+  "a": "Siphilis Seals",
+  "b": "Jordan Loves to throw meatballs",
+  "pa": 150.9,
+  "pb": 125.1,
+  "wa": 0.756
+ },
+ "roast": {
+  "highlow": "Siphilis Seals bury Red Tide with 169 while Red Tide scrapes 19.7",
+  "mvp": "Jahmyr Gibbs dropped 48.2 and the Seals just let him cook",
+  "blunder": "Brittney's Best Team benched Chuba Hubbard's 44 and left 72.3 on the bench"
+ }
+}
