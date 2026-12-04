@@ -237,7 +237,30 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_110313834_3775548/ss_20261204_110313834_3775548.mp4",
    "hls916": null
+  },
+  {
+   "id": 50685129,
+   "headline": "Why Swagu 'leans heavily' towards a Bears win over Jags",
+   "published": "2026-12-04T16:17:41Z",
+   "gameId": "401873100",
+   "playIds": [],
+   "duration": 83,
+   "athletes": [
+    {
+     "id": "5210957",
+     "name": "Marcus Spears Jr"
+    },
+    {
+     "id": "4431611",
+     "name": "Caleb Williams"
+    }
+   ],
+   "teams": [
+    "CHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_111742465_3775558/ss_20261204_111742465_3775558.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T16:25:02.941Z"
+ "updated": "2026-12-04T16:27:31.775Z"
 }
