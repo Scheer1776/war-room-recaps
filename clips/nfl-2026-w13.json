@@ -186,7 +186,41 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_105758646_3775544/ss_20261204_105758646_3775544.mp4",
    "hls916": null
+  },
+  {
+   "id": 50685050,
+   "headline": "Why Joe Milton III could be a nice short-term fantasy QB",
+   "published": "2026-12-04T16:05:44Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 93,
+   "athletes": [
+    {
+     "id": "4360698",
+     "name": "Joe Milton III"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_110545271_3775550/ss_20261204_110545271_3775550.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50684951,
+   "headline": "Why it’s hard to bench Jaylen Warren in fantasy",
+   "published": "2026-12-04T15:55:26Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 119,
+   "athletes": [
+    {
+     "id": "4569987",
+     "name": "Jaylen Warren"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_105526692_3775543/ss_20261204_105526692_3775543.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T16:12:04.759Z"
+ "updated": "2026-12-04T16:16:34.103Z"
 }
