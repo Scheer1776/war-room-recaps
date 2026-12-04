@@ -260,7 +260,26 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_111742465_3775558/ss_20261204_111742465_3775558.mp4",
    "hls916": null
+  },
+  {
+   "id": 50685230,
+   "headline": "Dak to leave Dallas? Orlovsky wonders if Prescott craves 'winning' elsewhere",
+   "published": "2026-12-04T16:37:51Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 95,
+   "athletes": [
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_113752611_3775564/ss_20261204_113752611_3775564.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T16:27:31.775Z"
+ "updated": "2026-12-04T16:50:01.665Z"
 }
