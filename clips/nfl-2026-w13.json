@@ -220,7 +220,24 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_105526692_3775543/ss_20261204_105526692_3775543.mp4",
    "hls916": null
+  },
+  {
+   "id": 50685022,
+   "headline": "Yates 'incredibly optimistic' about Kenneth Walker III for fantasy playoffs",
+   "published": "2026-12-04T16:03:12Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 92,
+   "athletes": [
+    {
+     "id": "4567048",
+     "name": "Kenneth Walker III"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_110313834_3775548/ss_20261204_110313834_3775548.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T16:16:34.103Z"
+ "updated": "2026-12-04T16:25:02.941Z"
 }
