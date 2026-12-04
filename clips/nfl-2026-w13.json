@@ -124,7 +124,38 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1/playlist.m3u8"
+  },
+  {
+   "id": 50684305,
+   "headline": "Does the Steelers' locker room believe in Mason Rudolph?",
+   "published": "2026-12-04T14:19:35Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 109,
+   "athletes": [
+    {
+     "id": "8439",
+     "name": "Aaron Rodgers"
+    },
+    {
+     "id": "4047650",
+     "name": "DK Metcalf"
+    },
+    {
+     "id": "3116407",
+     "name": "Mason Rudolph"
+    },
+    {
+     "id": "9594",
+     "name": "Donte Whitner"
+    }
+   ],
+   "teams": [
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_091936571_3775503/ss_20261204_091936571_3775503.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T13:32:22.188Z"
+ "updated": "2026-12-04T14:26:56.413Z"
 }
