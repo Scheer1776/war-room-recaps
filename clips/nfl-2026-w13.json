@@ -1,0 +1,130 @@
+{
+ "clips": [
+  {
+   "id": 50684041,
+   "headline": "'Hasta la vista, baby': Donte Whitner dismisses playoffs for Rams",
+   "published": "2026-12-04T13:22:12Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 51,
+   "athletes": [
+    {
+     "id": "12483",
+     "name": "Matthew Stafford"
+    },
+    {
+     "id": "9594",
+     "name": "Donte Whitner"
+    }
+   ],
+   "teams": [
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_082214947_3775493/ss_20261204_082214947_3775493.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50681702,
+   "headline": "Chiefs outlast Rams on the road in back-and-forth battle",
+   "published": "2026-12-04T04:32:26Z",
+   "gameId": "401873096",
+   "playIds": [
+    "401873096689"
+   ],
+   "duration": 76,
+   "athletes": [
+    {
+     "id": "4567048",
+     "name": "Kenneth Walker III"
+    },
+    {
+     "id": "3139477",
+     "name": "Patrick Mahomes"
+    },
+    {
+     "id": "15847",
+     "name": "Travis Kelce"
+    },
+    {
+     "id": "4596363",
+     "name": "Kamren Kinchens"
+    },
+    {
+     "id": "4833029",
+     "name": "Max Klare"
+    },
+    {
+     "id": "3044859",
+     "name": "Chris Jones"
+    },
+    {
+     "id": "4249128",
+     "name": "Quentin Lake"
+    }
+   ],
+   "teams": [
+    "KC",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1204/1e824c8f-10b9-4da7-ac3d-ff05767c7612/1e824c8f-10b9-4da7-ac3d-ff05767c7612/playlist.m3u8"
+  },
+  {
+   "id": 50681627,
+   "headline": "Chris Jones' sack and Pat Mahomes' first down seal win for Chiefs",
+   "published": "2026-12-04T04:21:49Z",
+   "gameId": "401873096",
+   "playIds": [
+    "4018730963740"
+   ],
+   "duration": 43,
+   "athletes": [
+    {
+     "id": "3139477",
+     "name": "Patrick Mahomes"
+    },
+    {
+     "id": "3044859",
+     "name": "Chris Jones"
+    }
+   ],
+   "teams": [
+    "KC",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/16eb58eb-d7fe-45f8-9980-24af6aa10b96/16eb58eb-d7fe-45f8-9980-24af6aa10b96.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1204/16eb58eb-d7fe-45f8-9980-24af6aa10b96/16eb58eb-d7fe-45f8-9980-24af6aa10b96/playlist.m3u8"
+  },
+  {
+   "id": 50681349,
+   "headline": "Walker III leaps in for TD and Kelce gets 2-point conversion to delight of T-Swift",
+   "published": "2026-12-04T03:50:33Z",
+   "gameId": "401873096",
+   "playIds": [
+    "4018730963451"
+   ],
+   "duration": 46,
+   "athletes": [
+    {
+     "id": "4567048",
+     "name": "Kenneth Walker III"
+    },
+    {
+     "id": "15847",
+     "name": "Travis Kelce"
+    },
+    {
+     "id": "3139477",
+     "name": "Patrick Mahomes"
+    }
+   ],
+   "teams": [
+    "KC",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1204/cf98211c-d059-4b75-b5d9-0a7528d02ba1/cf98211c-d059-4b75-b5d9-0a7528d02ba1/playlist.m3u8"
+  }
+ ],
+ "updated": "2026-12-04T13:32:22.188Z"
+}
