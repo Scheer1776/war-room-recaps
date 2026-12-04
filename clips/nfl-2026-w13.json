@@ -169,7 +169,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_103048264_3775527/ss_20261204_103048264_3775527.mp4",
    "hls916": null
+  },
+  {
+   "id": 50684958,
+   "headline": "Dopp: Jalen Coker is a risky flex option if you roll with him",
+   "published": "2026-12-04T15:57:57Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 99,
+   "athletes": [
+    {
+     "id": "4695883",
+     "name": "Jalen Coker"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_105758646_3775544/ss_20261204_105758646_3775544.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T15:41:34.033Z"
+ "updated": "2026-12-04T16:12:04.759Z"
 }
