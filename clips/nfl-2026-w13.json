@@ -279,7 +279,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_113752611_3775564/ss_20261204_113752611_3775564.mp4",
    "hls916": null
+  },
+  {
+   "id": 50684973,
+   "headline": "Mike Clay ‘optimistic’ over Josh Downs’ fantasy outlook",
+   "published": "2026-12-04T16:00:44Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 96,
+   "athletes": [
+    {
+     "id": "4688813",
+     "name": "Josh Downs"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_110044786_3775546/ss_20261204_110044786_3775546.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-04T16:50:01.665Z"
+ "updated": "2026-12-04T16:56:31.455Z"
 }
