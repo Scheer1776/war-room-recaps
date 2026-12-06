@@ -779,7 +779,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/0b810e80-658c-45fa-a1c6-9e57d0c36608/0b810e80-658c-45fa-a1c6-9e57d0c36608.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/0b810e80-658c-45fa-a1c6-9e57d0c36608/0b810e80-658c-45fa-a1c6-9e57d0c36608/playlist.m3u8"
+  },
+  {
+   "id": 50708681,
+   "headline": "Josh Allen connects with Dalton Kincaid for a Bills TD",
+   "published": "2026-12-06T23:41:37Z",
+   "gameId": "401873105",
+   "playIds": [
+    "4018731052718"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "4385690",
+     "name": "Dalton Kincaid"
+    }
+   ],
+   "teams": [
+    "NE",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/f2f6389f-ec12-4921-8e1c-39d0747b14df/f2f6389f-ec12-4921-8e1c-39d0747b14df.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/f2f6389f-ec12-4921-8e1c-39d0747b14df/f2f6389f-ec12-4921-8e1c-39d0747b14df/playlist.m3u8"
   }
  ],
- "updated": "2026-12-06T23:42:04.703Z"
+ "updated": "2026-12-06T23:44:33.243Z"
 }
