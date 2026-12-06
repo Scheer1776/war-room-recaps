@@ -735,7 +735,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/63ccba07-9d00-44f7-9b38-5ea279fc6b9e.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/playlist.m3u8"
+  },
+  {
+   "id": 50708317,
+   "headline": "Live on FOX: Broncos keep crusing as RJ Harvey scores in 3rd",
+   "published": "2026-12-06T23:12:46Z",
+   "gameId": "401873103",
+   "playIds": [
+    "4018731032718"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4568490",
+     "name": "RJ Harvey"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "MIA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/10312cec-f030-4112-9ea8-9fadc0320899/10312cec-f030-4112-9ea8-9fadc0320899.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/10312cec-f030-4112-9ea8-9fadc0320899/10312cec-f030-4112-9ea8-9fadc0320899/playlist.m3u8"
   }
  ],
- "updated": "2026-12-06T23:06:55.176Z"
+ "updated": "2026-12-06T23:17:27.135Z"
 }
