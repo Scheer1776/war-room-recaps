@@ -757,7 +757,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/10312cec-f030-4112-9ea8-9fadc0320899/10312cec-f030-4112-9ea8-9fadc0320899.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/10312cec-f030-4112-9ea8-9fadc0320899/10312cec-f030-4112-9ea8-9fadc0320899/playlist.m3u8"
+  },
+  {
+   "id": 50708603,
+   "headline": "Live on FOX: Jonah Coleman's touchdown puts Broncos up by almost 40",
+   "published": "2026-12-06T23:37:51Z",
+   "gameId": "401873103",
+   "playIds": [
+    "4018731033197"
+   ],
+   "duration": 36,
+   "athletes": [
+    {
+     "id": "4702555",
+     "name": "Jonah Coleman"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "MIA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/0b810e80-658c-45fa-a1c6-9e57d0c36608/0b810e80-658c-45fa-a1c6-9e57d0c36608.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/0b810e80-658c-45fa-a1c6-9e57d0c36608/0b810e80-658c-45fa-a1c6-9e57d0c36608/playlist.m3u8"
   }
  ],
- "updated": "2026-12-06T23:17:27.135Z"
+ "updated": "2026-12-06T23:42:04.703Z"
 }
