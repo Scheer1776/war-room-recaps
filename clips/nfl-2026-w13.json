@@ -696,7 +696,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/aef47d3b-fe6d-4799-9087-16c21adf85de/aef47d3b-fe6d-4799-9087-16c21adf85de.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/aef47d3b-fe6d-4799-9087-16c21adf85de/aef47d3b-fe6d-4799-9087-16c21adf85de/playlist.m3u8"
+  },
+  {
+   "id": 50708060,
+   "headline": "Why Michael Florio has mixed emotions about Omarion Hampton's Week 13",
+   "published": "2026-12-06T22:56:15Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 70,
+   "athletes": [
+    {
+     "id": "4685382",
+     "name": "Omarion Hampton"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_florio_on_hampton/dm_261206_florio_on_hampton.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-06T22:57:47.047Z"
+ "updated": "2026-12-06T23:00:15.688Z"
 }
