@@ -713,7 +713,29 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_florio_on_hampton/dm_261206_florio_on_hampton.mp4",
    "hls916": null
+  },
+  {
+   "id": 50708153,
+   "headline": "Live on FOX: Pat Bryant doubles his TD total on the day",
+   "published": "2026-12-06T23:03:28Z",
+   "gameId": "401873103",
+   "playIds": [
+    "4018731032366"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4600981",
+     "name": "Pat Bryant"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "MIA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/63ccba07-9d00-44f7-9b38-5ea279fc6b9e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/63ccba07-9d00-44f7-9b38-5ea279fc6b9e/playlist.m3u8"
   }
  ],
- "updated": "2026-12-06T23:00:15.688Z"
+ "updated": "2026-12-06T23:06:55.176Z"
 }
