@@ -296,7 +296,407 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1204/ss_20261204_110044786_3775546/ss_20261204_110044786_3775546.mp4",
    "hls916": null
+  },
+  {
+   "id": 50707708,
+   "headline": "Live on CBS: Tommy DeVito finds Hunter Henry to restore Patriots' lead with TD",
+   "published": "2026-12-06T22:36:19Z",
+   "gameId": "401873105",
+   "playIds": [
+    "4018731051144"
+   ],
+   "duration": 20,
+   "athletes": [
+    {
+     "id": "3046439",
+     "name": "Hunter Henry"
+    }
+   ],
+   "teams": [
+    "NE",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/45f65b86-78a7-4f78-a9e1-9b3c5a6e0e95/playlist.m3u8"
+  },
+  {
+   "id": 50707665,
+   "headline": "Live on FOX: Bo Nix, Pat Bryant connect as Denver extends already favorable lead",
+   "published": "2026-12-06T22:31:02Z",
+   "gameId": "401873103",
+   "playIds": [
+    "4018731031869"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "4600981",
+     "name": "Pat Bryant"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "MIA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/1d01d7e4-0c01-4a43-992d-e0bb7eab291f/1d01d7e4-0c01-4a43-992d-e0bb7eab291f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/1d01d7e4-0c01-4a43-992d-e0bb7eab291f/1d01d7e4-0c01-4a43-992d-e0bb7eab291f/playlist.m3u8"
+  },
+  {
+   "id": 50707662,
+   "headline": "Florio: Croskey-Merritt has been an 'unsung hero' last several weeks",
+   "published": "2026-12-06T22:30:43Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 55,
+   "athletes": [
+    {
+     "id": "4575131",
+     "name": "Jacory Croskey-Merritt"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_fantasy_jcm/dm_261206_fantasy_jcm.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50707653,
+   "headline": "Live on CBS: Jordan Mason converts at the goal line for the Vikings",
+   "published": "2026-12-06T22:29:35Z",
+   "gameId": "401873106",
+   "playIds": [
+    "4018731061065"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4360569",
+     "name": "Jordan Mason"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "CAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/d752ead1-29b4-479e-bc32-a006b165e539/d752ead1-29b4-479e-bc32-a006b165e539.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/d752ead1-29b4-479e-bc32-a006b165e539/d752ead1-29b4-479e-bc32-a006b165e539/playlist.m3u8"
+  },
+  {
+   "id": 50707490,
+   "headline": "Why Eric Moody is excited about Cam Ward, Carnell Tate moving forward",
+   "published": "2026-12-06T22:16:37Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 74,
+   "athletes": [
+    {
+     "id": "4688380",
+     "name": "Cam Ward"
+    },
+    {
+     "id": "4871023",
+     "name": "Carnell Tate"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_fantasy_ward_and_tate/dm_261206_fantasy_ward_and_tate.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50707486,
+   "headline": "Live on FOX: Saquon Barkley rumbles in for his 2nd TD",
+   "published": "2026-12-06T22:16:30Z",
+   "gameId": "401873104",
+   "playIds": [
+    "4018731041478"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "3929630",
+     "name": "Saquon Barkley"
+    }
+   ],
+   "teams": [
+    "ARI",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/94f3c6c8-2211-46c1-9409-abd8e0910f32/94f3c6c8-2211-46c1-9409-abd8e0910f32.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/94f3c6c8-2211-46c1-9409-abd8e0910f32/94f3c6c8-2211-46c1-9409-abd8e0910f32/playlist.m3u8"
+  },
+  {
+   "id": 50707441,
+   "headline": "Live on FOX: Evan Engram scores Broncos' first touchdown",
+   "published": "2026-12-06T22:12:31Z",
+   "gameId": "401873103",
+   "playIds": [
+    "4018731031261"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "3051876",
+     "name": "Evan Engram"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "MIA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/dde0143b-3f64-480b-a8d8-0905631e65cb/dde0143b-3f64-480b-a8d8-0905631e65cb.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/dde0143b-3f64-480b-a8d8-0905631e65cb/dde0143b-3f64-480b-a8d8-0905631e65cb/playlist.m3u8"
+  },
+  {
+   "id": 50707409,
+   "headline": "Live on FOX: Saquon Barkley plows into the end zone for an Eagles TD",
+   "published": "2026-12-06T22:11:11Z",
+   "gameId": "401873104",
+   "playIds": [
+    "4018731041265"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "3929630",
+     "name": "Saquon Barkley"
+    }
+   ],
+   "teams": [
+    "ARI",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/d4d98e5d-0a56-4fec-8d7e-e200ce6e0866/d4d98e5d-0a56-4fec-8d7e-e200ce6e0866.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/d4d98e5d-0a56-4fec-8d7e-e200ce6e0866/d4d98e5d-0a56-4fec-8d7e-e200ce6e0866/playlist.m3u8"
+  },
+  {
+   "id": 50707324,
+   "headline": "Live on CBS: Khalil Shakir races into the endzone for a 61-yard Bills TD",
+   "published": "2026-12-06T22:03:29Z",
+   "gameId": "401873105",
+   "playIds": [
+    "401873105412"
+   ],
+   "duration": 44,
+   "athletes": [
+    {
+     "id": "4373678",
+     "name": "Khalil Shakir"
+    }
+   ],
+   "teams": [
+    "NE",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/e857d01f-7667-4b2b-a4b9-51b912f91b87/e857d01f-7667-4b2b-a4b9-51b912f91b87.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/e857d01f-7667-4b2b-a4b9-51b912f91b87/e857d01f-7667-4b2b-a4b9-51b912f91b87/playlist.m3u8"
+  },
+  {
+   "id": 50707304,
+   "headline": "Live on CBS: Justin Jefferson gets free for a 64-yard Vikings TD",
+   "published": "2026-12-06T21:59:59Z",
+   "gameId": "401873106",
+   "playIds": [
+    "401873106670"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4262921",
+     "name": "Justin Jefferson"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "CAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/eb67ff40-f832-4211-8529-f8e56b79a94f/eb67ff40-f832-4211-8529-f8e56b79a94f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/eb67ff40-f832-4211-8529-f8e56b79a94f/eb67ff40-f832-4211-8529-f8e56b79a94f/playlist.m3u8"
+  },
+  {
+   "id": 50707271,
+   "headline": "Live on CBS: Tommy DeVito lobs a pass to Eli Raridon for an early Patriots TD",
+   "published": "2026-12-06T21:56:03Z",
+   "gameId": "401873105",
+   "playIds": [
+    "401873105265"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    }
+   ],
+   "teams": [
+    "NE",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/e4bb447c-76d4-4156-9834-955ed9443f83/e4bb447c-76d4-4156-9834-955ed9443f83.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/e4bb447c-76d4-4156-9834-955ed9443f83/e4bb447c-76d4-4156-9834-955ed9443f83/playlist.m3u8"
+  },
+  {
+   "id": 50707261,
+   "headline": "Live on FOX: Slovis puts it on the money to McBride for a Cardinals TD",
+   "published": "2026-12-06T21:53:52Z",
+   "gameId": "401873104",
+   "playIds": [
+    "401873104885"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4361307",
+     "name": "Trey McBride"
+    },
+    {
+     "id": "4428512",
+     "name": "Kedon Slovis"
+    }
+   ],
+   "teams": [
+    "ARI",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/6e2a8a2e-8cff-4f2d-aac0-b3fe8ea470d8/6e2a8a2e-8cff-4f2d-aac0-b3fe8ea470d8.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/6e2a8a2e-8cff-4f2d-aac0-b3fe8ea470d8/6e2a8a2e-8cff-4f2d-aac0-b3fe8ea470d8/playlist.m3u8"
+  },
+  {
+   "id": 50707258,
+   "headline": "Live on FOX: Joe Milton zips it to DeVonta Smith for an Eagles TD",
+   "published": "2026-12-06T21:53:32Z",
+   "gameId": "401873104",
+   "playIds": [
+    "401873104598"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4241478",
+     "name": "DeVonta Smith"
+    }
+   ],
+   "teams": [
+    "ARI",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/9b8fb348-9999-4ff2-ba2b-f08760e28bc3/9b8fb348-9999-4ff2-ba2b-f08760e28bc3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/9b8fb348-9999-4ff2-ba2b-f08760e28bc3/9b8fb348-9999-4ff2-ba2b-f08760e28bc3/playlist.m3u8"
+  },
+  {
+   "id": 50707256,
+   "headline": "Live on FOX: Tyler Allgeier breaks tackles for a Cards TD",
+   "published": "2026-12-06T21:53:26Z",
+   "gameId": "401873104",
+   "playIds": [
+    "401873104358"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4373626",
+     "name": "Tyler Allgeier"
+    }
+   ],
+   "teams": [
+    "ARI",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/50d681a5-a9d5-42b3-bc62-b08646c98e2d/50d681a5-a9d5-42b3-bc62-b08646c98e2d.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/50d681a5-a9d5-42b3-bc62-b08646c98e2d/50d681a5-a9d5-42b3-bc62-b08646c98e2d/playlist.m3u8"
+  },
+  {
+   "id": 50707106,
+   "headline": "Eric Moody: You never bench a guy like Ja'Marr Chase in fantasy",
+   "published": "2026-12-06T21:43:30Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 83,
+   "athletes": [
+    {
+     "id": "4362628",
+     "name": "Ja'Marr Chase"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_Eric_Moody_You_never_bench_a_guy_like_JaMarr_Chase_in_fantasy/dm_261206_Eric_Moody_You_never_bench_a_guy_like_JaMarr_Chase_in_fantasy.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50707093,
+   "headline": "Washington Commanders vs. Tennessee Titans Game Highlights",
+   "published": "2026-12-06T21:40:48Z",
+   "gameId": "401873102",
+   "playIds": [
+    "40187310279"
+   ],
+   "duration": 71,
+   "athletes": [
+    {
+     "id": "2576980",
+     "name": "Marcus Mariota"
+    },
+    {
+     "id": "4575131",
+     "name": "Jacory Croskey-Merritt"
+    },
+    {
+     "id": "4688380",
+     "name": "Cam Ward"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/b9ca0cb8-c122-4935-91d9-26742e49ea3c/b9ca0cb8-c122-4935-91d9-26742e49ea3c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/b9ca0cb8-c122-4935-91d9-26742e49ea3c/b9ca0cb8-c122-4935-91d9-26742e49ea3c/playlist.m3u8"
+  },
+  {
+   "id": 50706984,
+   "headline": "Los Angeles Chargers vs. Tampa Bay Buccaneers - Game Highlights",
+   "published": "2026-12-06T21:30:59Z",
+   "gameId": "401873101",
+   "playIds": [
+    "4018731011017"
+   ],
+   "duration": 64,
+   "athletes": [],
+   "teams": [
+    "LAC",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/1c4cb650-a13b-4013-a1c6-0fd7994e1aef/1c4cb650-a13b-4013-a1c6-0fd7994e1aef.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/1c4cb650-a13b-4013-a1c6-0fd7994e1aef/1c4cb650-a13b-4013-a1c6-0fd7994e1aef/playlist.m3u8"
+  },
+  {
+   "id": 50706982,
+   "headline": "Cincinnati Bengals vs. Cleveland Browns: Game Highlights",
+   "published": "2026-12-06T21:30:48Z",
+   "gameId": "401873097",
+   "playIds": [
+    "401873097476"
+   ],
+   "duration": 61,
+   "athletes": [
+    {
+     "id": "3915535",
+     "name": "Denzel Ward"
+    },
+    {
+     "id": "4241463",
+     "name": "Jerry Jeudy"
+    },
+    {
+     "id": "4432762",
+     "name": "Shedeur Sanders"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/aef47d3b-fe6d-4799-9087-16c21adf85de/aef47d3b-fe6d-4799-9087-16c21adf85de.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/aef47d3b-fe6d-4799-9087-16c21adf85de/aef47d3b-fe6d-4799-9087-16c21adf85de/playlist.m3u8"
   }
  ],
- "updated": "2026-12-04T19:03:14.992Z"
+ "updated": "2026-12-06T22:57:47.047Z"
 }
