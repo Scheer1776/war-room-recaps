@@ -867,7 +867,22 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/0f034852-97e7-41d3-9343-5197a414e434/0f034852-97e7-41d3-9343-5197a414e434.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/0f034852-97e7-41d3-9343-5197a414e434/0f034852-97e7-41d3-9343-5197a414e434/playlist.m3u8"
+  },
+  {
+   "id": 50709111,
+   "headline": "Cardinals secure comeback win on Joe Milton's second INT",
+   "published": "2026-12-07T00:18:47Z",
+   "gameId": "401873104",
+   "playIds": [],
+   "duration": 40,
+   "athletes": [],
+   "teams": [
+    "ARI",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T00:15:46.858Z"
+ "updated": "2026-12-07T00:22:20.087Z"
 }
