@@ -1006,7 +1006,92 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/2ae3559b-2a9c-453a-a8cd-c6ed8bacf949/2ae3559b-2a9c-453a-a8cd-c6ed8bacf949.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/2ae3559b-2a9c-453a-a8cd-c6ed8bacf949/2ae3559b-2a9c-453a-a8cd-c6ed8bacf949/playlist.m3u8"
+  },
+  {
+   "id": 50709363,
+   "headline": "Tommy DeVito, Patriots stun Bills 26-24",
+   "published": "2026-12-07T00:39:47Z",
+   "gameId": "401873105",
+   "playIds": [
+    "4018731051144"
+   ],
+   "duration": 61,
+   "athletes": [
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    },
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    },
+    {
+     "id": "4379399",
+     "name": "James Cook III"
+    }
+   ],
+   "teams": [
+    "NE",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/060c2c46-692b-4b03-93cd-c9145de23fe5/060c2c46-692b-4b03-93cd-c9145de23fe5/playlist.m3u8"
+  },
+  {
+   "id": 50709176,
+   "headline": "Is Ladd McConkey finally a legit fantasy starter?",
+   "published": "2026-12-07T00:25:42Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 60,
+   "athletes": [
+    {
+     "id": "4612826",
+     "name": "Ladd McConkey"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_fantasy_Ladd_McConkey/dm_261206_fantasy_Ladd_McConkey.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50709110,
+   "headline": "Why Bucky Irving has earned matchup-proof fantasy status for Week 14",
+   "published": "2026-12-07T00:18:37Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 58,
+   "athletes": [
+    {
+     "id": "4596448",
+     "name": "Bucky Irving"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_Bucky_Irving_Wk_13/dm_261206_Bucky_Irving_Wk_13.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50709053,
+   "headline": "Why you should target Marcus Mariota as a fantasy QB streamer",
+   "published": "2026-12-07T00:13:10Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 68,
+   "athletes": [
+    {
+     "id": "4426348",
+     "name": "Jayden Daniels"
+    },
+    {
+     "id": "2576980",
+     "name": "Marcus Mariota"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_Daniels-Mariota/dm_261206_Daniels-Mariota.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-07T00:42:42.024Z"
+ "updated": "2026-12-07T00:45:12.443Z"
 }
