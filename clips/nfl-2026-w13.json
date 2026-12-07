@@ -1441,7 +1441,21 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1207/ss_20261207_093043267_3780949/ss_20261207_093043267_3780949.mp4",
    "hls916": null
+  },
+  {
+   "id": 50714066,
+   "headline": "Domonique Foxworth: Bengals' foundation is fragile",
+   "published": "2026-12-07T14:47:56Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 51,
+   "athletes": [],
+   "teams": [
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1207/ss_20261207_094757503_3780953/ss_20261207_094757503_3780953.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-07T14:37:05.683Z"
+ "updated": "2026-12-07T14:59:33.248Z"
 }
