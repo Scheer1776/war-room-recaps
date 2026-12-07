@@ -882,7 +882,51 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/7b40c9a5-e1bf-4e33-8cd3-1ec1250e41e9/playlist.m3u8"
+  },
+  {
+   "id": 50709146,
+   "headline": "Live on CBS: Bryce Young connects with Tetairoa McMillan for a TD",
+   "published": "2026-12-07T00:22:22Z",
+   "gameId": "401873106",
+   "playIds": [
+    "4018731063204"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4685472",
+     "name": "Tetairoa McMillan"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "CAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/02cd6c1d-4a65-49db-8f8c-99d95c110c83/02cd6c1d-4a65-49db-8f8c-99d95c110c83/playlist.m3u8"
+  },
+  {
+   "id": 50709116,
+   "headline": "Live on CBS: Bryce Young finds Darren Waller for a TD",
+   "published": "2026-12-07T00:19:33Z",
+   "gameId": "401873106",
+   "playIds": [
+    "4018731063752"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "CAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/5871f030-1b2b-48f7-9516-671465f4c6f4/5871f030-1b2b-48f7-9516-671465f4c6f4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/5871f030-1b2b-48f7-9516-671465f4c6f4/5871f030-1b2b-48f7-9516-671465f4c6f4/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T00:22:20.087Z"
+ "updated": "2026-12-07T00:26:57.805Z"
 }
