@@ -845,7 +845,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1206/1f273500-1ad4-4222-9ad9-55d741034cdf/1f273500-1ad4-4222-9ad9-55d741034cdf.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1206/1f273500-1ad4-4222-9ad9-55d741034cdf/1f273500-1ad4-4222-9ad9-55d741034cdf/playlist.m3u8"
+  },
+  {
+   "id": 50709049,
+   "headline": "Live on CBS: James Cook's TD gives Bills first lead of the game",
+   "published": "2026-12-07T00:12:23Z",
+   "gameId": "401873105",
+   "playIds": [
+    "4018731053322"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4379399",
+     "name": "James Cook III"
+    }
+   ],
+   "teams": [
+    "NE",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/0f034852-97e7-41d3-9343-5197a414e434/0f034852-97e7-41d3-9343-5197a414e434.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/0f034852-97e7-41d3-9343-5197a414e434/0f034852-97e7-41d3-9343-5197a414e434/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T00:13:09.183Z"
+ "updated": "2026-12-07T00:15:46.858Z"
 }
