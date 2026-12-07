@@ -1324,7 +1324,85 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/5f39386f-56ff-41af-a50b-47e1bca370fd/5f39386f-56ff-41af-a50b-47e1bca370fd.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/5f39386f-56ff-41af-a50b-47e1bca370fd/5f39386f-56ff-41af-a50b-47e1bca370fd/playlist.m3u8"
+  },
+  {
+   "id": 50711281,
+   "headline": "DK Metcalf comes down with an acrobatic catch",
+   "published": "2026-12-07T04:31:17Z",
+   "gameId": "401873107",
+   "playIds": [
+    "401873107316"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4047650",
+     "name": "DK Metcalf"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/ef42c3c1-4468-4cde-b8c1-3aed77095e86/ef42c3c1-4468-4cde-b8c1-3aed77095e86.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/ef42c3c1-4468-4cde-b8c1-3aed77095e86/ef42c3c1-4468-4cde-b8c1-3aed77095e86/playlist.m3u8"
+  },
+  {
+   "id": 50711278,
+   "headline": "Steelers beat Texans on Chris Boswell's walk-off field goal",
+   "published": "2026-12-07T04:31:05Z",
+   "gameId": "401873107",
+   "playIds": [
+    "4018731073917"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "17372",
+     "name": "Chris Boswell"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/6e61050e-4555-465d-8f98-6e54a47a0e78/6e61050e-4555-465d-8f98-6e54a47a0e78.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/6e61050e-4555-465d-8f98-6e54a47a0e78/6e61050e-4555-465d-8f98-6e54a47a0e78/playlist.m3u8"
+  },
+  {
+   "id": 50711191,
+   "headline": "Steelers kick walk-off field goal, beat Texans to improve to 8-4",
+   "published": "2026-12-07T04:19:52Z",
+   "gameId": "401873107",
+   "playIds": [
+    "4018731071275"
+   ],
+   "duration": 56,
+   "athletes": [
+    {
+     "id": "4432577",
+     "name": "CJ Stroud"
+    },
+    {
+     "id": "3116407",
+     "name": "Mason Rudolph"
+    },
+    {
+     "id": "3873935",
+     "name": "Jamel Dean"
+    },
+    {
+     "id": "17372",
+     "name": "Chris Boswell"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/6a240dde-f546-4095-8faf-dd9ad589d588/6a240dde-f546-4095-8faf-dd9ad589d588.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/6a240dde-f546-4095-8faf-dd9ad589d588/6a240dde-f546-4095-8faf-dd9ad589d588/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T04:22:56.817Z"
+ "updated": "2026-12-07T09:45:15.512Z"
 }
