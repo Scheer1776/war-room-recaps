@@ -1154,7 +1154,45 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/a13319f9-86dd-4a37-97a9-e4632ab14b9d/a13319f9-86dd-4a37-97a9-e4632ab14b9d.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/a13319f9-86dd-4a37-97a9-e4632ab14b9d/a13319f9-86dd-4a37-97a9-e4632ab14b9d/playlist.m3u8"
+  },
+  {
+   "id": 50709503,
+   "headline": "Carolina Panthers vs. Minnesota Vikings: Game Highlight",
+   "published": "2026-12-07T00:58:42Z",
+   "gameId": "401873106",
+   "playIds": [
+    "401873106670"
+   ],
+   "duration": 60,
+   "athletes": [
+    {
+     "id": "3042519",
+     "name": "Aaron Jones Sr"
+    },
+    {
+     "id": "2576925",
+     "name": "Darren Waller"
+    },
+    {
+     "id": "4685472",
+     "name": "Tetairoa McMillan"
+    },
+    {
+     "id": "4262921",
+     "name": "Justin Jefferson"
+    },
+    {
+     "id": "4360569",
+     "name": "Jordan Mason"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "CAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/7994f0d1-f579-4549-8930-d6ccce6de34e/7994f0d1-f579-4549-8930-d6ccce6de34e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/7994f0d1-f579-4549-8930-d6ccce6de34e/7994f0d1-f579-4549-8930-d6ccce6de34e/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T00:54:15.956Z"
+ "updated": "2026-12-07T01:04:52.658Z"
 }
