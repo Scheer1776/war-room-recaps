@@ -1091,7 +1091,48 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_Daniels-Mariota/dm_261206_Daniels-Mariota.mp4",
    "hls916": null
+  },
+  {
+   "id": 50709387,
+   "headline": "Why you can rest easy starting Jordan Love in fantasy",
+   "published": "2026-12-07T00:40:35Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 52,
+   "athletes": [
+    {
+     "id": "4036378",
+     "name": "Jordan Love"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_fantasy_Jordan_Love/dm_261206_fantasy_Jordan_Love.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50709259,
+   "headline": "Why Isaiah Likely should remain locked in as your fantasy TE",
+   "published": "2026-12-07T00:35:59Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 58,
+   "athletes": [],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_fantasy_Isaiah_Likely/dm_261206_fantasy_Isaiah_Likely.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50709225,
+   "headline": "Is Rome Odunze's fantasy breakout sustainable in the coming weeks?",
+   "published": "2026-12-07T00:30:41Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 59,
+   "athletes": [],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1206/dm_261206_fantasy_Rome_Odunze/dm_261206_fantasy_Rome_Odunze.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-07T00:45:12.443Z"
+ "updated": "2026-12-07T00:47:47.308Z"
 }
