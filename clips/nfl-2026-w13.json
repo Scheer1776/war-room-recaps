@@ -1192,7 +1192,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/7994f0d1-f579-4549-8930-d6ccce6de34e/7994f0d1-f579-4549-8930-d6ccce6de34e.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/7994f0d1-f579-4549-8930-d6ccce6de34e/7994f0d1-f579-4549-8930-d6ccce6de34e/playlist.m3u8"
+  },
+  {
+   "id": 50710279,
+   "headline": "Live on NBC: D.K. Metcalf comes down with an acrobatic catch",
+   "published": "2026-12-07T02:11:33Z",
+   "gameId": "401873107",
+   "playIds": [
+    "401873107316"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4047650",
+     "name": "DK Metcalf"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/e7ccf5d3-1ab4-4529-ac36-4fd2867af23e/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T01:04:52.658Z"
+ "updated": "2026-12-07T02:15:36.375Z"
 }
