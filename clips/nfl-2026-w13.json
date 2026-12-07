@@ -1236,7 +1236,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/17175d32-836f-4b35-904a-b423034b0e6f/17175d32-836f-4b35-904a-b423034b0e6f.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/17175d32-836f-4b35-904a-b423034b0e6f/17175d32-836f-4b35-904a-b423034b0e6f/playlist.m3u8"
+  },
+  {
+   "id": 50710681,
+   "headline": "Live on NBC: Mason Rudolph finds Pat Freiermuth for a Steelers touchdown",
+   "published": "2026-12-07T02:55:16Z",
+   "gameId": "401873107",
+   "playIds": [
+    "4018731072103"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4361411",
+     "name": "Pat Freiermuth"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1207/051e7e6b-e48a-4c2c-a97c-7de638067b7b/051e7e6b-e48a-4c2c-a97c-7de638067b7b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1207/051e7e6b-e48a-4c2c-a97c-7de638067b7b/051e7e6b-e48a-4c2c-a97c-7de638067b7b/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T02:20:14.590Z"
+ "updated": "2026-12-07T02:58:44.083Z"
 }
