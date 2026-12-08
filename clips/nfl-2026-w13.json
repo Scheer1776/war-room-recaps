@@ -1455,7 +1455,211 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1207/ss_20261207_094757503_3780953/ss_20261207_094757503_3780953.mp4",
    "hls916": null
+  },
+  {
+   "id": 50720120,
+   "headline": "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
+   "published": "2026-12-08T06:15:01Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 106,
+   "athletes": [],
+   "teams": [
+    "DAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/514a28fe-a09b-47c8-a6b1-86cdde4e19c3/514a28fe-a09b-47c8-a6b1-86cdde4e19c3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1208/514a28fe-a09b-47c8-a6b1-86cdde4e19c3/514a28fe-a09b-47c8-a6b1-86cdde4e19c3/playlist.m3u8"
+  },
+  {
+   "id": 50719382,
+   "headline": "Seahawks run rampant, blow out Cowboys 36-10 on MNF",
+   "published": "2026-12-08T04:07:29Z",
+   "gameId": "401873108",
+   "playIds": [
+    "401873108116"
+   ],
+   "duration": 80,
+   "athletes": [
+    {
+     "id": "3120358",
+     "name": "Uchenna Nwosu"
+    },
+    {
+     "id": "4576297",
+     "name": "AJ Barner"
+    },
+    {
+     "id": "4426385",
+     "name": "Zach Charbonnet"
+    },
+    {
+     "id": "4575431",
+     "name": "Devon Witherspoon"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/e653dd39-eac9-4983-b7b9-aeb03a948979/e653dd39-eac9-4983-b7b9-aeb03a948979.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1208/e653dd39-eac9-4983-b7b9-aeb03a948979/e653dd39-eac9-4983-b7b9-aeb03a948979/playlist.m3u8"
+  },
+  {
+   "id": 50719351,
+   "headline": "Shaq's ritual backfires on his Cowboys",
+   "published": "2026-12-08T04:06:08Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 74,
+   "athletes": [
+    {
+     "id": "1428",
+     "name": "Peyton Manning"
+    },
+    {
+     "id": "5526",
+     "name": "Eli Manning"
+    },
+    {
+     "id": "614",
+     "name": "Shaquille O'Neal"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1207/ss_20261207_230608851_3781961/ss_20261207_230608851_3781961.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50719274,
+   "headline": "Dak tosses his second pick under duress for third turnover",
+   "published": "2026-12-08T03:57:35Z",
+   "gameId": "401873108",
+   "playIds": [
+    "4018731083467"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "3120358",
+     "name": "Uchenna Nwosu"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/28253de2-bafa-42f5-8df7-2264b499f993/28253de2-bafa-42f5-8df7-2264b499f993.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1208/28253de2-bafa-42f5-8df7-2264b499f993/28253de2-bafa-42f5-8df7-2264b499f993/playlist.m3u8"
+  },
+  {
+   "id": 50719197,
+   "headline": "Cowboys' offense stalls as Dak throws a goal-line INT",
+   "published": "2026-12-08T03:52:08Z",
+   "gameId": "401873108",
+   "playIds": [
+    "4018731083061"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4575431",
+     "name": "Devon Witherspoon"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/dd5bea89-05b1-4c3a-a560-e9c1f67e6f7d/dd5bea89-05b1-4c3a-a560-e9c1f67e6f7d.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1208/dd5bea89-05b1-4c3a-a560-e9c1f67e6f7d/dd5bea89-05b1-4c3a-a560-e9c1f67e6f7d/playlist.m3u8"
+  },
+  {
+   "id": 50718692,
+   "headline": "Tom Brady gets Eli Manning in trouble on MNF",
+   "published": "2026-12-08T02:35:29Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 48,
+   "athletes": [
+    {
+     "id": "5526",
+     "name": "Eli Manning"
+    },
+    {
+     "id": "1428",
+     "name": "Peyton Manning"
+    },
+    {
+     "id": "2330",
+     "name": "Tom Brady"
+    }
+   ],
+   "teams": [
+    "SEA",
+    "DAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1207/ss_20261207_213530017_3781816/ss_20261207_213530017_3781816.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50718673,
+   "headline": "AJ Barner botches celebration after his second TD",
+   "published": "2026-12-08T02:32:21Z",
+   "gameId": "401873108",
+   "playIds": [
+    "4018731081744"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4576297",
+     "name": "AJ Barner"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/723a7666-228e-46e9-bdbe-9939d5122b79/723a7666-228e-46e9-bdbe-9939d5122b79.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1208/723a7666-228e-46e9-bdbe-9939d5122b79/723a7666-228e-46e9-bdbe-9939d5122b79/playlist.m3u8"
+  },
+  {
+   "id": 50718576,
+   "headline": "Zach Charbonnet slashes in for his second rushing TD",
+   "published": "2026-12-08T02:16:03Z",
+   "gameId": "401873108",
+   "playIds": [
+    "4018731081321"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4426385",
+     "name": "Zach Charbonnet"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1208/6dcbe29b-bd37-48a6-9c28-eb1d427ffb90/6dcbe29b-bd37-48a6-9c28-eb1d427ffb90.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1208/6dcbe29b-bd37-48a6-9c28-eb1d427ffb90/6dcbe29b-bd37-48a6-9c28-eb1d427ffb90/playlist.m3u8"
   }
  ],
- "updated": "2026-12-07T15:16:01.599Z"
+ "updated": "2026-12-08T11:48:01.873Z"
 }
