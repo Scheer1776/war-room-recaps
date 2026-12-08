@@ -1,0 +1,262 @@
+{
+ "platform": "sleeper",
+ "league": "Elite’s FFL",
+ "week": 13,
+ "myTeamId": 8,
+ "games": [
+  {
+   "win": {
+    "id": 8,
+    "name": "Ryan’s Daddy",
+    "pts": 162.9,
+    "left": 0
+   },
+   "lose": {
+    "id": 6,
+    "name": "Jeremiyah Loves trash",
+    "pts": 147.6,
+    "left": 12.7
+   },
+   "margin": 15.3
+  },
+  {
+   "win": {
+    "id": 9,
+    "name": "Chuba mis huevos!",
+    "pts": 141.2,
+    "left": 30.6
+   },
+   "lose": {
+    "id": 10,
+    "name": "Booty Bandits",
+    "pts": 121.6,
+    "left": 2.9
+   },
+   "margin": 19.6
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "gibbbaayyyyyyy ",
+    "pts": 127.5,
+    "left": 26.9
+   },
+   "lose": {
+    "id": 7,
+    "name": "Cornhole Taint",
+    "pts": 126.7,
+    "left": 22.6
+   },
+   "margin": 0.8
+  },
+  {
+   "win": {
+    "id": 1,
+    "name": "CDs Dak Shots",
+    "pts": 122.7,
+    "left": 0
+   },
+   "lose": {
+    "id": 2,
+    "name": "BAD BEAT",
+    "pts": 89.8,
+    "left": 24.5
+   },
+   "margin": 32.9
+  },
+  {
+   "win": {
+    "id": 3,
+    "name": "Taken these DakShotz",
+    "pts": 120.5,
+    "left": 24.2
+   },
+   "lose": {
+    "id": 4,
+    "name": "Maye Dicker Down",
+    "pts": 103.6,
+    "left": 2.6
+   },
+   "margin": 16.9
+  }
+ ],
+ "high": {
+  "id": 8,
+  "name": "Ryan’s Daddy",
+  "pts": 162.9,
+  "left": 0,
+  "star": {
+   "id": "11620",
+   "n": "Rome Odunze",
+   "pos": "WR",
+   "nfl": "CHI",
+   "act": 29.9
+  }
+ },
+ "low": {
+  "id": 2,
+  "name": "BAD BEAT",
+  "pts": 89.8,
+  "left": 24.5
+ },
+ "close": {
+  "win": {
+   "id": 5,
+   "name": "gibbbaayyyyyyy ",
+   "pts": 127.5,
+   "left": 26.9
+  },
+  "lose": {
+   "id": 7,
+   "name": "Cornhole Taint",
+   "pts": 126.7,
+   "left": 22.6
+  },
+  "margin": 0.8
+ },
+ "blow": {
+  "win": {
+   "id": 1,
+   "name": "CDs Dak Shots",
+   "pts": 122.7,
+   "left": 0
+  },
+  "lose": {
+   "id": 2,
+   "name": "BAD BEAT",
+   "pts": 89.8,
+   "left": 24.5
+  },
+  "margin": 32.9
+ },
+ "mvp": {
+  "player": {
+   "id": "6794",
+   "n": "Justin Jefferson",
+   "pos": "WR",
+   "nfl": "MIN",
+   "act": 44.9
+  },
+  "team": {
+   "id": 9,
+   "name": "Chuba mis huevos!",
+   "pts": 141.2,
+   "left": 30.6
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 9,
+   "name": "Chuba mis huevos!",
+   "pts": 141.2,
+   "left": 30.6
+  },
+  "bench": {
+   "id": "1166",
+   "n": "Kirk Cousins",
+   "pos": "QB",
+   "nfl": "MIN",
+   "act": 22.7
+  }
+ },
+ "standings": [
+  {
+   "id": 1,
+   "name": "CDs Dak Shots",
+   "w": 9,
+   "l": 4,
+   "t": 0,
+   "pf": 1832.1,
+   "odds": 100
+  },
+  {
+   "id": 5,
+   "name": "gibbbaayyyyyyy ",
+   "w": 8,
+   "l": 5,
+   "t": 0,
+   "pf": 1868.8,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Maye Dicker Down",
+   "w": 8,
+   "l": 5,
+   "t": 0,
+   "pf": 1853.4,
+   "odds": 100
+  },
+  {
+   "id": 3,
+   "name": "Taken these DakShotz",
+   "w": 8,
+   "l": 5,
+   "t": 0,
+   "pf": 1778.9,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Booty Bandits",
+   "w": 7,
+   "l": 6,
+   "t": 0,
+   "pf": 1837,
+   "odds": 97
+  },
+  {
+   "id": 9,
+   "name": "Chuba mis huevos!",
+   "w": 6,
+   "l": 7,
+   "t": 0,
+   "pf": 1655.4,
+   "odds": 53.3
+  },
+  {
+   "id": 2,
+   "name": "BAD BEAT",
+   "w": 5,
+   "l": 8,
+   "t": 0,
+   "pf": 1767.7,
+   "odds": 20.1
+  },
+  {
+   "id": 8,
+   "name": "Ryan’s Daddy",
+   "w": 5,
+   "l": 8,
+   "t": 0,
+   "pf": 1691.1,
+   "odds": 15.1
+  },
+  {
+   "id": 7,
+   "name": "Cornhole Taint",
+   "w": 5,
+   "l": 8,
+   "t": 0,
+   "pf": 1649.1,
+   "odds": 13.8
+  },
+  {
+   "id": 6,
+   "name": "Jeremiyah Loves trash",
+   "w": 4,
+   "l": 9,
+   "t": 0,
+   "pf": 1712,
+   "odds": 0.8
+  }
+ ],
+ "next": {
+  "week": 14,
+  "a": "Maye Dicker Down",
+  "b": "Ryan’s Daddy",
+  "pa": 143.5,
+  "pb": 144.1,
+  "wa": 0.493
+ }
+}
