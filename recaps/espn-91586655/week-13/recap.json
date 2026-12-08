@@ -1,0 +1,262 @@
+{
+ "platform": "espn",
+ "league": "Tampa Bay Gridiron Gauntlet League",
+ "week": 13,
+ "myTeamId": 5,
+ "games": [
+  {
+   "win": {
+    "id": 9,
+    "name": "Bennett's Best Team",
+    "pts": 126.8,
+    "left": 15.9
+   },
+   "lose": {
+    "id": 7,
+    "name": "Thomas's Talented Team",
+    "pts": 72.9,
+    "left": 55.5
+   },
+   "margin": 53.9
+  },
+  {
+   "win": {
+    "id": 10,
+    "name": "Manifestation",
+    "pts": 124.7,
+    "left": 26.2
+   },
+   "lose": {
+    "id": 4,
+    "name": "Courtney's Calculated Team",
+    "pts": 120.8,
+    "left": 21
+   },
+   "margin": 3.9
+  },
+  {
+   "win": {
+    "id": 2,
+    "name": "Mudd Dawgzzz",
+    "pts": 104,
+    "left": 7.7
+   },
+   "lose": {
+    "id": 8,
+    "name": "Tung tung tung sahur",
+    "pts": 90.6,
+    "left": 34.2
+   },
+   "margin": 13.4
+  },
+  {
+   "win": {
+    "id": 3,
+    "name": "Antonio's Angry Team",
+    "pts": 101,
+    "left": 20.5
+   },
+   "lose": {
+    "id": 1,
+    "name": "Korey's Top-Notch Team",
+    "pts": 62.6,
+    "left": 42
+   },
+   "margin": 38.4
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "Chicken n burritos ",
+    "pts": 97.3,
+    "left": 13.2
+   },
+   "lose": {
+    "id": 6,
+    "name": "Sandra's Smart Team",
+    "pts": 71.4,
+    "left": 32.4
+   },
+   "margin": 25.8
+  }
+ ],
+ "high": {
+  "id": 9,
+  "name": "Bennett's Best Team",
+  "pts": 126.8,
+  "left": 15.9,
+  "star": {
+   "id": "4262921",
+   "n": "Justin Jefferson",
+   "pos": "WR",
+   "nfl": "MIN",
+   "act": 40.9
+  }
+ },
+ "low": {
+  "id": 1,
+  "name": "Korey's Top-Notch Team",
+  "pts": 62.6,
+  "left": 42
+ },
+ "close": {
+  "win": {
+   "id": 10,
+   "name": "Manifestation",
+   "pts": 124.7,
+   "left": 26.2
+  },
+  "lose": {
+   "id": 4,
+   "name": "Courtney's Calculated Team",
+   "pts": 120.8,
+   "left": 21
+  },
+  "margin": 3.9
+ },
+ "blow": {
+  "win": {
+   "id": 9,
+   "name": "Bennett's Best Team",
+   "pts": 126.8,
+   "left": 15.9
+  },
+  "lose": {
+   "id": 7,
+   "name": "Thomas's Talented Team",
+   "pts": 72.9,
+   "left": 55.5
+  },
+  "margin": 53.9
+ },
+ "mvp": {
+  "player": {
+   "id": "4262921",
+   "n": "Justin Jefferson",
+   "pos": "WR",
+   "nfl": "MIN",
+   "act": 40.9
+  },
+  "team": {
+   "id": 9,
+   "name": "Bennett's Best Team",
+   "pts": 126.8,
+   "left": 15.9
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 7,
+   "name": "Thomas's Talented Team",
+   "pts": 72.9,
+   "left": 55.5
+  },
+  "bench": {
+   "id": "4431299",
+   "n": "Rome Odunze",
+   "pos": "WR",
+   "nfl": "CHI",
+   "act": 29.9
+  }
+ },
+ "standings": [
+  {
+   "id": 2,
+   "name": "Mudd Dawgzzz",
+   "w": 10,
+   "l": 3,
+   "t": 0,
+   "pf": 1574.9,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Manifestation",
+   "w": 10,
+   "l": 3,
+   "t": 0,
+   "pf": 1570.3,
+   "odds": 100
+  },
+  {
+   "id": 5,
+   "name": "Chicken n burritos ",
+   "w": 9,
+   "l": 4,
+   "t": 0,
+   "pf": 1537.9,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Courtney's Calculated Team",
+   "w": 8,
+   "l": 5,
+   "t": 0,
+   "pf": 1585.7,
+   "odds": 100
+  },
+  {
+   "id": 8,
+   "name": "Tung tung tung sahur",
+   "w": 7,
+   "l": 6,
+   "t": 0,
+   "pf": 1509.9,
+   "odds": 99.8
+  },
+  {
+   "id": 9,
+   "name": "Bennett's Best Team",
+   "w": 7,
+   "l": 6,
+   "t": 0,
+   "pf": 1464.4,
+   "odds": 92.6
+  },
+  {
+   "id": 7,
+   "name": "Thomas's Talented Team",
+   "w": 6,
+   "l": 7,
+   "t": 0,
+   "pf": 1435.8,
+   "odds": 7.6
+  },
+  {
+   "id": 1,
+   "name": "Korey's Top-Notch Team",
+   "w": 4,
+   "l": 9,
+   "t": 0,
+   "pf": 1388.9,
+   "odds": 0
+  },
+  {
+   "id": 3,
+   "name": "Antonio's Angry Team",
+   "w": 4,
+   "l": 9,
+   "t": 0,
+   "pf": 1324.5,
+   "odds": 0
+  },
+  {
+   "id": 6,
+   "name": "Sandra's Smart Team",
+   "w": 0,
+   "l": 13,
+   "t": 0,
+   "pf": 1050.9,
+   "odds": 0
+  }
+ ],
+ "next": {
+  "week": 14,
+  "a": "Mudd Dawgzzz",
+  "b": "Thomas's Talented Team",
+  "pa": 133.7,
+  "pb": 127.9,
+  "wa": 0.566
+ }
+}
