@@ -268,7 +268,26 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_114504016_3785897/ss_20261211_114504016_3785897.mp4",
    "hls916": null
+  },
+  {
+   "id": 50753238,
+   "headline": "Dan Campbell confirms plan to play Wagner vs. Titans",
+   "published": "2026-12-11T17:55:29Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "14979",
+     "name": "Bobby Wagner"
+    }
+   ],
+   "teams": [
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_125530085_3785946/ss_20261211_125530085_3785946.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-11T16:59:42.226Z"
+ "updated": "2026-12-11T18:04:04.016Z"
 }
