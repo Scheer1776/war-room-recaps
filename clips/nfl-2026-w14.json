@@ -287,7 +287,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_125530085_3785946/ss_20261211_125530085_3785946.mp4",
    "hls916": null
+  },
+  {
+   "id": 50752382,
+   "headline": "Mike Clay: Travis Etienne Jr. has to show something vs. Panthers",
+   "published": "2026-12-11T16:11:45Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 109,
+   "athletes": [
+    {
+     "id": "4239996",
+     "name": "Travis Etienne Jr"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_111146270_3785877/ss_20261211_111146270_3785877.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-11T18:04:04.016Z"
+ "updated": "2026-12-11T20:00:34.073Z"
 }
