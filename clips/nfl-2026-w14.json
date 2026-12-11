@@ -216,7 +216,28 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_111400747_3785879/ss_20261211_111400747_3785879.mp4",
    "hls916": null
+  },
+  {
+   "id": 50752375,
+   "headline": "Why Mike Clay sees Emeka Egbuka as a solid flex option in Week 14",
+   "published": "2026-12-11T16:07:36Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 109,
+   "athletes": [
+    {
+     "id": "4567750",
+     "name": "Emeka Egbuka"
+    },
+    {
+     "id": "3052587",
+     "name": "Baker Mayfield"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_110737617_3785872/ss_20261211_110737617_3785872.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-11T16:47:08.919Z"
+ "updated": "2026-12-11T16:51:19.397Z"
 }
