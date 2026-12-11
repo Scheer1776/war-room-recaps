@@ -1,0 +1,205 @@
+{
+ "clips": [
+  {
+   "id": 50752373,
+   "headline": "Skip Bayless: Shedeur Sanders is the biggest draft steal since Tom Brady",
+   "published": "2026-12-11T16:06:55Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 119,
+   "athletes": [
+    {
+     "id": "4432762",
+     "name": "Shedeur Sanders"
+    }
+   ],
+   "teams": [
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_110656106_3785871/ss_20261211_110656106_3785871.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50752235,
+   "headline": "Stephen A.: 'I believe in Caleb Williams against anybody'",
+   "published": "2026-12-11T15:33:19Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 96,
+   "athletes": [
+    {
+     "id": "4431611",
+     "name": "Caleb Williams"
+    }
+   ],
+   "teams": [
+    "CHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_103320282_3785853/ss_20261211_103320282_3785853.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50751887,
+   "headline": "Why Whitner says Vikings aren't a Super Bowl threat with Kirk Cousins",
+   "published": "2026-12-11T14:37:59Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 52,
+   "athletes": [
+    {
+     "id": "9594",
+     "name": "Donte Whitner"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_093800807_3785812/ss_20261211_093800807_3785812.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50751522,
+   "headline": "Orlovsky doesn't expect Patriots to make playoffs with 'stagnant' offense",
+   "published": "2026-12-11T13:32:06Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 49,
+   "athletes": [
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    },
+    {
+     "id": "4431452",
+     "name": "Drake Maye"
+    }
+   ],
+   "teams": [
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_083207074_3785772/ss_20261211_083207074_3785772.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50748919,
+   "headline": "Andres Borregales' 60-yard FG inches Pats closer to Vikings",
+   "published": "2026-12-11T04:46:45Z",
+   "gameId": "401873109",
+   "playIds": [
+    "4018731093089"
+   ],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "4569923",
+     "name": "Andy Borregales"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/07d0f623-18ae-4b57-accc-b2d1181571e1/07d0f623-18ae-4b57-accc-b2d1181571e1.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1211/07d0f623-18ae-4b57-accc-b2d1181571e1/07d0f623-18ae-4b57-accc-b2d1181571e1/playlist.m3u8"
+  },
+  {
+   "id": 50748887,
+   "headline": "Minnesota Vikings vs. New England Patriots: Game Highlights",
+   "published": "2026-12-11T04:37:39Z",
+   "gameId": "401873109",
+   "playIds": [
+    "401873109774"
+   ],
+   "duration": 79,
+   "athletes": [
+    {
+     "id": "4686772",
+     "name": "Christian Gonzalez"
+    },
+    {
+     "id": "5082397",
+     "name": "Jacob Thomas"
+    },
+    {
+     "id": "4036133",
+     "name": "TJ Hockenson"
+    },
+    {
+     "id": "4360569",
+     "name": "Jordan Mason"
+    },
+    {
+     "id": "2574056",
+     "name": "Kevin Byard"
+    },
+    {
+     "id": "4428930",
+     "name": "Craig Woodson"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1211/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5/625a4732-4b2b-4fe3-9c7d-03f86ba53ad5/playlist.m3u8"
+  },
+  {
+   "id": 50748817,
+   "headline": "Jacob Thomas comes up with a game-sealing INT for the Vikings",
+   "published": "2026-12-11T04:29:26Z",
+   "gameId": "401873109",
+   "playIds": [
+    "4018731094241"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "5082397",
+     "name": "Jacob Thomas"
+    },
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/186433b5-1b56-43f4-871f-1bef7c2f61c3/186433b5-1b56-43f4-871f-1bef7c2f61c3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1211/186433b5-1b56-43f4-871f-1bef7c2f61c3/186433b5-1b56-43f4-871f-1bef7c2f61c3/playlist.m3u8"
+  },
+  {
+   "id": 50748334,
+   "headline": "Aaron Jones Sr. loses the ball and the Patriots' defense recovers it",
+   "published": "2026-12-11T03:43:00Z",
+   "gameId": "401873109",
+   "playIds": [
+    "4018731092955"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "2574056",
+     "name": "Kevin Byard"
+    },
+    {
+     "id": "3042519",
+     "name": "Aaron Jones Sr"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b/playlist.m3u8"
+  }
+ ],
+ "updated": "2026-12-11T16:20:53.490Z"
+}
