@@ -237,7 +237,24 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_110737617_3785872/ss_20261211_110737617_3785872.mp4",
    "hls916": null
+  },
+  {
+   "id": 50752400,
+   "headline": "What is Justin Jefferson's fantasy ceiling with Kirk Cousins?",
+   "published": "2026-12-11T16:16:59Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 90,
+   "athletes": [
+    {
+     "id": "4262921",
+     "name": "Justin Jefferson"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_111659849_3785882/ss_20261211_111659849_3785882.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-11T16:51:19.397Z"
+ "updated": "2026-12-11T16:55:31.571Z"
 }
