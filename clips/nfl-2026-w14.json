@@ -199,7 +199,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1211/3189038f-31c4-4444-8d15-1e582bc1b82b/3189038f-31c4-4444-8d15-1e582bc1b82b/playlist.m3u8"
+  },
+  {
+   "id": 50752389,
+   "headline": "Why Field Yates expects Josh Jacobs' best game of the season vs. Bills",
+   "published": "2026-12-11T16:13:59Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 80,
+   "athletes": [
+    {
+     "id": "4047365",
+     "name": "Josh Jacobs"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_111400747_3785879/ss_20261211_111400747_3785879.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-11T16:20:53.490Z"
+ "updated": "2026-12-11T16:47:08.919Z"
 }
