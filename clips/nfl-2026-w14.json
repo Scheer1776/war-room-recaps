@@ -321,7 +321,385 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1211/ss_20261211_110943165_3785874/ss_20261211_110943165_3785874.mp4",
    "hls916": null
+  },
+  {
+   "id": 50777664,
+   "headline": "Week 14's top plays from a wild NFL Sunday",
+   "published": "2026-12-14T05:26:49Z",
+   "gameId": "",
+   "playIds": [
+    "4018731112412"
+   ],
+   "duration": 113,
+   "athletes": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    },
+    {
+     "id": "4430878",
+     "name": "Jaxon Smith-Njigba"
+    },
+    {
+     "id": "4038946",
+     "name": "Troy Dye"
+    },
+    {
+     "id": "5081335",
+     "name": "Drew Stevens"
+    },
+    {
+     "id": "2985659",
+     "name": "Wil Lutz"
+    },
+    {
+     "id": "4243331",
+     "name": "Cade Otton"
+    },
+    {
+     "id": "4431611",
+     "name": "Caleb Williams"
+    },
+    {
+     "id": "4035483",
+     "name": "Dexter Lawrence II"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "CHI",
+    "BUF",
+    "SEA",
+    "CIN",
+    "TB",
+    "LAC",
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_002650909_3790476/ss_20261214_002650909_3790476.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50777511,
+   "headline": "Josh Allen, Bills erase 17-point deficit to stun Packers",
+   "published": "2026-12-14T04:51:07Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731221869"
+   ],
+   "duration": 71,
+   "athletes": [
+    {
+     "id": "4379399",
+     "name": "James Cook III"
+    },
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    },
+    {
+     "id": "4241476",
+     "name": "Tyrell Shavers"
+    },
+    {
+     "id": "4701936",
+     "name": "Matthew Golden"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/e453eaf8-01d6-4438-b50c-88179c4aaa74/e453eaf8-01d6-4438-b50c-88179c4aaa74.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/e453eaf8-01d6-4438-b50c-88179c4aaa74/e453eaf8-01d6-4438-b50c-88179c4aaa74/playlist.m3u8"
+  },
+  {
+   "id": 50777506,
+   "headline": "Josh Allen pushes into end zone to give Bills late lead",
+   "published": "2026-12-14T04:50:20Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731224240"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/d2213b32-4a85-435b-9bb2-7b978cc0e402/d2213b32-4a85-435b-9bb2-7b978cc0e402.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/d2213b32-4a85-435b-9bb2-7b978cc0e402/d2213b32-4a85-435b-9bb2-7b978cc0e402/playlist.m3u8"
+  },
+  {
+   "id": 50777480,
+   "headline": "James Cook III scampers in for 34-yard score to pull Bills closer",
+   "published": "2026-12-14T04:44:00Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731223126"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4379399",
+     "name": "James Cook III"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/bf0f5dbb-fc5c-48a5-81f4-8f2d78c1d53e/playlist.m3u8"
+  },
+  {
+   "id": 50777410,
+   "headline": "Josh Allen finds Tyrell Shavers in the back of the end zone",
+   "published": "2026-12-14T04:36:49Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731223691"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "4241476",
+     "name": "Tyrell Shavers"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/6d6992c2-8443-4896-a6ee-0ac7f847f863/6d6992c2-8443-4896-a6ee-0ac7f847f863.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/6d6992c2-8443-4896-a6ee-0ac7f847f863/6d6992c2-8443-4896-a6ee-0ac7f847f863/playlist.m3u8"
+  },
+  {
+   "id": 50777331,
+   "headline": "Jordan Love hits Matthew Golden in stride for his 2nd TD of the night",
+   "published": "2026-12-14T04:12:11Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731223454"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4701936",
+     "name": "Matthew Golden"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/ba3d4fd7-e7e1-4924-a6f6-0ebeaf75cc8f/ba3d4fd7-e7e1-4924-a6f6-0ebeaf75cc8f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/ba3d4fd7-e7e1-4924-a6f6-0ebeaf75cc8f/ba3d4fd7-e7e1-4924-a6f6-0ebeaf75cc8f/playlist.m3u8"
+  },
+  {
+   "id": 50777001,
+   "headline": "Josh Allen finds Khalil Shakir for a Bills TD before halftime",
+   "published": "2026-12-14T03:07:08Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731222230"
+   ],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/f780a470-a3d7-4b3d-9887-c2e826cb41a0/f780a470-a3d7-4b3d-9887-c2e826cb41a0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/f780a470-a3d7-4b3d-9887-c2e826cb41a0/f780a470-a3d7-4b3d-9887-c2e826cb41a0/playlist.m3u8"
+  },
+  {
+   "id": 50776901,
+   "headline": "Matthew Golden speeds into end zone untouched for a Packers TD",
+   "published": "2026-12-14T02:54:21Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731221869"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4701936",
+     "name": "Matthew Golden"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a/5accfa6a-5864-44a5-b4bd-e2506b8c8b3a/playlist.m3u8"
+  },
+  {
+   "id": 50776779,
+   "headline": "Live on NBC: Jordan Love keeps it himself for a Packers TD",
+   "published": "2026-12-14T02:39:08Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731221555"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4036378",
+     "name": "Jordan Love"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/f438a3b6-6dec-4820-ab2e-241581cbcc4a/f438a3b6-6dec-4820-ab2e-241581cbcc4a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/f438a3b6-6dec-4820-ab2e-241581cbcc4a/f438a3b6-6dec-4820-ab2e-241581cbcc4a/playlist.m3u8"
+  },
+  {
+   "id": 50776701,
+   "headline": "Live on NBC: Josh Jacobs barrels in for a Packers touchdown",
+   "published": "2026-12-14T02:21:50Z",
+   "gameId": "401873122",
+   "playIds": [
+    "4018731221044"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4047365",
+     "name": "Josh Jacobs"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/29649ca1-710c-4446-8c23-d657cdf32989/29649ca1-710c-4446-8c23-d657cdf32989.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/29649ca1-710c-4446-8c23-d657cdf32989/29649ca1-710c-4446-8c23-d657cdf32989/playlist.m3u8"
+  },
+  {
+   "id": 50776655,
+   "headline": "Can Bryce Young be trusted for the fantasy playoffs?",
+   "published": "2026-12-14T02:14:04Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 54,
+   "athletes": [
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1213/dm_261213_Bryce_Young/dm_261213_Bryce_Young.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50776596,
+   "headline": "Live on NBC: James Cook III dives into the end zone for a Bills TD",
+   "published": "2026-12-14T02:09:20Z",
+   "gameId": "401873122",
+   "playIds": [
+    "401873122397"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4379399",
+     "name": "James Cook III"
+    }
+   ],
+   "teams": [
+    "GB",
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/1279e61c-caf2-49f0-879c-7d41d3dcface/1279e61c-caf2-49f0-879c-7d41d3dcface.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/1279e61c-caf2-49f0-879c-7d41d3dcface/1279e61c-caf2-49f0-879c-7d41d3dcface/playlist.m3u8"
+  },
+  {
+   "id": 50776537,
+   "headline": "Anthony Richardson is QB1 material for his Week 15 matchup",
+   "published": "2026-12-14T02:04:09Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 58,
+   "athletes": [
+    {
+     "id": "4429084",
+     "name": "Anthony Richardson Sr"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1213/dm_261213_Anthony_Richardson/dm_261213_Anthony_Richardson.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50776469,
+   "headline": "Why Kyle Monangai is set up for a strong finish to the season",
+   "published": "2026-12-14T01:58:29Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 94,
+   "athletes": [
+    {
+     "id": "4608686",
+     "name": "Kyle Monangai"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1213/dm_261213_monangai/dm_261213_monangai.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50776398,
+   "headline": "Nico Collins rounding into form for the fantasy playoffs",
+   "published": "2026-12-14T01:53:28Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 55,
+   "athletes": [
+    {
+     "id": "4258173",
+     "name": "Nico Collins"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1213/dm_261213_nico_collins/dm_261213_nico_collins.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50775829,
+   "headline": "JSN torches Giants with 171 yards, 3 TDs in blowout win",
+   "published": "2026-12-14T00:52:59Z",
+   "gameId": "401873121",
+   "playIds": [
+    "4018731212352"
+   ],
+   "duration": 67,
+   "athletes": [
+    {
+     "id": "4430878",
+     "name": "Jaxon Smith-Njigba"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/d11a4268-3664-4b5b-a0fa-515de3b50f72/d11a4268-3664-4b5b-a0fa-515de3b50f72.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/d11a4268-3664-4b5b-a0fa-515de3b50f72/d11a4268-3664-4b5b-a0fa-515de3b50f72/playlist.m3u8"
   }
  ],
- "updated": "2026-12-11T21:51:19.505Z"
+ "updated": "2026-12-14T06:48:20.091Z"
 }
