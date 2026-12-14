@@ -883,7 +883,39 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_113844022_3790634/ss_20261214_113844022_3790634.mp4",
    "hls916": null
+  },
+  {
+   "id": 50781705,
+   "headline": "Is MNF matchup vs. Jaguars a make-or-break game for Steelers?",
+   "published": "2026-12-14T17:30:03Z",
+   "gameId": "401873123",
+   "playIds": [],
+   "duration": 85,
+   "athletes": [
+    {
+     "id": "4360310",
+     "name": "Trevor Lawrence"
+    },
+    {
+     "id": "3116407",
+     "name": "Mason Rudolph"
+    },
+    {
+     "id": "12689",
+     "name": "Pat McAfee"
+    },
+    {
+     "id": "12423",
+     "name": "Darius Butler"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_123005176_3790707/ss_20261214_123005176_3790707.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-14T16:51:33.275Z"
+ "updated": "2026-12-14T17:37:52.253Z"
 }
