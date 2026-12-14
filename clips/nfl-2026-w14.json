@@ -915,7 +915,34 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_123005176_3790707/ss_20261214_123005176_3790707.mp4",
    "hls916": null
+  },
+  {
+   "id": 50782000,
+   "headline": "Bill OT Dion Dawkins: The world needs to understand that Josh Allen never left",
+   "published": "2026-12-14T18:20:20Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 145,
+   "athletes": [
+    {
+     "id": "3051324",
+     "name": "Dion Dawkins"
+    },
+    {
+     "id": "12689",
+     "name": "Pat McAfee"
+    },
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    }
+   ],
+   "teams": [
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_132020716_3790732/ss_20261214_132020716_3790732.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-14T17:37:52.253Z"
+ "updated": "2026-12-14T18:28:11.940Z"
 }
