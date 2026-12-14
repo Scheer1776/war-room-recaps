@@ -809,7 +809,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_105213903_3790611/ss_20261214_105213903_3790611.mp4",
    "hls916": null
+  },
+  {
+   "id": 50781178,
+   "headline": "Should fantasy managers have buyer's remorse with Ja'Marr Chase?",
+   "published": "2026-12-14T16:30:39Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 65,
+   "athletes": [
+    {
+     "id": "4362628",
+     "name": "Ja'Marr Chase"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_113039953_3790628/ss_20261214_113039953_3790628.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-14T15:58:49.666Z"
+ "updated": "2026-12-14T16:43:09.401Z"
 }
