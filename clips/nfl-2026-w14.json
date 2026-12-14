@@ -699,7 +699,84 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1214/d11a4268-3664-4b5b-a0fa-515de3b50f72/d11a4268-3664-4b5b-a0fa-515de3b50f72.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1214/d11a4268-3664-4b5b-a0fa-515de3b50f72/d11a4268-3664-4b5b-a0fa-515de3b50f72/playlist.m3u8"
+  },
+  {
+   "id": 50780440,
+   "headline": "Is Sirianni on the hot seat after Eagles loss to Colts?",
+   "published": "2026-12-14T15:01:47Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 80,
+   "athletes": [
+    {
+     "id": "8511",
+     "name": "Domonique Foxworth"
+    }
+   ],
+   "teams": [
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_100148190_3790587/ss_20261214_100148190_3790587.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50779959,
+   "headline": "'Get Up' crew full of praise for Shedeur Sanders after win over Falcons",
+   "published": "2026-12-14T14:12:43Z",
+   "gameId": "401873110",
+   "playIds": [],
+   "duration": 77,
+   "athletes": [
+    {
+     "id": "4432762",
+     "name": "Shedeur Sanders"
+    }
+   ],
+   "teams": [
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_091243658_3790559/ss_20261214_091243658_3790559.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50779921,
+   "headline": "Domonique Foxworth upset with officiating in Bengals-Chiefs",
+   "published": "2026-12-14T14:06:42Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 55,
+   "athletes": [
+    {
+     "id": "8511",
+     "name": "Domonique Foxworth"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "KC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_090642983_3790558/ss_20261214_090642983_3790558.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50779481,
+   "headline": "What did Josh Allen, Bills prove in win over Packers?",
+   "published": "2026-12-14T13:27:55Z",
+   "gameId": "401873122",
+   "playIds": [],
+   "duration": 72,
+   "athletes": [
+    {
+     "id": "3918298",
+     "name": "Josh Allen"
+    }
+   ],
+   "teams": [
+    "BUF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_082758820_3790553/ss_20261214_082758820_3790553.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-14T07:00:31.299Z"
+ "updated": "2026-12-14T15:34:21.461Z"
 }
