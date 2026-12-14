@@ -790,7 +790,26 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_102819465_3790600/ss_20261214_102819465_3790600.mp4",
    "hls916": null
+  },
+  {
+   "id": 50780874,
+   "headline": "Stephen A.: The AFC doesn't fear the Chiefs as it has in years past",
+   "published": "2026-12-14T15:52:12Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 57,
+   "athletes": [
+    {
+     "id": "3139477",
+     "name": "Patrick Mahomes"
+    }
+   ],
+   "teams": [
+    "KC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/ss_20261214_105213903_3790611/ss_20261214_105213903_3790611.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-14T15:50:36.135Z"
+ "updated": "2026-12-14T15:58:49.666Z"
 }
