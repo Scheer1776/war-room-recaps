@@ -1,0 +1,321 @@
+{
+ "platform": "espn",
+ "league": "Ball on the Spectrum",
+ "week": 14,
+ "myTeamId": 11,
+ "games": [
+  {
+   "win": {
+    "id": 7,
+    "name": "Injured Team Enjoy Free Win",
+    "pts": 190.7,
+    "left": 0
+   },
+   "lose": {
+    "id": 16,
+    "name": "Prime Time Miggy",
+    "pts": 121,
+    "left": 21.2
+   },
+   "margin": 69.7
+  },
+  {
+   "win": {
+    "id": 4,
+    "name": "Veiny dih",
+    "pts": 167.6,
+    "left": 0
+   },
+   "lose": {
+    "id": 1,
+    "name": "See Y'all at the Casino",
+    "pts": 90.4,
+    "left": 21.3
+   },
+   "margin": 77.3
+  },
+  {
+   "win": {
+    "id": 6,
+    "name": "Jacking Goff",
+    "pts": 158.8,
+    "left": 14.6
+   },
+   "lose": {
+    "id": 9,
+    "name": "Skattebubu",
+    "pts": 93.2,
+    "left": 24.7
+   },
+   "margin": 65.6
+  },
+  {
+   "win": {
+    "id": 12,
+    "name": "                              .",
+    "pts": 141.4,
+    "left": 15.2
+   },
+   "lose": {
+    "id": 5,
+    "name": "Rigger JEW'Marr",
+    "pts": 115,
+    "left": 15.7
+   },
+   "margin": 26.4
+  },
+  {
+   "win": {
+    "id": 10,
+    "name": "Herbo the Turbo",
+    "pts": 139.1,
+    "left": 8.2
+   },
+   "lose": {
+    "id": 13,
+    "name": "Nerdy Diggers",
+    "pts": 80.5,
+    "left": 31.3
+   },
+   "margin": 58.6
+  },
+  {
+   "win": {
+    "id": 2,
+    "name": "DIGGA D",
+    "pts": 127.2,
+    "left": 2.7
+   },
+   "lose": {
+    "id": 14,
+    "name": "Rugntuggies",
+    "pts": 76.3,
+    "left": 51.6
+   },
+   "margin": 51
+  },
+  {
+   "win": {
+    "id": 11,
+    "name": "🥜So Much I Phillip Rivers",
+    "pts": 124.7,
+    "left": 17.5
+   },
+   "lose": {
+    "id": 15,
+    "name": "Strib Club💈",
+    "pts": 88.6,
+    "left": 18.2
+   },
+   "margin": 36.1
+  }
+ ],
+ "high": {
+  "id": 7,
+  "name": "Injured Team Enjoy Free Win",
+  "pts": 190.7,
+  "left": 0,
+  "star": {
+   "id": "4241416",
+   "n": "Chuba Hubbard",
+   "pos": "RB",
+   "nfl": "CAR",
+   "act": 46.5
+  }
+ },
+ "low": {
+  "id": 14,
+  "name": "Rugntuggies",
+  "pts": 76.3,
+  "left": 51.6
+ },
+ "close": {
+  "win": {
+   "id": 12,
+   "name": "                              .",
+   "pts": 141.4,
+   "left": 15.2
+  },
+  "lose": {
+   "id": 5,
+   "name": "Rigger JEW'Marr",
+   "pts": 115,
+   "left": 15.7
+  },
+  "margin": 26.4
+ },
+ "blow": {
+  "win": {
+   "id": 4,
+   "name": "Veiny dih",
+   "pts": 167.6,
+   "left": 0
+  },
+  "lose": {
+   "id": 1,
+   "name": "See Y'all at the Casino",
+   "pts": 90.4,
+   "left": 21.3
+  },
+  "margin": 77.3
+ },
+ "mvp": {
+  "player": {
+   "id": "4241416",
+   "n": "Chuba Hubbard",
+   "pos": "RB",
+   "nfl": "CAR",
+   "act": 46.5
+  },
+  "team": {
+   "id": 7,
+   "name": "Injured Team Enjoy Free Win",
+   "pts": 190.7,
+   "left": 0
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 14,
+   "name": "Rugntuggies",
+   "pts": 76.3,
+   "left": 51.6
+  },
+  "bench": {
+   "id": "3912547",
+   "n": "Sam Darnold",
+   "pos": "QB",
+   "nfl": "SEA",
+   "act": 41.8
+  }
+ },
+ "standings": [
+  {
+   "id": 7,
+   "name": "Injured Team Enjoy Free Win",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1860.8,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Veiny dih",
+   "w": 10,
+   "l": 4,
+   "t": 0,
+   "pf": 1746,
+   "odds": 100
+  },
+  {
+   "id": 11,
+   "name": "🥜So Much I Phillip Rivers",
+   "w": 9,
+   "l": 5,
+   "t": 0,
+   "pf": 1838.7,
+   "odds": 100
+  },
+  {
+   "id": 13,
+   "name": "Nerdy Diggers",
+   "w": 9,
+   "l": 5,
+   "t": 0,
+   "pf": 1605.2,
+   "odds": 100
+  },
+  {
+   "id": 6,
+   "name": "Jacking Goff",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1748.5,
+   "odds": 100
+  },
+  {
+   "id": 16,
+   "name": "Prime Time Miggy",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1680.8,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Herbo the Turbo",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1632.8,
+   "odds": 100
+  },
+  {
+   "id": 2,
+   "name": "DIGGA D",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1645.6,
+   "odds": 0
+  },
+  {
+   "id": 15,
+   "name": "Strib Club💈",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1591,
+   "odds": 0
+  },
+  {
+   "id": 12,
+   "name": "                              .",
+   "w": 6,
+   "l": 8,
+   "t": 0,
+   "pf": 1506.7,
+   "odds": 0
+  },
+  {
+   "id": 5,
+   "name": "Rigger JEW'Marr",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1663.4,
+   "odds": 0
+  },
+  {
+   "id": 1,
+   "name": "See Y'all at the Casino",
+   "w": 4,
+   "l": 10,
+   "t": 0,
+   "pf": 1457.3,
+   "odds": 0
+  },
+  {
+   "id": 9,
+   "name": "Skattebubu",
+   "w": 3,
+   "l": 11,
+   "t": 0,
+   "pf": 1491.8,
+   "odds": 0
+  },
+  {
+   "id": 14,
+   "name": "Rugntuggies",
+   "w": 3,
+   "l": 11,
+   "t": 0,
+   "pf": 1425.2,
+   "odds": 0
+  }
+ ],
+ "next": null
+}
