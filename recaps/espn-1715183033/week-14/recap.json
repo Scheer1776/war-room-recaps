@@ -1,0 +1,255 @@
+{
+ "platform": "espn",
+ "league": "Pittsburgh Beginner H2H Points PPR League",
+ "week": 14,
+ "myTeamId": 5,
+ "games": [
+  {
+   "win": {
+    "id": 6,
+    "name": "Jordan Loves to throw meatballs",
+    "pts": 144.1,
+    "left": 18
+   },
+   "lose": {
+    "id": 10,
+    "name": "Aotearoa Team ",
+    "pts": 111.5,
+    "left": 23.5
+   },
+   "margin": 32.7
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "Diddy plower",
+    "pts": 135.3,
+    "left": 13.8
+   },
+   "lose": {
+    "id": 2,
+    "name": "Rizzy Ryan",
+    "pts": 124.7,
+    "left": 10.5
+   },
+   "margin": 10.5
+  },
+  {
+   "win": {
+    "id": 4,
+    "name": "Siphilis Seals",
+    "pts": 128.5,
+    "left": 28.1
+   },
+   "lose": {
+    "id": 7,
+    "name": "Aiden's Astounding Team",
+    "pts": 66.9,
+    "left": 39.6
+   },
+   "margin": 61.6
+  },
+  {
+   "win": {
+    "id": 9,
+    "name": "Dalton's Daring Team",
+    "pts": 114.2,
+    "left": 20.8
+   },
+   "lose": {
+    "id": 8,
+    "name": "Brittney's Best Team",
+    "pts": 113.8,
+    "left": 79.9
+   },
+   "margin": 0.3
+  },
+  {
+   "win": {
+    "id": 1,
+    "name": "014",
+    "pts": 73.2,
+    "left": 39.5
+   },
+   "lose": {
+    "id": 3,
+    "name": "Red Tide",
+    "pts": 53.6,
+    "left": 8.8
+   },
+   "margin": 19.6
+  }
+ ],
+ "high": {
+  "id": 6,
+  "name": "Jordan Loves to throw meatballs",
+  "pts": 144.1,
+  "left": 18,
+  "star": {
+   "id": "4426502",
+   "n": "Drake London",
+   "pos": "WR",
+   "nfl": "ATL",
+   "act": 26.6
+  }
+ },
+ "low": {
+  "id": 3,
+  "name": "Red Tide",
+  "pts": 53.6,
+  "left": 8.8
+ },
+ "close": {
+  "win": {
+   "id": 9,
+   "name": "Dalton's Daring Team",
+   "pts": 114.2,
+   "left": 20.8
+  },
+  "lose": {
+   "id": 8,
+   "name": "Brittney's Best Team",
+   "pts": 113.8,
+   "left": 79.9
+  },
+  "margin": 0.3
+ },
+ "blow": {
+  "win": {
+   "id": 4,
+   "name": "Siphilis Seals",
+   "pts": 128.5,
+   "left": 28.1
+  },
+  "lose": {
+   "id": 7,
+   "name": "Aiden's Astounding Team",
+   "pts": 66.9,
+   "left": 39.6
+  },
+  "margin": 61.6
+ },
+ "mvp": {
+  "player": {
+   "id": "4430878",
+   "n": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "nfl": "SEA",
+   "act": 42.1
+  },
+  "team": {
+   "id": 5,
+   "name": "Diddy plower",
+   "pts": 135.3,
+   "left": 13.8
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 8,
+   "name": "Brittney's Best Team",
+   "pts": 113.8,
+   "left": 79.9
+  },
+  "bench": {
+   "id": "4241416",
+   "n": "Chuba Hubbard",
+   "pos": "RB",
+   "nfl": "CAR",
+   "act": 39.5
+  }
+ },
+ "standings": [
+  {
+   "id": 2,
+   "name": "Rizzy Ryan",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1862.5,
+   "odds": 100
+  },
+  {
+   "id": 6,
+   "name": "Jordan Loves to throw meatballs",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1663.2,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Siphilis Seals",
+   "w": 10,
+   "l": 4,
+   "t": 0,
+   "pf": 2034.7,
+   "odds": 100
+  },
+  {
+   "id": 5,
+   "name": "Diddy plower",
+   "w": 10,
+   "l": 4,
+   "t": 0,
+   "pf": 1766.7,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Aotearoa Team ",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1586.9,
+   "odds": 100
+  },
+  {
+   "id": 1,
+   "name": "014",
+   "w": 6,
+   "l": 8,
+   "t": 0,
+   "pf": 1539,
+   "odds": 100
+  },
+  {
+   "id": 9,
+   "name": "Dalton's Daring Team",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1456.1,
+   "odds": 0
+  },
+  {
+   "id": 3,
+   "name": "Red Tide",
+   "w": 4,
+   "l": 10,
+   "t": 0,
+   "pf": 1236.9,
+   "odds": 0
+  },
+  {
+   "id": 7,
+   "name": "Aiden's Astounding Team",
+   "w": 4,
+   "l": 10,
+   "t": 0,
+   "pf": 1209.4,
+   "odds": 0
+  },
+  {
+   "id": 8,
+   "name": "Brittney's Best Team",
+   "w": 1,
+   "l": 13,
+   "t": 0,
+   "pf": 1137.1,
+   "odds": 0
+  }
+ ],
+ "next": null
+}
