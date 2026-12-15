@@ -954,7 +954,324 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1214/dm_261214_Play_fantasy_in_the_NFL_playoffs_Be_the_last_team_standing_rev/dm_261214_Play_fantasy_in_the_NFL_playoffs_Be_the_last_team_standing_rev.mp4",
    "hls916": null
+  },
+  {
+   "id": 50790994,
+   "headline": "Sonny Styles joins McAfee, details adjustment from college to NFL",
+   "published": "2026-12-15T18:52:14Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 138,
+   "athletes": [
+    {
+     "id": "5081807",
+     "name": "Sonny Styles"
+    },
+    {
+     "id": "12689",
+     "name": "Pat McAfee"
+    }
+   ],
+   "teams": [
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_135215262_3791879/ss_20261215_135215262_3791879.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789829,
+   "headline": "Should fantasy managers consider sitting Derrick Henry?",
+   "published": "2026-12-15T16:03:38Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 76,
+   "athletes": [
+    {
+     "id": "3043078",
+     "name": "Derrick Henry"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_110338855_3791741/ss_20261215_110338855_3791741.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789822,
+   "headline": "Field Yates: I'm not playing Bo Nix this week",
+   "published": "2026-12-15T16:01:21Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 146,
+   "athletes": [],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_110122823_3791740/ss_20261215_110122823_3791740.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789755,
+   "headline": "Is Quentin Johnston a worthwhile fantasy play this week?",
+   "published": "2026-12-15T15:49:56Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 94,
+   "athletes": [
+    {
+     "id": "4429025",
+     "name": "Quentin Johnston"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_104957683_3791731/ss_20261215_104957683_3791731.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789710,
+   "headline": "Is Ted Hurst III a good fantasy candidate down the stretch?",
+   "published": "2026-12-15T15:43:04Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 126,
+   "athletes": [
+    {
+     "id": "5220680",
+     "name": "Ted Hurst III"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_104305499_3791702/ss_20261215_104305499_3791702.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789698,
+   "headline": "Dopp: Pat Bryant is legitimately the Broncos' WR1",
+   "published": "2026-12-15T15:40:30Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 78,
+   "athletes": [
+    {
+     "id": "4600981",
+     "name": "Pat Bryant"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_104031089_3791699/ss_20261215_104031089_3791699.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789565,
+   "headline": "Why Stephen A. hopes Steelers miss playoffs",
+   "published": "2026-12-15T15:23:51Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 133,
+   "athletes": [
+    {
+     "id": "3116407",
+     "name": "Mason Rudolph"
+    },
+    {
+     "id": "8439",
+     "name": "Aaron Rodgers"
+    }
+   ],
+   "teams": [
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_102352647_3791691/ss_20261215_102352647_3791691.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789441,
+   "headline": "Steve Smith Sr.: JSN could be the Jerry Rice of our time",
+   "published": "2026-12-15T14:55:22Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "2622",
+     "name": "Steve Smith Sr"
+    },
+    {
+     "id": "4430878",
+     "name": "Jaxon Smith-Njigba"
+    }
+   ],
+   "teams": [
+    "SEA"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_095523987_3791669/ss_20261215_095523987_3791669.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50789235,
+   "headline": "Trevor Lawrence reports concussion symptoms after win over Steelers",
+   "published": "2026-12-15T14:27:48Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 54,
+   "athletes": [
+    {
+     "id": "4360310",
+     "name": "Trevor Lawrence"
+    },
+    {
+     "id": "13977",
+     "name": "Cameron Heyward"
+    }
+   ],
+   "teams": [
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_092750818_3791661/ss_20261215_092750818_3791661.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50788949,
+   "headline": "Are the Steelers worse without Aaron Rodgers?",
+   "published": "2026-12-15T13:29:09Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 126,
+   "athletes": [
+    {
+     "id": "8439",
+     "name": "Aaron Rodgers"
+    },
+    {
+     "id": "2055",
+     "name": "Jeff Saturday"
+    }
+   ],
+   "teams": [
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_082910637_3791648/ss_20261215_082910637_3791648.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50786518,
+   "headline": "Travis Hunter addresses on-field exchange with DK Metcalf",
+   "published": "2026-12-15T05:09:01Z",
+   "gameId": "401873123",
+   "playIds": [],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4685415",
+     "name": "Travis Hunter"
+    },
+    {
+     "id": "4047650",
+     "name": "DK Metcalf"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1215/ss_20261215_000902166_3791536/ss_20261215_000902166_3791536.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50786409,
+   "headline": "DK Metcalf and Travis Hunter get chippy in the fourth quarter",
+   "published": "2026-12-15T04:49:47Z",
+   "gameId": "401873123",
+   "playIds": [],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "4685415",
+     "name": "Travis Hunter"
+    },
+    {
+     "id": "4047650",
+     "name": "DK Metcalf"
+    }
+   ],
+   "teams": [
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1215/23af2778-642e-432e-bbca-fdcc695732f9/23af2778-642e-432e-bbca-fdcc695732f9/playlist.m3u8"
+  },
+  {
+   "id": 50786285,
+   "headline": "Big-man INT! Cam Heyward picks off Trevor Lawrence",
+   "published": "2026-12-15T04:33:33Z",
+   "gameId": "401873123",
+   "playIds": [],
+   "duration": 44,
+   "athletes": [],
+   "teams": [
+    "JAX",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/7711e97a-1d46-446a-835b-c169b4c3a03c/7711e97a-1d46-446a-835b-c169b4c3a03c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1215/7711e97a-1d46-446a-835b-c169b4c3a03c/7711e97a-1d46-446a-835b-c169b4c3a03c/playlist.m3u8"
+  },
+  {
+   "id": 50786157,
+   "headline": "Travis Hunter lays out to intercept Mason Rudolph's pass",
+   "published": "2026-12-15T04:18:45Z",
+   "gameId": "401873123",
+   "playIds": [
+    "4018731233321"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4685415",
+     "name": "Travis Hunter"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/5e2cf978-8c7d-4379-b1d3-9b82ab9c551b/5e2cf978-8c7d-4379-b1d3-9b82ab9c551b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1215/5e2cf978-8c7d-4379-b1d3-9b82ab9c551b/5e2cf978-8c7d-4379-b1d3-9b82ab9c551b/playlist.m3u8"
+  },
+  {
+   "id": 50786146,
+   "headline": "Jaguars make easy work of Steelers in the rain on MNF",
+   "published": "2026-12-15T04:17:26Z",
+   "gameId": "401873123",
+   "playIds": [
+    "4018731231539"
+   ],
+   "duration": 56,
+   "athletes": [
+    {
+     "id": "4685415",
+     "name": "Travis Hunter"
+    },
+    {
+     "id": "4241985",
+     "name": "JK Dobbins"
+    },
+    {
+     "id": "3915239",
+     "name": "Josh Hines-Allen"
+    },
+    {
+     "id": "4360310",
+     "name": "Trevor Lawrence"
+    },
+    {
+     "id": "4882093",
+     "name": "Bhayshul Tuten"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1215/7fb0ef4d-21f1-4619-b194-8b1f84dcd961/7fb0ef4d-21f1-4619-b194-8b1f84dcd961.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1215/7fb0ef4d-21f1-4619-b194-8b1f84dcd961/7fb0ef4d-21f1-4619-b194-8b1f84dcd961/playlist.m3u8"
   }
  ],
- "updated": "2026-12-14T21:04:59.454Z"
+ "updated": "2026-12-15T20:12:58.547Z"
 }
