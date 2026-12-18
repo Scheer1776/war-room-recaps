@@ -1,0 +1,109 @@
+{
+ "clips": [
+  {
+   "id": 50815506,
+   "headline": "Chargers score must-see TD off blocked FG-attempt",
+   "published": "2026-12-18T04:38:18Z",
+   "gameId": "401873124",
+   "playIds": [
+    "4018731244436"
+   ],
+   "duration": 42,
+   "athletes": [
+    {
+     "id": "3843769",
+     "name": "Donte Jackson"
+    }
+   ],
+   "teams": [
+    "LAC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/0e0f55e4-75b4-4650-bdda-deeef2f38c54/0e0f55e4-75b4-4650-bdda-deeef2f38c54.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1218/0e0f55e4-75b4-4650-bdda-deeef2f38c54/0e0f55e4-75b4-4650-bdda-deeef2f38c54/playlist.m3u8"
+  },
+  {
+   "id": 50815370,
+   "headline": "49ers take down Chargers to improve to 13-1",
+   "published": "2026-12-18T04:15:30Z",
+   "gameId": "401873124",
+   "playIds": [
+    "401873124331"
+   ],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4361741",
+     "name": "Brock Purdy"
+    },
+    {
+     "id": "4038941",
+     "name": "Justin Herbert"
+    },
+    {
+     "id": "4696044",
+     "name": "Kaelon Black"
+    }
+   ],
+   "teams": [
+    "LAC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/7b212462-e316-4c1c-8bcf-c7127431ff52/7b212462-e316-4c1c-8bcf-c7127431ff52.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1218/7b212462-e316-4c1c-8bcf-c7127431ff52/7b212462-e316-4c1c-8bcf-c7127431ff52/playlist.m3u8"
+  },
+  {
+   "id": 50814931,
+   "headline": "Purdy finds Juszczyk for his third passing TD",
+   "published": "2026-12-18T03:11:06Z",
+   "gameId": "401873124",
+   "playIds": [
+    "4018731242468"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "16002",
+     "name": "Kyle Juszczyk"
+    },
+    {
+     "id": "4361741",
+     "name": "Brock Purdy"
+    }
+   ],
+   "teams": [
+    "LAC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/85284bfb-062c-42e8-8e90-c473441dd2d0/85284bfb-062c-42e8-8e90-c473441dd2d0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1218/85284bfb-062c-42e8-8e90-c473441dd2d0/85284bfb-062c-42e8-8e90-c473441dd2d0/playlist.m3u8"
+  },
+  {
+   "id": 50814480,
+   "headline": "Purdy throws dart to Kittle to extend 49ers' lead",
+   "published": "2026-12-18T02:15:08Z",
+   "gameId": "401873124",
+   "playIds": [
+    "4018731241249"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "3040151",
+     "name": "George Kittle"
+    },
+    {
+     "id": "4361741",
+     "name": "Brock Purdy"
+    }
+   ],
+   "teams": [
+    "LAC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac/playlist.m3u8"
+  }
+ ],
+ "updated": "2026-12-18T06:30:55.278Z"
+}
