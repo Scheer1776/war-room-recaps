@@ -967,7 +967,51 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36/playlist.m3u8"
+  },
+  {
+   "id": 50840917,
+   "headline": "Live on CBS: Ja'Kobi Lane with an incredible catch to move the chains",
+   "published": "2026-12-20T21:34:58Z",
+   "gameId": "401873128",
+   "playIds": [
+    "4018731284012"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4870847",
+     "name": "Ja'Kobi Lane"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/34e66425-3b9f-4dfc-8e97-9b1a2258e089/34e66425-3b9f-4dfc-8e97-9b1a2258e089.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/34e66425-3b9f-4dfc-8e97-9b1a2258e089/34e66425-3b9f-4dfc-8e97-9b1a2258e089/playlist.m3u8"
+  },
+  {
+   "id": 50840895,
+   "headline": "Chase Young nearly returns Baker Mayfield INT for a pick-six",
+   "published": "2026-12-20T21:31:30Z",
+   "gameId": "401873134",
+   "playIds": [
+    "4018731343160"
+   ],
+   "duration": 62,
+   "athletes": [
+    {
+     "id": "4241986",
+     "name": "Chase Young"
+    }
+   ],
+   "teams": [
+    "NO",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/eea2386b-07fd-4f5e-ad6a-2452ce82b37b/eea2386b-07fd-4f5e-ad6a-2452ce82b37b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/eea2386b-07fd-4f5e-ad6a-2452ce82b37b/eea2386b-07fd-4f5e-ad6a-2452ce82b37b/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:32:37.385Z"
+ "updated": "2026-12-20T21:37:04.575Z"
 }
