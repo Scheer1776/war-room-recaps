@@ -737,7 +737,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f4d9dd71-95fb-4005-b9cb-d7dbb3cb408d/f4d9dd71-95fb-4005-b9cb-d7dbb3cb408d.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/f4d9dd71-95fb-4005-b9cb-d7dbb3cb408d/f4d9dd71-95fb-4005-b9cb-d7dbb3cb408d/playlist.m3u8"
+  },
+  {
+   "id": 50840145,
+   "headline": "Tyrone Tracy Jr. finds the end zone to put the Giants ahead",
+   "published": "2026-12-20T20:36:00Z",
+   "gameId": "401873130",
+   "playIds": [
+    "4018731302980"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4360516",
+     "name": "Tyrone Tracy Jr"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/1bbcb087-2753-4008-815a-0f6edcb50e2f/1bbcb087-2753-4008-815a-0f6edcb50e2f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/1bbcb087-2753-4008-815a-0f6edcb50e2f/1bbcb087-2753-4008-815a-0f6edcb50e2f/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T20:58:49.953Z"
+ "updated": "2026-12-20T21:07:16.364Z"
 }
