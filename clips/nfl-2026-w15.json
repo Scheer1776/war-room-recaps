@@ -1219,7 +1219,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3/playlist.m3u8"
+  },
+  {
+   "id": 50841186,
+   "headline": "Live on FOX: Geno Smith zips it to Mason Taylor to score first for the Jets",
+   "published": "2026-12-20T21:50:17Z",
+   "gameId": "401873135",
+   "playIds": [
+    "401873135596"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "4808766",
+     "name": "Mason Taylor"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/614baa50-d982-4385-a9f8-070ef84003a5/614baa50-d982-4385-a9f8-070ef84003a5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/614baa50-d982-4385-a9f8-070ef84003a5/614baa50-d982-4385-a9f8-070ef84003a5/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:52:37.339Z"
+ "updated": "2026-12-20T21:55:04.987Z"
 }
