@@ -1484,7 +1484,46 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0/playlist.m3u8"
+  },
+  {
+   "id": 50841978,
+   "headline": "Why Elic Ayomanor could be a sneaky boon for fantasy managers",
+   "published": "2026-12-20T22:50:23Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 60,
+   "athletes": [
+    {
+     "id": "4883647",
+     "name": "Elic Ayomanor"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_ayomanor_fantasy/dm_261220_ayomanor_fantasy.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50841977,
+   "headline": "Live on CBS: Dak Prescott goes over the top for his second TD",
+   "published": "2026-12-20T22:50:09Z",
+   "gameId": "401873136",
+   "playIds": [
+    "4018731361700"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/754fc81f-2215-4ffa-a2e1-c49ab1f83a48.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/754fc81f-2215-4ffa-a2e1-c49ab1f83a48/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:48:26.444Z"
+ "updated": "2026-12-20T22:54:51.324Z"
 }
