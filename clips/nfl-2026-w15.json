@@ -1357,7 +1357,51 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4e107753-7c9e-4759-b3a2-01f49876f5f2/4e107753-7c9e-4759-b3a2-01f49876f5f2.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/4e107753-7c9e-4759-b3a2-01f49876f5f2/4e107753-7c9e-4759-b3a2-01f49876f5f2/playlist.m3u8"
+  },
+  {
+   "id": 50841537,
+   "headline": "Live on CBS: Fernando Mendoza finds Tre Tucker for a Raiders touchdown",
+   "published": "2026-12-20T22:17:40Z",
+   "gameId": "401873137",
+   "playIds": [
+    "4018731371087"
+   ],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "4428718",
+     "name": "Tre Tucker"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/2200f743-81a6-4048-b6cf-611f5b1ab728/2200f743-81a6-4048-b6cf-611f5b1ab728/playlist.m3u8"
+  },
+  {
+   "id": 50841536,
+   "headline": "Live on CBS: Jonah Coleman dives in for a Broncos TD",
+   "published": "2026-12-20T22:17:27Z",
+   "gameId": "401873137",
+   "playIds": [
+    "401873137874"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "4702555",
+     "name": "Jonah Coleman"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:08:19.548Z"
+ "updated": "2026-12-20T22:20:47.077Z"
 }
