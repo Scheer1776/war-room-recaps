@@ -1445,7 +1445,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d/playlist.m3u8"
+  },
+  {
+   "id": 50841872,
+   "headline": "Why Rome Odunze is the clear fantasy WR1 for the Bears",
+   "published": "2026-12-20T22:41:42Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 56,
+   "athletes": [
+    {
+     "id": "4431299",
+     "name": "Rome Odunze"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-20T22:41:37.043Z"
+ "updated": "2026-12-20T22:46:01.885Z"
 }
