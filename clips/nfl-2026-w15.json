@@ -1401,7 +1401,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/d9274b86-556d-4973-8880-8afbf63fef2d/d9274b86-556d-4973-8880-8afbf63fef2d/playlist.m3u8"
+  },
+  {
+   "id": 50841474,
+   "headline": "Live on CBS: Dak Prescott keeps it himself for a Cowboys TD",
+   "published": "2026-12-20T22:13:43Z",
+   "gameId": "401873136",
+   "playIds": [
+    "4018731361025"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a1706b0d-1d0d-426f-8931-c84556e4dcbb/a1706b0d-1d0d-426f-8931-c84556e4dcbb.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a1706b0d-1d0d-426f-8931-c84556e4dcbb/a1706b0d-1d0d-426f-8931-c84556e4dcbb/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:20:47.077Z"
+ "updated": "2026-12-20T22:25:11.831Z"
 }
