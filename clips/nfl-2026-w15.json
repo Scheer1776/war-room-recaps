@@ -784,7 +784,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/8e343fcd-ea0d-48d5-b1e1-c615eb1c3f2f/8e343fcd-ea0d-48d5-b1e1-c615eb1c3f2f.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/8e343fcd-ea0d-48d5-b1e1-c615eb1c3f2f/8e343fcd-ea0d-48d5-b1e1-c615eb1c3f2f/playlist.m3u8"
+  },
+  {
+   "id": 50840558,
+   "headline": "Bryce Young connects for his 4th passing TD",
+   "published": "2026-12-20T21:02:01Z",
+   "gameId": "401873129",
+   "playIds": [
+    "4018731293658"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/26b20e18-6c29-4223-9433-892f83b98342/26b20e18-6c29-4223-9433-892f83b98342.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/26b20e18-6c29-4223-9433-892f83b98342/26b20e18-6c29-4223-9433-892f83b98342/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:11:42.029Z"
+ "updated": "2026-12-20T21:16:07.947Z"
 }
