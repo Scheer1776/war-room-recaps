@@ -1011,7 +1011,49 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/eea2386b-07fd-4f5e-ad6a-2452ce82b37b/eea2386b-07fd-4f5e-ad6a-2452ce82b37b.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/eea2386b-07fd-4f5e-ad6a-2452ce82b37b/eea2386b-07fd-4f5e-ad6a-2452ce82b37b/playlist.m3u8"
+  },
+  {
+   "id": 50840912,
+   "headline": "Atlanta Falcons vs. Washington Commanders: Game Highlight",
+   "published": "2026-12-20T21:33:59Z",
+   "gameId": "401873127",
+   "playIds": [
+    "4018731272390"
+   ],
+   "duration": 60,
+   "athletes": [
+    {
+     "id": "4361409",
+     "name": "Jahan Dotson"
+    },
+    {
+     "id": "5081432",
+     "name": "Antonio Williams"
+    },
+    {
+     "id": "4870612",
+     "name": "Zachariah Branch"
+    },
+    {
+     "id": "4369886",
+     "name": "Chris Blair"
+    },
+    {
+     "id": "4360248",
+     "name": "Kyle Pitts Sr"
+    },
+    {
+     "id": "5081807",
+     "name": "Sonny Styles"
+    }
+   ],
+   "teams": [
+    "WSH",
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:37:04.575Z"
+ "updated": "2026-12-20T21:41:45.302Z"
 }
