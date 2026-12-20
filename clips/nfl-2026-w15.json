@@ -471,7 +471,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/5b662eff-3b30-4f1a-a9f3-2a81223d69a2/5b662eff-3b30-4f1a-a9f3-2a81223d69a2.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/5b662eff-3b30-4f1a-a9f3-2a81223d69a2/5b662eff-3b30-4f1a-a9f3-2a81223d69a2/playlist.m3u8"
+  },
+  {
+   "id": 50839828,
+   "headline": "Live on FOX: Chuba Hubbard finds a hole and pads Panthers lead",
+   "published": "2026-12-20T20:19:57Z",
+   "gameId": "401873129",
+   "playIds": [
+    "4018731293027"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/7fafa5e6-d6fc-440c-9553-bf903bc50b8a/7fafa5e6-d6fc-440c-9553-bf903bc50b8a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/7fafa5e6-d6fc-440c-9553-bf903bc50b8a/7fafa5e6-d6fc-440c-9553-bf903bc50b8a/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T20:21:44.782Z"
+ "updated": "2026-12-20T20:24:12.529Z"
 }
