@@ -1053,7 +1053,113 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b/0b9ffaa1-0bab-46e9-9ad7-dbba95542a0b/playlist.m3u8"
+  },
+  {
+   "id": 50841112,
+   "headline": "Indianapolis Colts vs. Tennessee Titans: Game Highlight",
+   "published": "2026-12-20T21:43:40Z",
+   "gameId": "401873131",
+   "playIds": [
+    "401873131330"
+   ],
+   "duration": 95,
+   "athletes": [
+    {
+     "id": "4567962",
+     "name": "Jermaine Johnson II"
+    },
+    {
+     "id": "4688380",
+     "name": "Cam Ward"
+    },
+    {
+     "id": "4429084",
+     "name": "Anthony Richardson Sr"
+    },
+    {
+     "id": "4686468",
+     "name": "Seth McGowan"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "IND"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/e9f38253-03a5-4108-93fa-d3e862cdfa7f/e9f38253-03a5-4108-93fa-d3e862cdfa7f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/e9f38253-03a5-4108-93fa-d3e862cdfa7f/e9f38253-03a5-4108-93fa-d3e862cdfa7f/playlist.m3u8"
+  },
+  {
+   "id": 50841109,
+   "headline": "Miami Dolphins vs. Green Bay Packers: Game Highlight",
+   "published": "2026-12-20T21:43:16Z",
+   "gameId": "401873133",
+   "playIds": [
+    "4018731331058"
+   ],
+   "duration": 96,
+   "athletes": [
+    {
+     "id": "4242512",
+     "name": "Malik Willis"
+    },
+    {
+     "id": "4248528",
+     "name": "Christian Watson"
+    },
+    {
+     "id": "4036378",
+     "name": "Jordan Love"
+    },
+    {
+     "id": "4047365",
+     "name": "Josh Jacobs"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "GB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4cbbc7f9-0254-4475-8c5d-7381e9f6be86/4cbbc7f9-0254-4475-8c5d-7381e9f6be86.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/4cbbc7f9-0254-4475-8c5d-7381e9f6be86/4cbbc7f9-0254-4475-8c5d-7381e9f6be86/playlist.m3u8"
+  },
+  {
+   "id": 50841101,
+   "headline": "Cleveland Browns vs. New York Giants: Game Highlights",
+   "published": "2026-12-20T21:42:09Z",
+   "gameId": "401873130",
+   "playIds": [
+    "401873130108"
+   ],
+   "duration": 60,
+   "athletes": [
+    {
+     "id": "5083076",
+     "name": "Harold Fannin Jr"
+    },
+    {
+     "id": "4696981",
+     "name": "Cam Skattebo"
+    },
+    {
+     "id": "4595348",
+     "name": "Malik Nabers"
+    },
+    {
+     "id": "4601080",
+     "name": "Raheim Sanders"
+    },
+    {
+     "id": "4360516",
+     "name": "Tyrone Tracy Jr"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:41:45.302Z"
+ "updated": "2026-12-20T21:48:12.791Z"
 }
