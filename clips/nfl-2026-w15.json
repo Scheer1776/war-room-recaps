@@ -1545,7 +1545,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/9db57090-03fb-44df-8e82-71156ffc9e57/9db57090-03fb-44df-8e82-71156ffc9e57.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/9db57090-03fb-44df-8e82-71156ffc9e57/9db57090-03fb-44df-8e82-71156ffc9e57/playlist.m3u8"
+  },
+  {
+   "id": 50842025,
+   "headline": "Why Sean Tucker is a fantasy must-have",
+   "published": "2026-12-20T22:54:04Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 57,
+   "athletes": [
+    {
+     "id": "4430871",
+     "name": "Sean Tucker"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-20T22:57:17.109Z"
+ "updated": "2026-12-20T22:59:42.039Z"
 }
