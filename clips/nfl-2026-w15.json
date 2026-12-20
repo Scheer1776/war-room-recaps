@@ -103,7 +103,305 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1218/dab5441d-505e-49b8-a545-c78147dc12ac/dab5441d-505e-49b8-a545-c78147dc12ac/playlist.m3u8"
+  },
+  {
+   "id": 50839609,
+   "headline": "Live on CBS: Josh Hines-Allen rips the ball out of C.J. Stroud's hands",
+   "published": "2026-12-20T20:03:07Z",
+   "gameId": "401873132",
+   "playIds": [],
+   "duration": 42,
+   "athletes": [
+    {
+     "id": "3915239",
+     "name": "Josh Hines-Allen"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/0bfe8e8a-a102-441e-8107-049b8bd6dfed/0bfe8e8a-a102-441e-8107-049b8bd6dfed.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/0bfe8e8a-a102-441e-8107-049b8bd6dfed/0bfe8e8a-a102-441e-8107-049b8bd6dfed/playlist.m3u8"
+  },
+  {
+   "id": 50839591,
+   "headline": "Live on FOX: Kyle Pitts Sr.'s 1st catch of the game is a TD grab",
+   "published": "2026-12-20T19:58:59Z",
+   "gameId": "401873127",
+   "playIds": [
+    "4018731272390"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4360248",
+     "name": "Kyle Pitts Sr"
+    },
+    {
+     "id": "14012",
+     "name": "Andy Dalton"
+    }
+   ],
+   "teams": [
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/6f0ff3a7-6db2-4ffb-849f-45d4a031d5f0/6f0ff3a7-6db2-4ffb-849f-45d4a031d5f0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/6f0ff3a7-6db2-4ffb-849f-45d4a031d5f0/6f0ff3a7-6db2-4ffb-849f-45d4a031d5f0/playlist.m3u8"
+  },
+  {
+   "id": 50839583,
+   "headline": "Live on FOX: Tremble makes an incredible catch for Young's 3rd TD pass of the half",
+   "published": "2026-12-20T19:58:01Z",
+   "gameId": "401873129",
+   "playIds": [
+    "4018731292545"
+   ],
+   "duration": 52,
+   "athletes": [
+    {
+     "id": "4372780",
+     "name": "Tommy Tremble"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/10bb4e1b-6885-428f-8444-ca05df57c3ec/10bb4e1b-6885-428f-8444-ca05df57c3ec.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/10bb4e1b-6885-428f-8444-ca05df57c3ec/10bb4e1b-6885-428f-8444-ca05df57c3ec/playlist.m3u8"
+  },
+  {
+   "id": 50839534,
+   "headline": "Live on CBS: Bhayshul Tuten cuts into the end zone for a Jags TD",
+   "published": "2026-12-20T19:51:21Z",
+   "gameId": "401873132",
+   "playIds": [
+    "4018731322015"
+   ],
+   "duration": 20,
+   "athletes": [
+    {
+     "id": "4882093",
+     "name": "Bhayshul Tuten"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c8c1b7c4-eabe-473f-84c7-2ebf5a54e3a6/c8c1b7c4-eabe-473f-84c7-2ebf5a54e3a6.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/c8c1b7c4-eabe-473f-84c7-2ebf5a54e3a6/c8c1b7c4-eabe-473f-84c7-2ebf5a54e3a6/playlist.m3u8"
+  },
+  {
+   "id": 50839390,
+   "headline": "Live on CBS: Mason Rudolph runs it in for a Steelers touchdown",
+   "published": "2026-12-20T19:35:45Z",
+   "gameId": "401873128",
+   "playIds": [
+    "4018731282032"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "3116407",
+     "name": "Mason Rudolph"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/abb39808-e919-4c84-8bcf-d01a82d236bf/abb39808-e919-4c84-8bcf-d01a82d236bf.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/abb39808-e919-4c84-8bcf-d01a82d236bf/abb39808-e919-4c84-8bcf-d01a82d236bf/playlist.m3u8"
+  },
+  {
+   "id": 50839356,
+   "headline": "Live on FOX: Chuba Hubbard pads the Panthers' lead with a TD run",
+   "published": "2026-12-20T19:31:45Z",
+   "gameId": "401873129",
+   "playIds": [
+    "4018731291911"
+   ],
+   "duration": 14,
+   "athletes": [
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a2e60a4d-c3f8-410f-9fd7-af584ca77cb8/a2e60a4d-c3f8-410f-9fd7-af584ca77cb8.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a2e60a4d-c3f8-410f-9fd7-af584ca77cb8/a2e60a4d-c3f8-410f-9fd7-af584ca77cb8/playlist.m3u8"
+  },
+  {
+   "id": 50839338,
+   "headline": "Is JSN worthy of consideration for the top overall fantasy pick in 2027?",
+   "published": "2026-12-20T19:29:42Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 105,
+   "athletes": [
+    {
+     "id": "4430878",
+     "name": "Jaxon Smith-Njigba"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_fantasy_ffia_jsn/dm_261220_fantasy_ffia_jsn.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50839267,
+   "headline": "Eric Moody: DJ Moore a WR2 with WR1 upside",
+   "published": "2026-12-20T19:24:53Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 78,
+   "athletes": [
+    {
+     "id": "3915416",
+     "name": "DJ Moore"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_ffia_djmoore/dm_261220_ffia_djmoore.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50839264,
+   "headline": "Live on CBS: Derrick Henry walks it in for a Ravens TD",
+   "published": "2026-12-20T19:23:30Z",
+   "gameId": "401873128",
+   "playIds": [
+    "4018731281700"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "3043078",
+     "name": "Derrick Henry"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/5bd296fc-8bd4-4528-8394-7aeb6743190c/5bd296fc-8bd4-4528-8394-7aeb6743190c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/5bd296fc-8bd4-4528-8394-7aeb6743190c/5bd296fc-8bd4-4528-8394-7aeb6743190c/playlist.m3u8"
+  },
+  {
+   "id": 50839263,
+   "headline": "Live on FOX: Drake London exits game with a concussion",
+   "published": "2026-12-20T19:23:26Z",
+   "gameId": "401873127",
+   "playIds": [
+    "4018731271041"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4426502",
+     "name": "Drake London"
+    }
+   ],
+   "teams": [
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/168c810c-5b7f-4a4e-9ade-3efb967e77ba/168c810c-5b7f-4a4e-9ade-3efb967e77ba.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/168c810c-5b7f-4a4e-9ade-3efb967e77ba/168c810c-5b7f-4a4e-9ade-3efb967e77ba/playlist.m3u8"
+  },
+  {
+   "id": 50839247,
+   "headline": "Live on CBS: C.J. Stroud is picked off by Montaric Brown",
+   "published": "2026-12-20T19:19:20Z",
+   "gameId": "401873132",
+   "playIds": [
+    "4018731321429"
+   ],
+   "duration": 40,
+   "athletes": [
+    {
+     "id": "4832922",
+     "name": "Wesley Williams"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/56e80933-ef72-4a41-862b-b6a322cfa0c6/56e80933-ef72-4a41-862b-b6a322cfa0c6.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/56e80933-ef72-4a41-862b-b6a322cfa0c6/56e80933-ef72-4a41-862b-b6a322cfa0c6/playlist.m3u8"
+  },
+  {
+   "id": 50839236,
+   "headline": "Lives on FOX: Malik Willis evades defense to sling a TD pass to Kevin Coleman Jr.",
+   "published": "2026-12-20T19:16:41Z",
+   "gameId": "401873133",
+   "playIds": [
+    "4018731331204"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4242512",
+     "name": "Malik Willis"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "GB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/fbc7cc28-f053-40ec-8dea-07e72708425f/fbc7cc28-f053-40ec-8dea-07e72708425f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/fbc7cc28-f053-40ec-8dea-07e72708425f/fbc7cc28-f053-40ec-8dea-07e72708425f/playlist.m3u8"
+  },
+  {
+   "id": 50839213,
+   "headline": "Live on CBS: Raheim Sanders punches in a TD for Browns",
+   "published": "2026-12-20T19:09:41Z",
+   "gameId": "401873130",
+   "playIds": [
+    "4018731301241"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "4601080",
+     "name": "Raheim Sanders"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/ffeb28fd-74ae-4dd0-a0d7-8d03f9e9bcd0/ffeb28fd-74ae-4dd0-a0d7-8d03f9e9bcd0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/ffeb28fd-74ae-4dd0-a0d7-8d03f9e9bcd0/ffeb28fd-74ae-4dd0-a0d7-8d03f9e9bcd0/playlist.m3u8"
+  },
+  {
+   "id": 50839197,
+   "headline": "Live on CBS: T.J. Watt comes up with a huge sack",
+   "published": "2026-12-20T19:05:32Z",
+   "gameId": "401873128",
+   "playIds": [
+    "401873128132"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "3045282",
+     "name": "TJ Watt"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/d4f79521-32ad-4f8d-9637-7be06a0937c6/d4f79521-32ad-4f8d-9637-7be06a0937c6.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/d4f79521-32ad-4f8d-9637-7be06a0937c6/d4f79521-32ad-4f8d-9637-7be06a0937c6/playlist.m3u8"
   }
  ],
- "updated": "2026-12-18T06:43:20.769Z"
+ "updated": "2026-12-20T20:19:19.391Z"
 }
