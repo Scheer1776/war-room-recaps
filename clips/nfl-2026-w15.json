@@ -884,7 +884,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/b17e97e5-1978-47cf-ab89-03d3fc23ba33/b17e97e5-1978-47cf-ab89-03d3fc23ba33.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/b17e97e5-1978-47cf-ab89-03d3fc23ba33/b17e97e5-1978-47cf-ab89-03d3fc23ba33/playlist.m3u8"
+  },
+  {
+   "id": 50840498,
+   "headline": "Jordan Love fires a TD pass to Christian Watson",
+   "published": "2026-12-20T20:57:50Z",
+   "gameId": "401873133",
+   "playIds": [
+    "4018731333313"
+   ],
+   "duration": 31,
+   "athletes": [
+    {
+     "id": "4036378",
+     "name": "Jordan Love"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "GB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/28bcc28b-6953-4195-a3d0-b6bd8d49973b/28bcc28b-6953-4195-a3d0-b6bd8d49973b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/28bcc28b-6953-4195-a3d0-b6bd8d49973b/28bcc28b-6953-4195-a3d0-b6bd8d49973b/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:25:21.982Z"
+ "updated": "2026-12-20T21:27:47.398Z"
 }
