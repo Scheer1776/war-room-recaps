@@ -1313,7 +1313,51 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/5cab4386-2f4d-42eb-9d77-d0473c288cc2/5cab4386-2f4d-42eb-9d77-d0473c288cc2.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/5cab4386-2f4d-42eb-9d77-d0473c288cc2/5cab4386-2f4d-42eb-9d77-d0473c288cc2/playlist.m3u8"
+  },
+  {
+   "id": 50841400,
+   "headline": "Steelers get the ball back after picking off Jacoby Brissett",
+   "published": "2026-12-20T22:05:38Z",
+   "gameId": "401873128",
+   "playIds": [
+    "4018731283019"
+   ],
+   "duration": 30,
+   "athletes": [
+    {
+     "id": "4430947",
+     "name": "Yahya Black"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/97a51a9f-1a34-4e35-a87e-bad2f3d664fa/97a51a9f-1a34-4e35-a87e-bad2f3d664fa.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/97a51a9f-1a34-4e35-a87e-bad2f3d664fa/97a51a9f-1a34-4e35-a87e-bad2f3d664fa/playlist.m3u8"
+  },
+  {
+   "id": 50841378,
+   "headline": "Tyler Loop buries late FG to send Ravens-Steelers to OT",
+   "published": "2026-12-20T22:04:53Z",
+   "gameId": "401873128",
+   "playIds": [
+    "4018731284122"
+   ],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "4697745",
+     "name": "Tyler Loop"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4e107753-7c9e-4759-b3a2-01f49876f5f2/4e107753-7c9e-4759-b3a2-01f49876f5f2.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/4e107753-7c9e-4759-b3a2-01f49876f5f2/4e107753-7c9e-4759-b3a2-01f49876f5f2/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:01:53.536Z"
+ "updated": "2026-12-20T22:08:19.548Z"
 }
