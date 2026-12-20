@@ -1623,7 +1623,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/3ab067d6-6f24-4744-85f4-c92bef875b10/3ab067d6-6f24-4744-85f4-c92bef875b10.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/3ab067d6-6f24-4744-85f4-c92bef875b10/3ab067d6-6f24-4744-85f4-c92bef875b10/playlist.m3u8"
+  },
+  {
+   "id": 50842667,
+   "headline": "Live on FOX: Cade Klubnik finds Garrett Wilson for 1-yard TD",
+   "published": "2026-12-20T23:42:45Z",
+   "gameId": "401873135",
+   "playIds": [
+    "4018731353064"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4569618",
+     "name": "Garrett Wilson"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a827c280-6a5a-4d35-8677-d6c2693bae8c/a827c280-6a5a-4d35-8677-d6c2693bae8c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a827c280-6a5a-4d35-8677-d6c2693bae8c/a827c280-6a5a-4d35-8677-d6c2693bae8c/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T23:41:00.090Z"
+ "updated": "2026-12-20T23:45:24.947Z"
 }
