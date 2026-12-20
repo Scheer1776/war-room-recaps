@@ -850,7 +850,41 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/ca442587-7074-4fc4-b059-60f62eea427b/ca442587-7074-4fc4-b059-60f62eea427b.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/ca442587-7074-4fc4-b059-60f62eea427b/ca442587-7074-4fc4-b059-60f62eea427b/playlist.m3u8"
+  },
+  {
+   "id": 50840721,
+   "headline": "Panthers put on a show in home win over the Bengals",
+   "published": "2026-12-20T21:20:41Z",
+   "gameId": "401873129",
+   "playIds": [
+    "401873129310"
+   ],
+   "duration": 98,
+   "athletes": [
+    {
+     "id": "4239993",
+     "name": "Tee Higgins"
+    },
+    {
+     "id": "4685472",
+     "name": "Tetairoa McMillan"
+    },
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    },
+    {
+     "id": "4372780",
+     "name": "Tommy Tremble"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "CIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/b17e97e5-1978-47cf-ab89-03d3fc23ba33/b17e97e5-1978-47cf-ab89-03d3fc23ba33.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/b17e97e5-1978-47cf-ab89-03d3fc23ba33/b17e97e5-1978-47cf-ab89-03d3fc23ba33/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:22:57.058Z"
+ "updated": "2026-12-20T21:25:21.982Z"
 }
