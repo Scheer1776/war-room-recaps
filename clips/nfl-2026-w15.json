@@ -1601,7 +1601,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/80269341-59d2-4fd9-b673-ba7bd26abe23/80269341-59d2-4fd9-b673-ba7bd26abe23.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/80269341-59d2-4fd9-b673-ba7bd26abe23/80269341-59d2-4fd9-b673-ba7bd26abe23/playlist.m3u8"
+  },
+  {
+   "id": 50842566,
+   "headline": "Live on CBS: Fernando Mendoza dodges multiple tackles on unbelievable 56-yard TD run",
+   "published": "2026-12-20T23:37:09Z",
+   "gameId": "401873137",
+   "playIds": [
+    "4018731372625"
+   ],
+   "duration": 35,
+   "athletes": [
+    {
+     "id": "4837248",
+     "name": "Fernando Mendoza"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/3ab067d6-6f24-4744-85f4-c92bef875b10/3ab067d6-6f24-4744-85f4-c92bef875b10.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/3ab067d6-6f24-4744-85f4-c92bef875b10/3ab067d6-6f24-4744-85f4-c92bef875b10/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T23:38:35.161Z"
+ "updated": "2026-12-20T23:41:00.090Z"
 }
