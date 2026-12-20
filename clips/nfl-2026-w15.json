@@ -923,7 +923,51 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/ss_20261220_154406066_3800243/ss_20261220_154406066_3800243.mp4",
    "hls916": null
+  },
+  {
+   "id": 50840783,
+   "headline": "Cam Skattebo gives up certain TD to secure Giants win",
+   "published": "2026-12-20T21:24:47Z",
+   "gameId": "401873130",
+   "playIds": [
+    "4018731303755"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4696981",
+     "name": "Cam Skattebo"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c7444ee1-a498-437c-bdcd-e6e0e574b47e/c7444ee1-a498-437c-bdcd-e6e0e574b47e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/c7444ee1-a498-437c-bdcd-e6e0e574b47e/c7444ee1-a498-437c-bdcd-e6e0e574b47e/playlist.m3u8"
+  },
+  {
+   "id": 50840578,
+   "headline": "Malik Nabers hauls in incredible TD to pad Giants lead",
+   "published": "2026-12-20T21:04:17Z",
+   "gameId": "401873130",
+   "playIds": [
+    "4018731303407"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4595348",
+     "name": "Malik Nabers"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/efa8301d-b87c-44e9-88e6-9c169c52ff36/efa8301d-b87c-44e9-88e6-9c169c52ff36/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:30:12.850Z"
+ "updated": "2026-12-20T21:32:37.385Z"
 }
