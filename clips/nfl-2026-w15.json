@@ -835,7 +835,22 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a037549d-003e-43ef-94e7-1268c92fa9ad/a037549d-003e-43ef-94e7-1268c92fa9ad.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a037549d-003e-43ef-94e7-1268c92fa9ad/a037549d-003e-43ef-94e7-1268c92fa9ad/playlist.m3u8"
+  },
+  {
+   "id": 50840679,
+   "headline": "Titans stiffle Colts on 4th down to secure win",
+   "published": "2026-12-20T21:18:00Z",
+   "gameId": "401873131",
+   "playIds": [],
+   "duration": 38,
+   "athletes": [],
+   "teams": [
+    "TEN",
+    "IND"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/ca442587-7074-4fc4-b059-60f62eea427b/ca442587-7074-4fc4-b059-60f62eea427b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/ca442587-7074-4fc4-b059-60f62eea427b/ca442587-7074-4fc4-b059-60f62eea427b/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:20:32.058Z"
+ "updated": "2026-12-20T21:22:57.058Z"
 }
