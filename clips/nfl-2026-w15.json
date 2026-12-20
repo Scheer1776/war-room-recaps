@@ -535,7 +535,73 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/ss_20261220_144936962_3800077/ss_20261220_144936962_3800077.mp4",
    "hls916": null
+  },
+  {
+   "id": 50840153,
+   "headline": "Live on CBS: Anthony Richardson Sr. jukes his way to a Colts TD",
+   "published": "2026-12-20T20:37:33Z",
+   "gameId": "401873131",
+   "playIds": [
+    "4018731312273"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4429084",
+     "name": "Anthony Richardson Sr"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "IND"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/1218125d-938f-4e48-b654-56851ba44345/1218125d-938f-4e48-b654-56851ba44345.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/1218125d-938f-4e48-b654-56851ba44345/1218125d-938f-4e48-b654-56851ba44345/playlist.m3u8"
+  },
+  {
+   "id": 50840028,
+   "headline": "Live on CBS: Malik Nabers makes a showstopping catch for the Giants",
+   "published": "2026-12-20T20:31:45Z",
+   "gameId": "401873130",
+   "playIds": [
+    "4018731302812"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "4595348",
+     "name": "Malik Nabers"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/e0c5bdb2-24f7-4ad7-9d28-6ace08b18ede/playlist.m3u8"
+  },
+  {
+   "id": 50839613,
+   "headline": "Live on FOX: Chris Brooks shakes off multiple tackle attempts to put the Packers up",
+   "published": "2026-12-20T20:04:06Z",
+   "gameId": "401873133",
+   "playIds": [
+    "4018731331790"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "3149687",
+     "name": "Chris Brooks"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "GB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/854fde1a-c8fc-4447-bd63-f6df76c22e3a/854fde1a-c8fc-4447-bd63-f6df76c22e3a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/854fde1a-c8fc-4447-bd63-f6df76c22e3a/854fde1a-c8fc-4447-bd63-f6df76c22e3a/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T20:29:03.064Z"
+ "updated": "2026-12-20T20:43:31.002Z"
 }
