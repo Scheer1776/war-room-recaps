@@ -1241,7 +1241,41 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/614baa50-d982-4385-a9f8-070ef84003a5/614baa50-d982-4385-a9f8-070ef84003a5.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/614baa50-d982-4385-a9f8-070ef84003a5/614baa50-d982-4385-a9f8-070ef84003a5/playlist.m3u8"
+  },
+  {
+   "id": 50841200,
+   "headline": "Ravens, Steelers end in a 13-13 tie",
+   "published": "2026-12-20T21:51:44Z",
+   "gameId": "401873128",
+   "playIds": [
+    "4018731281700"
+   ],
+   "duration": 78,
+   "athletes": [
+    {
+     "id": "4697745",
+     "name": "Tyler Loop"
+    },
+    {
+     "id": "3043078",
+     "name": "Derrick Henry"
+    },
+    {
+     "id": "3116407",
+     "name": "Mason Rudolph"
+    },
+    {
+     "id": "4870847",
+     "name": "Ja'Kobi Lane"
+    }
+   ],
+   "teams": [
+    "PIT",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/e2f879c3-8b2e-423e-ac6a-129f582334cf/e2f879c3-8b2e-423e-ac6a-129f582334cf.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/e2f879c3-8b2e-423e-ac6a-129f582334cf/e2f879c3-8b2e-423e-ac6a-129f582334cf/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:55:04.987Z"
+ "updated": "2026-12-20T21:57:28.962Z"
 }
