@@ -493,7 +493,32 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/7fafa5e6-d6fc-440c-9553-bf903bc50b8a/7fafa5e6-d6fc-440c-9553-bf903bc50b8a.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/7fafa5e6-d6fc-440c-9553-bf903bc50b8a/7fafa5e6-d6fc-440c-9553-bf903bc50b8a/playlist.m3u8"
+  },
+  {
+   "id": 50839851,
+   "headline": "Live on FOX: Andy Dalton cashes in on 4th down with a TD pass to Jahan Dotson",
+   "published": "2026-12-20T20:20:38Z",
+   "gameId": "401873127",
+   "playIds": [
+    "4018731272815"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "4361409",
+     "name": "Jahan Dotson"
+    },
+    {
+     "id": "14012",
+     "name": "Andy Dalton"
+    }
+   ],
+   "teams": [
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/19b5af67-3f3d-4bc6-a7ee-09ea395b2381/19b5af67-3f3d-4bc6-a7ee-09ea395b2381.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/19b5af67-3f3d-4bc6-a7ee-09ea395b2381/19b5af67-3f3d-4bc6-a7ee-09ea395b2381/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T20:24:12.529Z"
+ "updated": "2026-12-20T20:26:38.239Z"
 }
