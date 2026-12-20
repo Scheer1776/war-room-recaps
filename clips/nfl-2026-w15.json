@@ -1645,7 +1645,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a827c280-6a5a-4d35-8677-d6c2693bae8c/a827c280-6a5a-4d35-8677-d6c2693bae8c.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a827c280-6a5a-4d35-8677-d6c2693bae8c/a827c280-6a5a-4d35-8677-d6c2693bae8c/playlist.m3u8"
+  },
+  {
+   "id": 50842678,
+   "headline": "Live on FOX:Cardinals finally get on the board with 42-yard TD",
+   "published": "2026-12-20T23:44:40Z",
+   "gameId": "401873135",
+   "playIds": [
+    "4018731353220"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "4699354",
+     "name": "Harrison Wallace III"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/564f4f15-dd82-410a-8210-ac9992f44207/564f4f15-dd82-410a-8210-ac9992f44207.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/564f4f15-dd82-410a-8210-ac9992f44207/564f4f15-dd82-410a-8210-ac9992f44207/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T23:45:24.947Z"
+ "updated": "2026-12-20T23:47:49.367Z"
 }
