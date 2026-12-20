@@ -601,7 +601,77 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/854fde1a-c8fc-4447-bd63-f6df76c22e3a/854fde1a-c8fc-4447-bd63-f6df76c22e3a.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/854fde1a-c8fc-4447-bd63-f6df76c22e3a/854fde1a-c8fc-4447-bd63-f6df76c22e3a/playlist.m3u8"
+  },
+  {
+   "id": 50840324,
+   "headline": "Live on FOX: Josh Jacobs does a Lambeau Leap after running in a TD",
+   "published": "2026-12-20T20:47:45Z",
+   "gameId": "401873133",
+   "playIds": [
+    "4018731332937"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4047365",
+     "name": "Josh Jacobs"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "GB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/846c8c91-e416-4d86-9bde-aa7bb5732216/846c8c91-e416-4d86-9bde-aa7bb5732216.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/846c8c91-e416-4d86-9bde-aa7bb5732216/846c8c91-e416-4d86-9bde-aa7bb5732216/playlist.m3u8"
+  },
+  {
+   "id": 50840322,
+   "headline": "Live on FOX: Chirs Olave's 65-yard TD catch put Saints on top",
+   "published": "2026-12-20T20:47:39Z",
+   "gameId": "401873134",
+   "playIds": [
+    "4018731343078"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4361370",
+     "name": "Chris Olave"
+    },
+    {
+     "id": "4426339",
+     "name": "Spencer Rattler"
+    }
+   ],
+   "teams": [
+    "NO",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/fbe61be9-503f-4eb8-b90c-5e9000bb27c6/fbe61be9-503f-4eb8-b90c-5e9000bb27c6.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/fbe61be9-503f-4eb8-b90c-5e9000bb27c6/fbe61be9-503f-4eb8-b90c-5e9000bb27c6/playlist.m3u8"
+  },
+  {
+   "id": 50839801,
+   "headline": "Live on FOX: Audric Estime breaks free for a 46-yard Saints TD",
+   "published": "2026-12-20T20:18:23Z",
+   "gameId": "401873134",
+   "playIds": [
+    "4018731342860"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4569682",
+     "name": "Audric Estime"
+    }
+   ],
+   "teams": [
+    "NO",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/125a2f6e-147a-41fa-969d-d5c7f2d14cc4/125a2f6e-147a-41fa-969d-d5c7f2d14cc4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/125a2f6e-147a-41fa-969d-d5c7f2d14cc4/125a2f6e-147a-41fa-969d-d5c7f2d14cc4/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T20:43:31.002Z"
+ "updated": "2026-12-20T20:51:56.159Z"
 }
