@@ -401,7 +401,77 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/d4f79521-32ad-4f8d-9637-7be06a0937c6/d4f79521-32ad-4f8d-9637-7be06a0937c6.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/d4f79521-32ad-4f8d-9637-7be06a0937c6/d4f79521-32ad-4f8d-9637-7be06a0937c6/playlist.m3u8"
+  },
+  {
+   "id": 50839765,
+   "headline": "Live on FOX: Sonny Styles returns Bijan Robinson's fumble 57 yards for a TD",
+   "published": "2026-12-20T20:15:21Z",
+   "gameId": "401873127",
+   "playIds": [
+    "4018731272584"
+   ],
+   "duration": 35,
+   "athletes": [
+    {
+     "id": "5081807",
+     "name": "Sonny Styles"
+    },
+    {
+     "id": "4430807",
+     "name": "Bijan Robinson"
+    }
+   ],
+   "teams": [
+    "WSH",
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/ce1605c1-3f1b-43f9-92db-3c421179becf/ce1605c1-3f1b-43f9-92db-3c421179becf.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/ce1605c1-3f1b-43f9-92db-3c421179becf/ce1605c1-3f1b-43f9-92db-3c421179becf/playlist.m3u8"
+  },
+  {
+   "id": 50839687,
+   "headline": "Live on FOX: Sean Tucker plows into the end zone for his 2nd rushing TD",
+   "published": "2026-12-20T20:10:48Z",
+   "gameId": "401873134",
+   "playIds": [
+    "4018731342642"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4430871",
+     "name": "Sean Tucker"
+    }
+   ],
+   "teams": [
+    "NO",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/6441eb26-226f-4ad7-abb3-a4cdb5463b2c/6441eb26-226f-4ad7-abb3-a4cdb5463b2c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/6441eb26-226f-4ad7-abb3-a4cdb5463b2c/6441eb26-226f-4ad7-abb3-a4cdb5463b2c/playlist.m3u8"
+  },
+  {
+   "id": 50839671,
+   "headline": "Live on CBS: Cam Skattebo dives into the end zone to put the Giants on the board",
+   "published": "2026-12-20T20:09:40Z",
+   "gameId": "401873130",
+   "playIds": [
+    "4018731302438"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4696981",
+     "name": "Cam Skattebo"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/5b662eff-3b30-4f1a-a9f3-2a81223d69a2/5b662eff-3b30-4f1a-a9f3-2a81223d69a2.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/5b662eff-3b30-4f1a-a9f3-2a81223d69a2/5b662eff-3b30-4f1a-a9f3-2a81223d69a2/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T20:19:19.391Z"
+ "updated": "2026-12-20T20:21:44.782Z"
 }
