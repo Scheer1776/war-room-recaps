@@ -1423,7 +1423,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a1706b0d-1d0d-426f-8931-c84556e4dcbb/a1706b0d-1d0d-426f-8931-c84556e4dcbb.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a1706b0d-1d0d-426f-8931-c84556e4dcbb/a1706b0d-1d0d-426f-8931-c84556e4dcbb/playlist.m3u8"
+  },
+  {
+   "id": 50841773,
+   "headline": "Live on CBS: Black Corum plows into the end zone for a Rams TD",
+   "published": "2026-12-20T22:32:37Z",
+   "gameId": "401873136",
+   "playIds": [
+    "4018731361305"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4429096",
+     "name": "Blake Corum"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d/66b8b86b-a40d-4a6b-adf8-3ce7f3d99b9d/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:25:11.831Z"
+ "updated": "2026-12-20T22:41:37.043Z"
 }
