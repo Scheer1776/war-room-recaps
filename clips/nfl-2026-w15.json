@@ -1275,7 +1275,45 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/e2f879c3-8b2e-423e-ac6a-129f582334cf/e2f879c3-8b2e-423e-ac6a-129f582334cf.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/e2f879c3-8b2e-423e-ac6a-129f582334cf/e2f879c3-8b2e-423e-ac6a-129f582334cf/playlist.m3u8"
+  },
+  {
+   "id": 50841305,
+   "headline": "Jacksonville Jaguars vs. Houston Texans: Game Highlight",
+   "published": "2026-12-20T21:56:53Z",
+   "gameId": "401873132",
+   "playIds": [
+    "4018731321429"
+   ],
+   "duration": 60,
+   "athletes": [
+    {
+     "id": "4832922",
+     "name": "Wesley Williams"
+    },
+    {
+     "id": "4432708",
+     "name": "Marvin Harrison Jr"
+    },
+    {
+     "id": "4685415",
+     "name": "Travis Hunter"
+    },
+    {
+     "id": "3915239",
+     "name": "Josh Hines-Allen"
+    },
+    {
+     "id": "4882093",
+     "name": "Bhayshul Tuten"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/5cab4386-2f4d-42eb-9d77-d0473c288cc2/5cab4386-2f4d-42eb-9d77-d0473c288cc2.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/5cab4386-2f4d-42eb-9d77-d0473c288cc2/5cab4386-2f4d-42eb-9d77-d0473c288cc2/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:57:28.962Z"
+ "updated": "2026-12-20T22:01:53.536Z"
 }
