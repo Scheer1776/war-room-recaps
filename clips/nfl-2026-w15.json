@@ -1562,7 +1562,24 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_tucker_fantasy/dm_261220_tucker_fantasy.mp4",
    "hls916": null
+  },
+  {
+   "id": 50842210,
+   "headline": "Live on Fox: Jets block field goal to end first half",
+   "published": "2026-12-20T23:11:26Z",
+   "gameId": "401873135",
+   "playIds": [
+    "4018731352151"
+   ],
+   "duration": 40,
+   "athletes": [],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/9c7b69c4-9674-42ba-a03a-76e68842b211/9c7b69c4-9674-42ba-a03a-76e68842b211.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/9c7b69c4-9674-42ba-a03a-76e68842b211/9c7b69c4-9674-42ba-a03a-76e68842b211/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:59:42.039Z"
+ "updated": "2026-12-20T23:14:07.417Z"
 }
