@@ -1462,7 +1462,29 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/dm_261220_odunze_fantasy/dm_261220_odunze_fantasy.mp4",
    "hls916": null
+  },
+  {
+   "id": 50841903,
+   "headline": "Live on FOX: Kenyon Sadiq's TD pads Jets' lead",
+   "published": "2026-12-20T22:43:09Z",
+   "gameId": "401873135",
+   "playIds": [
+    "4018731351424"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "5083315",
+     "name": "Kenyon Sadiq"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0/bbcfcba3-da9e-41a3-8f38-f206c9ca0dc0/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T22:46:01.885Z"
+ "updated": "2026-12-20T22:48:26.444Z"
 }
