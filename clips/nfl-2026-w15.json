@@ -806,7 +806,36 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/26b20e18-6c29-4223-9433-892f83b98342/26b20e18-6c29-4223-9433-892f83b98342.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/26b20e18-6c29-4223-9433-892f83b98342/26b20e18-6c29-4223-9433-892f83b98342/playlist.m3u8"
+  },
+  {
+   "id": 50840624,
+   "headline": "Andy Dalton throws 4th-down TD pass, 2-point conversion to lead Falcons past Commanders",
+   "published": "2026-12-20T21:11:28Z",
+   "gameId": "401873127",
+   "playIds": [
+    "4018731274022"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4870612",
+     "name": "Zachariah Branch"
+    },
+    {
+     "id": "4369886",
+     "name": "Chris Blair"
+    },
+    {
+     "id": "14012",
+     "name": "Andy Dalton"
+    }
+   ],
+   "teams": [
+    "ATL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/a037549d-003e-43ef-94e7-1268c92fa9ad/a037549d-003e-43ef-94e7-1268c92fa9ad.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/a037549d-003e-43ef-94e7-1268c92fa9ad/a037549d-003e-43ef-94e7-1268c92fa9ad/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:16:07.947Z"
+ "updated": "2026-12-20T21:20:32.058Z"
 }
