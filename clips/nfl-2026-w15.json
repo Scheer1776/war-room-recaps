@@ -1579,7 +1579,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/9c7b69c4-9674-42ba-a03a-76e68842b211/9c7b69c4-9674-42ba-a03a-76e68842b211.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/9c7b69c4-9674-42ba-a03a-76e68842b211/9c7b69c4-9674-42ba-a03a-76e68842b211/playlist.m3u8"
+  },
+  {
+   "id": 50842527,
+   "headline": "Live on CBS: Xavier Smith dives for the pylon to give the Rams a lead",
+   "published": "2026-12-20T23:34:31Z",
+   "gameId": "401873136",
+   "playIds": [
+    "4018731362391"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4386544",
+     "name": "Xavier Smith"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/80269341-59d2-4fd9-b673-ba7bd26abe23/80269341-59d2-4fd9-b673-ba7bd26abe23.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/80269341-59d2-4fd9-b673-ba7bd26abe23/80269341-59d2-4fd9-b673-ba7bd26abe23/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T23:14:07.417Z"
+ "updated": "2026-12-20T23:38:35.161Z"
 }
