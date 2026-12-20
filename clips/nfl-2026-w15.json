@@ -1159,7 +1159,67 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/f9bd6b41-f448-48b9-9e29-d641747346b1/f9bd6b41-f448-48b9-9e29-d641747346b1/playlist.m3u8"
+  },
+  {
+   "id": 50841103,
+   "headline": "Saints steal double-digit win in Tampa",
+   "published": "2026-12-20T21:42:35Z",
+   "gameId": "401873134",
+   "playIds": [
+    "4018731341104"
+   ],
+   "duration": 64,
+   "athletes": [
+    {
+     "id": "4241986",
+     "name": "Chase Young"
+    },
+    {
+     "id": "4361370",
+     "name": "Chris Olave"
+    },
+    {
+     "id": "4430871",
+     "name": "Sean Tucker"
+    },
+    {
+     "id": "4239996",
+     "name": "Travis Etienne Jr"
+    },
+    {
+     "id": "4569682",
+     "name": "Audric Estime"
+    }
+   ],
+   "teams": [
+    "NO",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/388b1ee1-59d7-402b-96ea-b8923b7e8e75/388b1ee1-59d7-402b-96ea-b8923b7e8e75/playlist.m3u8"
+  },
+  {
+   "id": 50840893,
+   "headline": "Travis Hunter's INT seals the AFC South for the Jaguars",
+   "published": "2026-12-20T21:30:55Z",
+   "gameId": "401873132",
+   "playIds": [
+    "4018731324336"
+   ],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "4685415",
+     "name": "Travis Hunter"
+    }
+   ],
+   "teams": [
+    "JAX",
+    "HOU"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/c3cf0910-d19c-4200-b6e5-7a1206800ef3/c3cf0910-d19c-4200-b6e5-7a1206800ef3/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T21:48:12.791Z"
+ "updated": "2026-12-20T21:52:37.339Z"
 }
