@@ -1693,7 +1693,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/4116eb5e-742b-4a4f-ae6a-71a9510705e0/4116eb5e-742b-4a4f-ae6a-71a9510705e0.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/4116eb5e-742b-4a4f-ae6a-71a9510705e0/4116eb5e-742b-4a4f-ae6a-71a9510705e0/playlist.m3u8"
+  },
+  {
+   "id": 50842769,
+   "headline": "Live on FOX: Braelon Allen scores on 1-yard run",
+   "published": "2026-12-20T23:54:42Z",
+   "gameId": "401873135",
+   "playIds": [
+    "4018731353483"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4685247",
+     "name": "Braelon Allen"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/77bbbf1b-9bd0-4d64-85aa-8fcf24ad82a7/77bbbf1b-9bd0-4d64-85aa-8fcf24ad82a7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/77bbbf1b-9bd0-4d64-85aa-8fcf24ad82a7/77bbbf1b-9bd0-4d64-85aa-8fcf24ad82a7/playlist.m3u8"
   }
  ],
- "updated": "2026-12-20T23:54:13.294Z"
+ "updated": "2026-12-20T23:58:39.120Z"
 }
