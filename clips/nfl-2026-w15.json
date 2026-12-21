@@ -1935,7 +1935,33 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/69343811-4a21-4523-b3ee-d7775b9d0c31/69343811-4a21-4523-b3ee-d7775b9d0c31.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/69343811-4a21-4523-b3ee-d7775b9d0c31/69343811-4a21-4523-b3ee-d7775b9d0c31/playlist.m3u8"
+  },
+  {
+   "id": 50843411,
+   "headline": "Broncos come up clutch again with go-ahead TD and late INT",
+   "published": "2026-12-21T00:38:00Z",
+   "gameId": "401873137",
+   "playIds": [
+    "4018731374163"
+   ],
+   "duration": 42,
+   "athletes": [
+    {
+     "id": "4431280",
+     "name": "Troy Franklin"
+    },
+    {
+     "id": "4382401",
+     "name": "Riley Moss"
+    }
+   ],
+   "teams": [
+    "DEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/e4445fe4-5a3b-4455-9b3c-4a014df9d553/e4445fe4-5a3b-4455-9b3c-4a014df9d553.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/e4445fe4-5a3b-4455-9b3c-4a014df9d553/e4445fe4-5a3b-4455-9b3c-4a014df9d553/playlist.m3u8"
   }
  ],
- "updated": "2026-12-21T00:39:14.146Z"
+ "updated": "2026-12-21T00:41:41.008Z"
 }
