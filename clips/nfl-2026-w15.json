@@ -1737,7 +1737,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/977d4c8c-090e-427f-8c00-b683499a474c/977d4c8c-090e-427f-8c00-b683499a474c.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/977d4c8c-090e-427f-8c00-b683499a474c/977d4c8c-090e-427f-8c00-b683499a474c/playlist.m3u8"
+  },
+  {
+   "id": 50842900,
+   "headline": "Live on FOX: Braelon Allen punches in a TD for the Jets",
+   "published": "2026-12-21T00:04:13Z",
+   "gameId": "401873135",
+   "playIds": [
+    "4018731353782"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "4430841",
+     "name": "Carson Beck"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/311b196d-f920-4898-bd6e-98c0bb55126c/311b196d-f920-4898-bd6e-98c0bb55126c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/311b196d-f920-4898-bd6e-98c0bb55126c/311b196d-f920-4898-bd6e-98c0bb55126c/playlist.m3u8"
   }
  ],
- "updated": "2026-12-21T00:01:03.153Z"
+ "updated": "2026-12-21T00:11:29.679Z"
 }
