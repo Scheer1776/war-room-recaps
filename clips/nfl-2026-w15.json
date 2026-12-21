@@ -1961,7 +1961,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/e4445fe4-5a3b-4455-9b3c-4a014df9d553/e4445fe4-5a3b-4455-9b3c-4a014df9d553.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/e4445fe4-5a3b-4455-9b3c-4a014df9d553/e4445fe4-5a3b-4455-9b3c-4a014df9d553/playlist.m3u8"
+  },
+  {
+   "id": 50843247,
+   "headline": "Why Chris Olave will be a fantasy league-winner",
+   "published": "2026-12-21T00:26:21Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 55,
+   "athletes": [
+    {
+     "id": "4361370",
+     "name": "Chris Olave"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/ss_20261220_192622551_3800983/ss_20261220_192622551_3800983.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-21T00:41:41.008Z"
+ "updated": "2026-12-21T00:44:05.035Z"
 }
