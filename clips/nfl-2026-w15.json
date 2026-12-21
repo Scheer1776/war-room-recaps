@@ -1999,7 +1999,24 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/ss_20261220_192918662_3800988/ss_20261220_192918662_3800988.mp4",
    "hls916": null
+  },
+  {
+   "id": 50843398,
+   "headline": "Why fantasy managers should stick with Parker Washington",
+   "published": "2026-12-21T00:34:57Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 58,
+   "athletes": [
+    {
+     "id": "4432620",
+     "name": "Parker Washington"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/ss_20261220_193458761_3800998/ss_20261220_193458761_3800998.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-21T00:48:29.704Z"
+ "updated": "2026-12-21T00:52:54.257Z"
 }
