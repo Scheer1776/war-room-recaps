@@ -1797,7 +1797,55 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
+  },
+  {
+   "id": 50842994,
+   "headline": "Matthew Stafford finds Konata Mumpfield for his 2nd passing TD",
+   "published": "2026-12-21T00:11:11Z",
+   "gameId": "401873136",
+   "playIds": [
+    "4018731363248"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "12483",
+     "name": "Matthew Stafford"
+    },
+    {
+     "id": "4710855",
+     "name": "Konata Mumpfield"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/95eb9d54-57d0-4e3c-9ff7-60031c7bde14/playlist.m3u8"
+  },
+  {
+   "id": 50842799,
+   "headline": "Dak Prescott dives across the goal line to pull Cowboys closer",
+   "published": "2026-12-20T23:57:00Z",
+   "gameId": "401873136",
+   "playIds": [
+    "4018731362985"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1220/9cde4d06-c4b9-486c-a2da-7d7a37192df3/9cde4d06-c4b9-486c-a2da-7d7a37192df3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1220/9cde4d06-c4b9-486c-a2da-7d7a37192df3/9cde4d06-c4b9-486c-a2da-7d7a37192df3/playlist.m3u8"
   }
  ],
- "updated": "2026-12-21T00:15:55.596Z"
+ "updated": "2026-12-21T00:24:21.439Z"
 }
