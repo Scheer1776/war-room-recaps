@@ -2016,7 +2016,189 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1220/ss_20261220_193458761_3800998/ss_20261220_193458761_3800998.mp4",
    "hls916": null
+  },
+  {
+   "id": 50845520,
+   "headline": "Detroit Lions vs. Minnesota Vikings: Game Highlights",
+   "published": "2026-12-21T04:45:34Z",
+   "gameId": "401873138",
+   "playIds": [
+    "401873138599"
+   ],
+   "duration": 98,
+   "athletes": [
+    {
+     "id": "4429795",
+     "name": "Jahmyr Gibbs"
+    },
+    {
+     "id": "4429205",
+     "name": "Jordan Addison"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    },
+    {
+     "id": "4262921",
+     "name": "Justin Jefferson"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/da3c950f-deda-453d-be02-2279f901efd3/da3c950f-deda-453d-be02-2279f901efd3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/da3c950f-deda-453d-be02-2279f901efd3/da3c950f-deda-453d-be02-2279f901efd3/playlist.m3u8"
+  },
+  {
+   "id": 50845397,
+   "headline": "Kirk Cousins' heave results in an INT as Lions hold on to beat Vikings",
+   "published": "2026-12-21T04:26:07Z",
+   "gameId": "401873138",
+   "playIds": [
+    "4018731384095"
+   ],
+   "duration": 36,
+   "athletes": [
+    {
+     "id": "4361939",
+     "name": "Andre Cisco"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/05340cee-1b3d-4ed2-9a7d-a74aee365cf1/05340cee-1b3d-4ed2-9a7d-a74aee365cf1.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/05340cee-1b3d-4ed2-9a7d-a74aee365cf1/05340cee-1b3d-4ed2-9a7d-a74aee365cf1/playlist.m3u8"
+  },
+  {
+   "id": 50845084,
+   "headline": "D.J. Reed intercepts Kirk Cousins for first career pick-six",
+   "published": "2026-12-21T03:48:45Z",
+   "gameId": "401873138",
+   "playIds": [
+    "4018731383087"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "3139387",
+     "name": "DJ Reed"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d/e8f45e0e-c7b1-4651-9f8b-0d9a012d450d/playlist.m3u8"
+  },
+  {
+   "id": 50845030,
+   "headline": "Cousins finds Jefferson for a game-tying TD",
+   "published": "2026-12-21T03:41:52Z",
+   "gameId": "401873138",
+   "playIds": [
+    "4018731382858"
+   ],
+   "duration": 31,
+   "athletes": [
+    {
+     "id": "4262921",
+     "name": "Justin Jefferson"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/b19a5227-284b-4a20-bdbb-5556e7be2ca4/b19a5227-284b-4a20-bdbb-5556e7be2ca4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/b19a5227-284b-4a20-bdbb-5556e7be2ca4/b19a5227-284b-4a20-bdbb-5556e7be2ca4/playlist.m3u8"
+  },
+  {
+   "id": 50844876,
+   "headline": "Jahmyr Gibbs rips a 57-yard TD for the Lions",
+   "published": "2026-12-21T03:17:03Z",
+   "gameId": "401873138",
+   "playIds": [
+    "4018731382349"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4429795",
+     "name": "Jahmyr Gibbs"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/db8176a4-d064-4620-b2c0-56394a6b237f/db8176a4-d064-4620-b2c0-56394a6b237f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/db8176a4-d064-4620-b2c0-56394a6b237f/db8176a4-d064-4620-b2c0-56394a6b237f/playlist.m3u8"
+  },
+  {
+   "id": 50844323,
+   "headline": "Jahmyr Gibbs finds a seam into the end zone for Detroit",
+   "published": "2026-12-21T02:06:00Z",
+   "gameId": "401873138",
+   "playIds": [
+    "401873138892"
+   ],
+   "duration": 31,
+   "athletes": [
+    {
+     "id": "4429795",
+     "name": "Jahmyr Gibbs"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/54e79414-29de-490d-9073-eb08ae64315f/54e79414-29de-490d-9073-eb08ae64315f/playlist.m3u8"
+  },
+  {
+   "id": 50844278,
+   "headline": "Kirk Cousins finds Jordan Addison on flea-flicker TD for Vikings",
+   "published": "2026-12-21T02:01:11Z",
+   "gameId": "401873138",
+   "playIds": [
+    "401873138599"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4429205",
+     "name": "Jordan Addison"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/playlist.m3u8"
   }
  ],
- "updated": "2026-12-21T01:49:22.704Z"
+ "updated": "2026-12-21T07:12:13.085Z"
 }
