@@ -1759,7 +1759,45 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/311b196d-f920-4898-bd6e-98c0bb55126c/311b196d-f920-4898-bd6e-98c0bb55126c.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/311b196d-f920-4898-bd6e-98c0bb55126c/311b196d-f920-4898-bd6e-98c0bb55126c/playlist.m3u8"
+  },
+  {
+   "id": 50842986,
+   "headline": "New York Jets vs. Arizona Cardinals: Game Highlights",
+   "published": "2026-12-21T00:10:06Z",
+   "gameId": "401873135",
+   "playIds": [
+    "401873135596"
+   ],
+   "duration": 75,
+   "athletes": [
+    {
+     "id": "4685413",
+     "name": "Cade Klubnik"
+    },
+    {
+     "id": "15864",
+     "name": "Geno Smith"
+    },
+    {
+     "id": "4685247",
+     "name": "Braelon Allen"
+    },
+    {
+     "id": "4430841",
+     "name": "Carson Beck"
+    },
+    {
+     "id": "4869132",
+     "name": "Reggie Virgil"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/3b784fdb-7d65-41a2-bc23-02cddf8f09a0/playlist.m3u8"
   }
  ],
- "updated": "2026-12-21T00:11:29.679Z"
+ "updated": "2026-12-21T00:15:55.596Z"
 }
