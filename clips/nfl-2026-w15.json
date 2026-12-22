@@ -2198,7 +2198,180 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1221/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1221/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/6b8cd63e-a1f4-4a90-b8d2-f1c8c775412c/playlist.m3u8"
+  },
+  {
+   "id": 50854867,
+   "headline": "Justin Tucker can't convert game-tying FG as time expires for Chiefs",
+   "published": "2026-12-22T04:33:45Z",
+   "gameId": "401873139",
+   "playIds": [],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "15683",
+     "name": "Justin Tucker"
+    }
+   ],
+   "teams": [
+    "KC",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_233345820_3802897/ss_20261221_233345820_3802897.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50854866,
+   "headline": "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
+   "published": "2026-12-22T04:33:38Z",
+   "gameId": "401873139",
+   "playIds": [
+    "401873139329"
+   ],
+   "duration": 75,
+   "athletes": [
+    {
+     "id": "4567048",
+     "name": "Kenneth Walker III"
+    },
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    },
+    {
+     "id": "15683",
+     "name": "Justin Tucker"
+    },
+    {
+     "id": "4428072",
+     "name": "Darius Muasau"
+    },
+    {
+     "id": "3046439",
+     "name": "Hunter Henry"
+    }
+   ],
+   "teams": [
+    "KC",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/38a8afa4-1dba-493e-9141-8ba141dc416c/38a8afa4-1dba-493e-9141-8ba141dc416c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1222/38a8afa4-1dba-493e-9141-8ba141dc416c/38a8afa4-1dba-493e-9141-8ba141dc416c/playlist.m3u8"
+  },
+  {
+   "id": 50854755,
+   "headline": "'Tommy Two Chains!' Manningcast reacts to Tommy DeVito's game-winning TD",
+   "published": "2026-12-22T04:23:04Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 41,
+   "athletes": [
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    },
+    {
+     "id": "1428",
+     "name": "Peyton Manning"
+    },
+    {
+     "id": "5526",
+     "name": "Eli Manning"
+    },
+    {
+     "id": "12691",
+     "name": "Jason McCourty"
+    }
+   ],
+   "teams": [
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232305138_3802883/ss_20261221_232305138_3802883.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50854725,
+   "headline": "Tommy DeVito's TD pass to Hunter Henry wins it for Patriots",
+   "published": "2026-12-22T04:21:34Z",
+   "gameId": "401873139",
+   "playIds": [
+    "4018731394374"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "3046439",
+     "name": "Hunter Henry"
+    }
+   ],
+   "teams": [
+    "KC",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1221/ss_20261221_232135362_3802878/ss_20261221_232135362_3802878.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50854570,
+   "headline": "Patriots' frustration spills over onto sidelines",
+   "published": "2026-12-22T03:58:47Z",
+   "gameId": "401873139",
+   "playIds": [],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4240391",
+     "name": "Tommy DeVito"
+    }
+   ],
+   "teams": [
+    "KC",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/1f4810c7-b982-4280-b109-1d272ef1065c/1f4810c7-b982-4280-b109-1d272ef1065c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1222/1f4810c7-b982-4280-b109-1d272ef1065c/1f4810c7-b982-4280-b109-1d272ef1065c/playlist.m3u8"
+  },
+  {
+   "id": 50854150,
+   "headline": "'Oh, come on': Joe Buck, Mike Vrabel confused over quick whistle by official",
+   "published": "2026-12-22T03:11:52Z",
+   "gameId": "401873139",
+   "playIds": [],
+   "duration": 51,
+   "athletes": [
+    {
+     "id": "4569173",
+     "name": "Rhamondre Stevenson"
+    }
+   ],
+   "teams": [
+    "NE",
+    "KC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/08aa5fd1-d3a3-4997-96e3-538b35356d9b/08aa5fd1-d3a3-4997-96e3-538b35356d9b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1222/08aa5fd1-d3a3-4997-96e3-538b35356d9b/08aa5fd1-d3a3-4997-96e3-538b35356d9b/playlist.m3u8"
+  },
+  {
+   "id": 50853947,
+   "headline": "Pat Mahomes connects with Travis Kelce to move the chains",
+   "published": "2026-12-22T02:43:44Z",
+   "gameId": "401873139",
+   "playIds": [
+    "4018731391258"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "15847",
+     "name": "Travis Kelce"
+    }
+   ],
+   "teams": [
+    "KC",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1222/7a1912c4-6edd-40dc-978b-752459e593b5/7a1912c4-6edd-40dc-978b-752459e593b5/playlist.m3u8"
   }
  ],
- "updated": "2026-12-21T07:24:38.413Z"
+ "updated": "2026-12-22T07:28:49.597Z"
 }
