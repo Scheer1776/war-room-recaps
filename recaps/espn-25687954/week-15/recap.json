@@ -1,0 +1,273 @@
+{
+ "platform": "espn",
+ "league": "Dylons League 26-27",
+ "week": 15,
+ "myTeamId": 2,
+ "games": [
+  {
+   "win": {
+    "id": 8,
+    "name": "The goat ",
+    "pts": 137.5,
+    "left": 11.2
+   },
+   "lose": {
+    "id": 7,
+    "name": "My Ball Zach Ertz",
+    "pts": 119.2,
+    "left": 12.1
+   },
+   "margin": 18.3
+  },
+  {
+   "win": {
+    "id": 4,
+    "name": "JAHMYRACLE WORKERS",
+    "pts": 129.2,
+    "left": 9.8
+   },
+   "lose": {
+    "id": 11,
+    "name": "Belt To Ass",
+    "pts": 77.5,
+    "left": 50.1
+   },
+   "margin": 51.7
+  },
+  {
+   "win": {
+    "id": 9,
+    "name": "Fourth and Freaking Out",
+    "pts": 121.1,
+    "left": 10.8
+   },
+   "lose": {
+    "id": 1,
+    "name": "Dictators Death Squad",
+    "pts": 116.3,
+    "left": 3.5
+   },
+   "margin": 4.8
+  },
+  {
+   "win": {
+    "id": 6,
+    "name": "FORE RIGHT ",
+    "pts": 95.3,
+    "left": 30
+   },
+   "lose": {
+    "id": 5,
+    "name": "Codys team",
+    "pts": 76.4,
+    "left": 8.1
+   },
+   "margin": 18.9
+  },
+  {
+   "win": {
+    "id": 10,
+    "name": "Trust the Process... Again ",
+    "pts": 95.3,
+    "left": 42.6
+   },
+   "lose": {
+    "id": 2,
+    "name": "4th and Delusional",
+    "pts": 93.4,
+    "left": 12.7
+   },
+   "margin": 1.8
+  }
+ ],
+ "high": {
+  "id": 3,
+  "name": "Fly Eagles Fly ",
+  "pts": 144.3,
+  "left": 5.9,
+  "star": {
+   "id": "3117251",
+   "n": "Christian McCaffrey",
+   "pos": "RB",
+   "nfl": "SF",
+   "act": 28.2
+  }
+ },
+ "low": {
+  "id": 5,
+  "name": "Codys team",
+  "pts": 76.4,
+  "left": 8.1
+ },
+ "close": {
+  "win": {
+   "id": 10,
+   "name": "Trust the Process... Again ",
+   "pts": 95.3,
+   "left": 42.6
+  },
+  "lose": {
+   "id": 2,
+   "name": "4th and Delusional",
+   "pts": 93.4,
+   "left": 12.7
+  },
+  "margin": 1.8
+ },
+ "blow": {
+  "win": {
+   "id": 4,
+   "name": "JAHMYRACLE WORKERS",
+   "pts": 129.2,
+   "left": 9.8
+  },
+  "lose": {
+   "id": 11,
+   "name": "Belt To Ass",
+   "pts": 77.5,
+   "left": 50.1
+  },
+  "margin": 51.7
+ },
+ "mvp": {
+  "player": {
+   "id": "4685472",
+   "n": "Tetairoa McMillan",
+   "pos": "WR",
+   "nfl": "CAR",
+   "act": 34.1
+  },
+  "team": {
+   "id": 8,
+   "name": "The goat ",
+   "pts": 137.5,
+   "left": 11.2
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 11,
+   "name": "Belt To Ass",
+   "pts": 77.5,
+   "left": 50.1
+  },
+  "bench": {
+   "id": "4890973",
+   "n": "Ashton Jeanty",
+   "pos": "RB",
+   "nfl": "LV",
+   "act": 22.5
+  }
+ },
+ "standings": [
+  {
+   "id": 3,
+   "name": "Fly Eagles Fly ",
+   "w": 13,
+   "l": 1,
+   "t": 0,
+   "pf": 1724.6,
+   "odds": 100
+  },
+  {
+   "id": 12,
+   "name": "Rocco's Rowdy Team",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1849.4,
+   "odds": 100
+  },
+  {
+   "id": 9,
+   "name": "Fourth and Freaking Out",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1610.3,
+   "odds": 100
+  },
+  {
+   "id": 2,
+   "name": "4th and Delusional",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1710.4,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Trust the Process... Again ",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1585.6,
+   "odds": 100
+  },
+  {
+   "id": 1,
+   "name": "Dictators Death Squad",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1594.7,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "JAHMYRACLE WORKERS",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1581.5,
+   "odds": 0
+  },
+  {
+   "id": 11,
+   "name": "Belt To Ass",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1587.1,
+   "odds": 0
+  },
+  {
+   "id": 8,
+   "name": "The goat ",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1423.7,
+   "odds": 0
+  },
+  {
+   "id": 7,
+   "name": "My Ball Zach Ertz",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1366.6,
+   "odds": 0
+  },
+  {
+   "id": 6,
+   "name": "FORE RIGHT ",
+   "w": 3,
+   "l": 11,
+   "t": 0,
+   "pf": 1523.4,
+   "odds": 0
+  },
+  {
+   "id": 5,
+   "name": "Codys team",
+   "w": 1,
+   "l": 13,
+   "t": 0,
+   "pf": 1322.4,
+   "odds": 0
+  }
+ ],
+ "next": null
+}
