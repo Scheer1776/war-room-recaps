@@ -1,0 +1,237 @@
+{
+ "clips": [
+  {
+   "id": 50876995,
+   "headline": "Texans deny Eagles on final play to survive on Christmas Eve",
+   "published": "2026-12-25T04:36:12Z",
+   "gameId": "401873140",
+   "playIds": [
+    "4018731404273"
+   ],
+   "duration": 35,
+   "athletes": [
+    {
+     "id": "4426434",
+     "name": "Derek Stingley Jr"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/69343d43-39a5-4895-8da8-2b2b540bfab7/69343d43-39a5-4895-8da8-2b2b540bfab7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/69343d43-39a5-4895-8da8-2b2b540bfab7/69343d43-39a5-4895-8da8-2b2b540bfab7/playlist.m3u8"
+  },
+  {
+   "id": 50876954,
+   "headline": "Houston Texans vs. Philadelphia Eagles: Game Highlights",
+   "published": "2026-12-25T04:27:46Z",
+   "gameId": "401873140",
+   "playIds": [
+    "401873140593"
+   ],
+   "duration": 56,
+   "athletes": [
+    {
+     "id": "4429013",
+     "name": "Tank Bigsby"
+    },
+    {
+     "id": "4432708",
+     "name": "Marvin Harrison Jr"
+    },
+    {
+     "id": "3843945",
+     "name": "Foster Moreau"
+    },
+    {
+     "id": "4426434",
+     "name": "Derek Stingley Jr"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/1fa860ee-9354-490b-8d9d-634399eb8f96/1fa860ee-9354-490b-8d9d-634399eb8f96/playlist.m3u8"
+  },
+  {
+   "id": 50876950,
+   "headline": "Texans take late lead on C.J. Stroud's clutch TD to Marvin Harrison Jr.",
+   "published": "2026-12-25T04:27:07Z",
+   "gameId": "401873140",
+   "playIds": [
+    "4018731404006"
+   ],
+   "duration": 39,
+   "athletes": [
+    {
+     "id": "4432708",
+     "name": "Marvin Harrison Jr"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/ee96fbd5-eaeb-4c1d-8889-4e921d496a58/ee96fbd5-eaeb-4c1d-8889-4e921d496a58.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/ee96fbd5-eaeb-4c1d-8889-4e921d496a58/ee96fbd5-eaeb-4c1d-8889-4e921d496a58/playlist.m3u8"
+  },
+  {
+   "id": 50876874,
+   "headline": "Jake Elliott puts Eagles ahead with FG in the rain",
+   "published": "2026-12-25T04:02:03Z",
+   "gameId": "401873140",
+   "playIds": [
+    "4018731403720"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "3050478",
+     "name": "Jake Elliott"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/7f0b4009-51f1-4bd7-be73-3a9969d156c2/7f0b4009-51f1-4bd7-be73-3a9969d156c2.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/7f0b4009-51f1-4bd7-be73-3a9969d156c2/7f0b4009-51f1-4bd7-be73-3a9969d156c2/playlist.m3u8"
+  },
+  {
+   "id": 50876332,
+   "headline": "Tank Bigsby marches in for an Eagles rushing TD",
+   "published": "2026-12-25T02:11:16Z",
+   "gameId": "401873140",
+   "playIds": [
+    "4018731401270"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "4429013",
+     "name": "Tank Bigsby"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/f03b334f-8dcb-4311-a696-5bd27b142f53/f03b334f-8dcb-4311-a696-5bd27b142f53/playlist.m3u8"
+  },
+  {
+   "id": 50876194,
+   "headline": "C.J. Stroud hits Foster Moreau for impressive Texans TD",
+   "published": "2026-12-25T01:43:11Z",
+   "gameId": "401873140",
+   "playIds": [
+    "401873140593"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "3843945",
+     "name": "Foster Moreau"
+    }
+   ],
+   "teams": [
+    "HOU",
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1225/02380d39-cecc-4715-b063-0b7d511f5dcb/02380d39-cecc-4715-b063-0b7d511f5dcb.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1225/02380d39-cecc-4715-b063-0b7d511f5dcb/02380d39-cecc-4715-b063-0b7d511f5dcb/playlist.m3u8"
+  },
+  {
+   "id": 50874908,
+   "headline": "'You only get one brain': Lawrence details importance of reporting concussions",
+   "published": "2026-12-24T20:40:58Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4360310",
+     "name": "Trevor Lawrence"
+    }
+   ],
+   "teams": [
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1224/ss_20261224_154059090_3805617/ss_20261224_154059090_3805617.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50873742,
+   "headline": "Why Peter Schrager expects Bears to 'throttle' the Packers",
+   "published": "2026-12-24T15:27:07Z",
+   "gameId": "401873141",
+   "playIds": [],
+   "duration": 70,
+   "athletes": [],
+   "teams": [
+    "GB",
+    "CHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1224/ss_20261224_102707882_3805472/ss_20261224_102707882_3805472.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50872930,
+   "headline": "How Shedeur Sanders can secure Browns' QB job moving forward",
+   "published": "2026-12-24T14:11:16Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 63,
+   "athletes": [
+    {
+     "id": "4432762",
+     "name": "Shedeur Sanders"
+    }
+   ],
+   "teams": [
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1224/ss_20261224_091118104_3805442/ss_20261224_091118104_3805442.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50872839,
+   "headline": "Why Louis Riddick expects Bills to represent AFC in the Super Bowl",
+   "published": "2026-12-24T13:37:47Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 67,
+   "athletes": [],
+   "teams": [
+    "BUF",
+    "PIT",
+    "DAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1224/ss_20261224_083748731_3805429/ss_20261224_083748731_3805429.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50871491,
+   "headline": "Cooper DeJean's 'I scored a touchdown' story: Super Bowl LIX",
+   "published": "2026-12-24T06:18:57Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 175,
+   "athletes": [
+    {
+     "id": "4682618",
+     "name": "Cooper DeJean"
+    }
+   ],
+   "teams": [
+    "PHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1224/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1224/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4/playlist.m3u8"
+  }
+ ],
+ "updated": "2026-12-25T07:38:08.975Z"
+}
