@@ -1233,7 +1233,45 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/playlist.m3u8"
+  },
+  {
+   "id": 50894395,
+   "headline": "Saints win big over the Cardinals at home",
+   "published": "2026-12-27T21:25:42Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731481095"
+   ],
+   "duration": 76,
+   "athletes": [
+    {
+     "id": "3054850",
+     "name": "Alvin Kamara"
+    },
+    {
+     "id": "4361370",
+     "name": "Chris Olave"
+    },
+    {
+     "id": "4373626",
+     "name": "Tyler Allgeier"
+    },
+    {
+     "id": "3929645",
+     "name": "Juwan Johnson"
+    },
+    {
+     "id": "4569682",
+     "name": "Audric Estime"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:29:13.997Z"
+ "updated": "2026-12-27T21:31:47.525Z"
 }
