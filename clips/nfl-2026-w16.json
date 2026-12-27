@@ -231,7 +231,839 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1224/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1224/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4/475bb4d5-6d7e-42ff-a8cf-a1fb25c6c4e4/playlist.m3u8"
+  },
+  {
+   "id": 50894143,
+   "headline": "Live on CBS: Shedeur Sanders hits Denzel Boston for a 5-yard TD pass",
+   "published": "2026-12-27T21:03:11Z",
+   "gameId": "401873149",
+   "playIds": [
+    "4018731493861"
+   ],
+   "duration": 54,
+   "athletes": [
+    {
+     "id": "4832800",
+     "name": "Denzel Boston"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/f7ac8e38-83d0-4b15-8ca8-af9ef6182d31/playlist.m3u8"
+  },
+  {
+   "id": 50894013,
+   "headline": "Live on FOX: Kaytron Allen runs through a lane to put Miami ahead",
+   "published": "2026-12-27T20:54:06Z",
+   "gameId": "401873150",
+   "playIds": [
+    "4018731503581"
+   ],
+   "duration": 20,
+   "athletes": [
+    {
+     "id": "4685246",
+     "name": "Kaytron Allen"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/4d05632a-2098-48ca-917b-b36102802454/4d05632a-2098-48ca-917b-b36102802454.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/4d05632a-2098-48ca-917b-b36102802454/4d05632a-2098-48ca-917b-b36102802454/playlist.m3u8"
+  },
+  {
+   "id": 50893765,
+   "headline": "Live on CBS: Jake Moody drills a 64-yard field goal for the Falcons",
+   "published": "2026-12-27T20:36:36Z",
+   "gameId": "401873146",
+   "playIds": [
+    "4018731462709"
+   ],
+   "duration": 19,
+   "athletes": [
+    {
+     "id": "4372066",
+     "name": "Jake Moody"
+    }
+   ],
+   "teams": [
+    "ATL",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e4253f5b-ef10-42a0-acf8-1c35922527da/e4253f5b-ef10-42a0-acf8-1c35922527da.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e4253f5b-ef10-42a0-acf8-1c35922527da/e4253f5b-ef10-42a0-acf8-1c35922527da/playlist.m3u8"
+  },
+  {
+   "id": 50893685,
+   "headline": "Cade Klubnik finds Omar Cooper Jr. for an 11-yard TD",
+   "published": "2026-12-27T20:29:20Z",
+   "gameId": "401873151",
+   "playIds": [
+    "4018731512962"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "4723820",
+     "name": "Omar Cooper Jr"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/e2cb638a-856d-4774-b1e0-3620f1f4f3c7/playlist.m3u8"
+  },
+  {
+   "id": 50893661,
+   "headline": "Live on FOX: Justin Herbert scampers into the end zone for a TD",
+   "published": "2026-12-27T20:28:23Z",
+   "gameId": "401873150",
+   "playIds": [
+    "4018731503042"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "4038941",
+     "name": "Justin Herbert"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/f7540cef-a554-4ef4-a3e4-02126490c057/f7540cef-a554-4ef4-a3e4-02126490c057.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/f7540cef-a554-4ef4-a3e4-02126490c057/f7540cef-a554-4ef4-a3e4-02126490c057/playlist.m3u8"
+  },
+  {
+   "id": 50893588,
+   "headline": "Live on FOX: Spencer Rattler finds Chris Olave for 6-yard TD to extend Saints' lead",
+   "published": "2026-12-27T20:23:10Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731482856"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "4361370",
+     "name": "Chris Olave"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/8d238a29-69b1-42ad-9d0f-df554376b777/8d238a29-69b1-42ad-9d0f-df554376b777.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/8d238a29-69b1-42ad-9d0f-df554376b777/8d238a29-69b1-42ad-9d0f-df554376b777/playlist.m3u8"
+  },
+  {
+   "id": 50893548,
+   "headline": "Live on CBS: Jacoby Brissett throws a 16-yard TD pass to Elijah Sarrat",
+   "published": "2026-12-27T20:19:11Z",
+   "gameId": "401873149",
+   "playIds": [
+    "4018731492567"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "5088338",
+     "name": "Elijah Sarratt"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ddde487f-fa87-4dc7-ae84-a4ec8c12a24b/ddde487f-fa87-4dc7-ae84-a4ec8c12a24b.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/ddde487f-fa87-4dc7-ae84-a4ec8c12a24b/ddde487f-fa87-4dc7-ae84-a4ec8c12a24b/playlist.m3u8"
+  },
+  {
+   "id": 50893430,
+   "headline": "Live on FOX: Chuba Hubbard scores his 20th TD of the season for Panthers",
+   "published": "2026-12-27T20:10:35Z",
+   "gameId": "401873144",
+   "playIds": [
+    "4018731441425"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/6746db53-2fb6-4b22-aea0-d2dfe640889f/6746db53-2fb6-4b22-aea0-d2dfe640889f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/6746db53-2fb6-4b22-aea0-d2dfe640889f/6746db53-2fb6-4b22-aea0-d2dfe640889f/playlist.m3u8"
+  },
+  {
+   "id": 50893406,
+   "headline": "Braelon Allen punches it in the end zone",
+   "published": "2026-12-27T20:09:26Z",
+   "gameId": "401873151",
+   "playIds": [
+    "4018731512438"
+   ],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "4685247",
+     "name": "Braelon Allen"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/85601d17-ef2e-43c1-b99c-1d1451b01af5/85601d17-ef2e-43c1-b99c-1d1451b01af5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/85601d17-ef2e-43c1-b99c-1d1451b01af5/85601d17-ef2e-43c1-b99c-1d1451b01af5/playlist.m3u8"
+  },
+  {
+   "id": 50893249,
+   "headline": "Live on FOX: Rattler, Johnson connect on 42-yard TD to extend Saints' lead",
+   "published": "2026-12-27T19:48:18Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731481095"
+   ],
+   "duration": 20,
+   "athletes": [
+    {
+     "id": "3929645",
+     "name": "Juwan Johnson"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/231057de-749b-4902-9d30-d2fe70989056/231057de-749b-4902-9d30-d2fe70989056.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/231057de-749b-4902-9d30-d2fe70989056/231057de-749b-4902-9d30-d2fe70989056/playlist.m3u8"
+  },
+  {
+   "id": 50893216,
+   "headline": "Live on FOX: Alvin Kamara scores on his first play of the game",
+   "published": "2026-12-27T19:38:51Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731482003"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "3054850",
+     "name": "Alvin Kamara"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/1f69158a-c40d-4295-aca3-0b0b74b436d2/1f69158a-c40d-4295-aca3-0b0b74b436d2.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/1f69158a-c40d-4295-aca3-0b0b74b436d2/1f69158a-c40d-4295-aca3-0b0b74b436d2/playlist.m3u8"
+  },
+  {
+   "id": 50893215,
+   "headline": "Live on FOX: Justin Herbert slings it to Quentin Johnston for a Chargers TD",
+   "published": "2026-12-27T19:37:29Z",
+   "gameId": "401873150",
+   "playIds": [
+    "4018731501635"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4038941",
+     "name": "Justin Herbert"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/26186d24-244e-431b-8824-a8c990b420a5/26186d24-244e-431b-8824-a8c990b420a5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/26186d24-244e-431b-8824-a8c990b420a5/26186d24-244e-431b-8824-a8c990b420a5/playlist.m3u8"
+  },
+  {
+   "id": 50893213,
+   "headline": "Live on FOX: Tyler Allgeier's 16-yard TD brings Cardinals within one",
+   "published": "2026-12-27T19:36:50Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731481722"
+   ],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "4373626",
+     "name": "Tyler Allgeier"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/6df6fd85-e242-4264-87f9-bfc62c546e8e/6df6fd85-e242-4264-87f9-bfc62c546e8e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/6df6fd85-e242-4264-87f9-bfc62c546e8e/6df6fd85-e242-4264-87f9-bfc62c546e8e/playlist.m3u8"
+  },
+  {
+   "id": 50893137,
+   "headline": "Live on FOX: Dolphins fake the reverse as Ollie Gordon II rumbles for a TD",
+   "published": "2026-12-27T19:28:55Z",
+   "gameId": "401873150",
+   "playIds": [
+    "4018731501258"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4711533",
+     "name": "Ollie Gordon II"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/55a766f9-93de-40df-96c1-37dde383bb08/55a766f9-93de-40df-96c1-37dde383bb08.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/55a766f9-93de-40df-96c1-37dde383bb08/55a766f9-93de-40df-96c1-37dde383bb08/playlist.m3u8"
+  },
+  {
+   "id": 50893128,
+   "headline": "Live on CBS: Sean Tucker muscles his way in for the Bucs' second TD",
+   "published": "2026-12-27T19:24:40Z",
+   "gameId": "401873146",
+   "playIds": [
+    "4018731461713"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4430871",
+     "name": "Sean Tucker"
+    }
+   ],
+   "teams": [
+    "ATL",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/dc6eb32a-995c-41cc-974c-97b0cc9e8506/dc6eb32a-995c-41cc-974c-97b0cc9e8506.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/dc6eb32a-995c-41cc-974c-97b0cc9e8506/dc6eb32a-995c-41cc-974c-97b0cc9e8506/playlist.m3u8"
+  },
+  {
+   "id": 50893096,
+   "headline": "Garrett Wilson gets in the end zone for the Jets",
+   "published": "2026-12-27T19:20:27Z",
+   "gameId": "401873151",
+   "playIds": [
+    "4018731511543"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "4569618",
+     "name": "Garrett Wilson"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e94c80a5-ac9c-4927-97c7-10c1991639c0/e94c80a5-ac9c-4927-97c7-10c1991639c0.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e94c80a5-ac9c-4927-97c7-10c1991639c0/e94c80a5-ac9c-4927-97c7-10c1991639c0/playlist.m3u8"
+  },
+  {
+   "id": 50893089,
+   "headline": "Why Adam Rank expects Caleb Williams to bounce back in Week 17",
+   "published": "2026-12-27T19:19:29Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 65,
+   "athletes": [
+    {
+     "id": "4431611",
+     "name": "Caleb Williams"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_141930770_3807317/ss_20261227_141930770_3807317.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50893018,
+   "headline": "Why Tyler Warren should be in fantasy championship lineups",
+   "published": "2026-12-27T19:15:33Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 52,
+   "athletes": [
+    {
+     "id": "4431459",
+     "name": "Tyler Warren"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_141534403_3807314/ss_20261227_141534403_3807314.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50893010,
+   "headline": "Aaron Glenn has a blast throwing challenge flag on Garrett Wilson's grab",
+   "published": "2026-12-27T19:12:51Z",
+   "gameId": "401873151",
+   "playIds": [
+    "4018731511296"
+   ],
+   "duration": 33,
+   "athletes": [
+    {
+     "id": "4569618",
+     "name": "Garrett Wilson"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011/e8dd157a-7ca0-4938-97fa-d1ab6ffbd011/playlist.m3u8"
+  },
+  {
+   "id": 50892998,
+   "headline": "Live on FOX: Watt punches the ball out of Hubbard's hands for a key fumble",
+   "published": "2026-12-27T19:09:54Z",
+   "gameId": "401873144",
+   "playIds": [
+    "401873144273"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "3045282",
+     "name": "TJ Watt"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/92fcf9b9-9113-4b31-97f3-6f0036e50e59/92fcf9b9-9113-4b31-97f3-6f0036e50e59.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/92fcf9b9-9113-4b31-97f3-6f0036e50e59/92fcf9b9-9113-4b31-97f3-6f0036e50e59/playlist.m3u8"
+  },
+  {
+   "id": 50892973,
+   "headline": "Live on FOX: Rattler, Johnson connect on 42-yard TD to extend Saints' lead",
+   "published": "2026-12-27T19:07:49Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731481095"
+   ],
+   "duration": 20,
+   "athletes": [
+    {
+     "id": "3929645",
+     "name": "Juwan Johnson"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/0a4ef99b-7057-48c1-8d09-1248576eb1ff/0a4ef99b-7057-48c1-8d09-1248576eb1ff.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/0a4ef99b-7057-48c1-8d09-1248576eb1ff/0a4ef99b-7057-48c1-8d09-1248576eb1ff/playlist.m3u8"
+  },
+  {
+   "id": 50892963,
+   "headline": "Live on FOX: Audric Estime's 3-yard TD puts Saints ahead",
+   "published": "2026-12-27T19:04:31Z",
+   "gameId": "401873148",
+   "playIds": [
+    "401873148790"
+   ],
+   "duration": 16,
+   "athletes": [
+    {
+     "id": "4569682",
+     "name": "Audric Estime"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/1e42b3f7-e095-49ca-9dbc-57d35b059489/1e42b3f7-e095-49ca-9dbc-57d35b059489.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/1e42b3f7-e095-49ca-9dbc-57d35b059489/1e42b3f7-e095-49ca-9dbc-57d35b059489/playlist.m3u8"
+  },
+  {
+   "id": 50892867,
+   "headline": "Live on FOX: Will Howard's second INT of first quarter comes in the red zone",
+   "published": "2026-12-27T18:56:10Z",
+   "gameId": "401873144",
+   "playIds": [
+    "401873144807"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4243256",
+     "name": "Devin Lloyd"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/0d3aa9b8-0155-4608-8611-8564ad90519f/0d3aa9b8-0155-4608-8611-8564ad90519f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/0d3aa9b8-0155-4608-8611-8564ad90519f/0d3aa9b8-0155-4608-8611-8564ad90519f/playlist.m3u8"
+  },
+  {
+   "id": 50892712,
+   "headline": "Geno Smith jaws at Patriots after sustaining a knee injury",
+   "published": "2026-12-27T18:45:51Z",
+   "gameId": "401873151",
+   "playIds": [],
+   "duration": 37,
+   "athletes": [
+    {
+     "id": "15864",
+     "name": "Geno Smith"
+    }
+   ],
+   "teams": [
+    "NYJ",
+    "NE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e8860593-0930-49a9-89fa-1011b1b6ca1a/e8860593-0930-49a9-89fa-1011b1b6ca1a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e8860593-0930-49a9-89fa-1011b1b6ca1a/e8860593-0930-49a9-89fa-1011b1b6ca1a/playlist.m3u8"
+  },
+  {
+   "id": 50892706,
+   "headline": "Geno Smith finds Isaiah Williams in back of the end zone",
+   "published": "2026-12-27T18:44:24Z",
+   "gameId": "401873151",
+   "playIds": [
+    "401873151380"
+   ],
+   "duration": 30,
+   "athletes": [
+    {
+     "id": "4569371",
+     "name": "Isaiah Williams"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/8cb38af5-600d-47f1-a6d9-e02e2748b2c9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/8cb38af5-600d-47f1-a6d9-e02e2748b2c9/playlist.m3u8"
+  },
+  {
+   "id": 50892619,
+   "headline": "Live on CBS: Justice Hill uses his speed for a 24-yard rushing TD",
+   "published": "2026-12-27T18:27:14Z",
+   "gameId": "401873149",
+   "playIds": [
+    "401873149331"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4038441",
+     "name": "Justice Hill"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/ec233915-1dfe-4eb0-a84a-692d882c5e47/ec233915-1dfe-4eb0-a84a-692d882c5e47/playlist.m3u8"
+  },
+  {
+   "id": 50892572,
+   "headline": "Live on CBS: Ja'Kobi Lane makes a sensational one-handed snag",
+   "published": "2026-12-27T18:21:13Z",
+   "gameId": "401873149",
+   "playIds": [
+    "401873149265"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4870847",
+     "name": "Ja'Kobi Lane"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/748804c6-ea50-419e-a933-02228586dfb7/748804c6-ea50-419e-a933-02228586dfb7/playlist.m3u8"
+  },
+  {
+   "id": 50892571,
+   "headline": "Live on FOX: Will Howard throws INT on his second career pass",
+   "published": "2026-12-27T18:21:09Z",
+   "gameId": "401873144",
+   "playIds": [
+    "401873144134"
+   ],
+   "duration": 34,
+   "athletes": [
+    {
+     "id": "3917853",
+     "name": "Mike Jackson"
+    },
+    {
+     "id": "4429955",
+     "name": "Will Howard"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e69cdd75-016e-4ef5-9388-df491a79de25/e69cdd75-016e-4ef5-9388-df491a79de25.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e69cdd75-016e-4ef5-9388-df491a79de25/e69cdd75-016e-4ef5-9388-df491a79de25/playlist.m3u8"
+  },
+  {
+   "id": 50892570,
+   "headline": "Live on CBS: Baker Mayfield fires dart to Emeka Egbuka for Bucs' first TD",
+   "published": "2026-12-27T18:21:04Z",
+   "gameId": "401873146",
+   "playIds": [
+    "401873146343"
+   ],
+   "duration": 22,
+   "athletes": [
+    {
+     "id": "4567750",
+     "name": "Emeka Egbuka"
+    }
+   ],
+   "teams": [
+    "ATL",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/320031b8-4abd-4539-b4e4-ae8e240c94e8/320031b8-4abd-4539-b4e4-ae8e240c94e8.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/320031b8-4abd-4539-b4e4-ae8e240c94e8/320031b8-4abd-4539-b4e4-ae8e240c94e8/playlist.m3u8"
+  },
+  {
+   "id": 50891978,
+   "headline": "Schefter: This could be a 'potentially historic quarterback offseason'",
+   "published": "2026-12-27T16:41:30Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 103,
+   "athletes": [
+    {
+     "id": "4034849",
+     "name": "Lamar Jackson"
+    },
+    {
+     "id": "4040715",
+     "name": "Jalen Hurts"
+    },
+    {
+     "id": "4432577",
+     "name": "CJ Stroud"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    },
+    {
+     "id": "12483",
+     "name": "Matthew Stafford"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_114132731_3807226/ss_20261227_114132731_3807226.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50891661,
+   "headline": "Tedy Bruschi on Packers: 'This team's not tough and it's not smart'",
+   "published": "2026-12-27T15:43:54Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 125,
+   "athletes": [],
+   "teams": [
+    "GB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_104355846_3807205/ss_20261227_104355846_3807205.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50891495,
+   "headline": "Rapoport: Bears cautiously optimistic Kyle Monangai will return for playoffs",
+   "published": "2026-12-27T15:25:19Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4608686",
+     "name": "Kyle Monangai"
+    }
+   ],
+   "teams": [
+    "CHI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_102520727_3807192/ss_20261227_102520727_3807192.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50891375,
+   "headline": "Will Sean McVay and Matthew Stafford be back with Rams next season?",
+   "published": "2026-12-27T15:03:35Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 45,
+   "athletes": [],
+   "teams": [
+    "LAR"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_100335828_3807182/ss_20261227_100335828_3807182.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50891090,
+   "headline": "Stephen A.: I never believed Vikings would advance deep in playoffs",
+   "published": "2026-12-27T14:16:06Z",
+   "gameId": "401873147",
+   "playIds": [],
+   "duration": 112,
+   "athletes": [],
+   "teams": [
+    "MIN"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/dm_261227_sas_vikigns/dm_261227_sas_vikigns.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50888982,
+   "headline": "Commanders seal win after a Kirk Cousins game-ending INT",
+   "published": "2026-12-27T04:17:18Z",
+   "gameId": "401873147",
+   "playIds": [
+    "4018731473927"
+   ],
+   "duration": 59,
+   "athletes": [
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/b5437701-d1ff-45bf-8312-18b4ea77f208/b5437701-d1ff-45bf-8312-18b4ea77f208.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/b5437701-d1ff-45bf-8312-18b4ea77f208/b5437701-d1ff-45bf-8312-18b4ea77f208/playlist.m3u8"
+  },
+  {
+   "id": 50888965,
+   "headline": "Myles Price's incredible over-the-shoulder snag keeps Vikings' drive alive",
+   "published": "2026-12-27T04:14:43Z",
+   "gameId": "401873147",
+   "playIds": [
+    "4018731473890"
+   ],
+   "duration": 30,
+   "athletes": [
+    {
+     "id": "4430656",
+     "name": "Myles Price"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/127702b5-5342-4c9f-893f-2feb8298ef48/127702b5-5342-4c9f-893f-2feb8298ef48.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/127702b5-5342-4c9f-893f-2feb8298ef48/127702b5-5342-4c9f-893f-2feb8298ef48/playlist.m3u8"
+  },
+  {
+   "id": 50888941,
+   "headline": "Commanders score 17 unanswered points to stun Vikings 17-10",
+   "published": "2026-12-27T04:10:13Z",
+   "gameId": "401873147",
+   "playIds": [
+    "401873147362"
+   ],
+   "duration": 71,
+   "athletes": [
+    {
+     "id": "4575131",
+     "name": "Jacory Croskey-Merritt"
+    },
+    {
+     "id": "4430656",
+     "name": "Myles Price"
+    },
+    {
+     "id": "4426348",
+     "name": "Jayden Daniels"
+    },
+    {
+     "id": "14880",
+     "name": "Kirk Cousins"
+    },
+    {
+     "id": "5081807",
+     "name": "Sonny Styles"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/7083e454-9fb9-4ae7-b40f-b63507f6f7b2/7083e454-9fb9-4ae7-b40f-b63507f6f7b2.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/7083e454-9fb9-4ae7-b40f-b63507f6f7b2/7083e454-9fb9-4ae7-b40f-b63507f6f7b2/playlist.m3u8"
+  },
+  {
+   "id": 50888794,
+   "headline": "Antonio Williams hits the gas for a go-ahead Commanders TD",
+   "published": "2026-12-27T03:48:10Z",
+   "gameId": "401873147",
+   "playIds": [
+    "4018731473352"
+   ],
+   "duration": 27,
+   "athletes": [
+    {
+     "id": "4426348",
+     "name": "Jayden Daniels"
+    },
+    {
+     "id": "5081432",
+     "name": "Antonio Williams"
+    }
+   ],
+   "teams": [
+    "MIN",
+    "WSH"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/fd45aa23-a270-4230-926b-124ed62d5511/fd45aa23-a270-4230-926b-124ed62d5511.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/fd45aa23-a270-4230-926b-124ed62d5511/fd45aa23-a270-4230-926b-124ed62d5511/playlist.m3u8"
   }
  ],
- "updated": "2026-12-25T07:50:45.051Z"
+ "updated": "2026-12-27T21:06:30.007Z"
 }
