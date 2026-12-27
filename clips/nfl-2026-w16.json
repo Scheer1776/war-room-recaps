@@ -1485,7 +1485,41 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/27a80d8d-d8ab-4599-a1c6-0804ce55bc92/27a80d8d-d8ab-4599-a1c6-0804ce55bc92.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/27a80d8d-d8ab-4599-a1c6-0804ce55bc92/27a80d8d-d8ab-4599-a1c6-0804ce55bc92/playlist.m3u8"
+  },
+  {
+   "id": 50894926,
+   "headline": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights",
+   "published": "2026-12-27T22:16:26Z",
+   "gameId": "401873144",
+   "playIds": [
+    "401873144807"
+   ],
+   "duration": 66,
+   "athletes": [
+    {
+     "id": "4243256",
+     "name": "Devin Lloyd"
+    },
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    },
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    },
+    {
+     "id": "5151083",
+     "name": "Will Lee III"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T22:08:25.101Z"
+ "updated": "2026-12-27T22:18:57.141Z"
 }
