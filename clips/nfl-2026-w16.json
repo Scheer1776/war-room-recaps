@@ -1519,7 +1519,24 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/3727916a-e749-4f68-ad02-cf28a7252e19/3727916a-e749-4f68-ad02-cf28a7252e19/playlist.m3u8"
+  },
+  {
+   "id": 50895216,
+   "headline": "Why Khalil Shakir has been feasting in the fantasy playoffs",
+   "published": "2026-12-27T22:48:08Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 51,
+   "athletes": [
+    {
+     "id": "4373678",
+     "name": "Khalil Shakir"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/dm_261227_shakir_fantasy/dm_261227_shakir_fantasy.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-27T22:18:57.141Z"
+ "updated": "2026-12-27T22:53:30.950Z"
 }
