@@ -1625,7 +1625,63 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_175740968_3807610/ss_20261227_175740968_3807610.mp4",
    "hls916": null
+  },
+  {
+   "id": 50895660,
+   "headline": "Live on CBS: Fred Warner somehow comes down with wild INT for the 49ers",
+   "published": "2026-12-27T23:32:07Z",
+   "gameId": "401873153",
+   "playIds": [
+    "4018731532528"
+   ],
+   "duration": 44,
+   "athletes": [
+    {
+     "id": "5086161",
+     "name": "Jaden Dugger"
+    }
+   ],
+   "teams": [
+    "KC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/2df2c6c2-a7bb-4eb3-ba6e-92a3d452f201/2df2c6c2-a7bb-4eb3-ba6e-92a3d452f201.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/2df2c6c2-a7bb-4eb3-ba6e-92a3d452f201/2df2c6c2-a7bb-4eb3-ba6e-92a3d452f201/playlist.m3u8"
+  },
+  {
+   "id": 50895290,
+   "headline": "Is Antonio Williams a starter in fantasy championship week?",
+   "published": "2026-12-27T22:54:34Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 57,
+   "athletes": [
+    {
+     "id": "5081432",
+     "name": "Antonio Williams"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_175435678_3807604/ss_20261227_175435678_3807604.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50895287,
+   "headline": "Why Sean Tucker is a must start in fantasy championship week",
+   "published": "2026-12-27T22:53:38Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 67,
+   "athletes": [
+    {
+     "id": "4430871",
+     "name": "Sean Tucker"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_175339616_3807602/ss_20261227_175339616_3807602.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-27T23:21:12.083Z"
+ "updated": "2026-12-27T23:41:46.814Z"
 }
