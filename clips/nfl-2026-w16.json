@@ -1211,7 +1211,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/2120458d-0ea5-43a4-b01b-55f77d7b9462/2120458d-0ea5-43a4-b01b-55f77d7b9462.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/2120458d-0ea5-43a4-b01b-55f77d7b9462/2120458d-0ea5-43a4-b01b-55f77d7b9462/playlist.m3u8"
+  },
+  {
+   "id": 50894315,
+   "headline": "Drew Allar gives Pittsburgh life with TD on his first drive",
+   "published": "2026-12-27T21:17:46Z",
+   "gameId": "401873144",
+   "playIds": [
+    "4018731444044"
+   ],
+   "duration": 17,
+   "athletes": [
+    {
+     "id": "4714771",
+     "name": "Drew Allar"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/40c53dd2-1931-44ea-b63b-ed8c1b677b2c/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:22:40.245Z"
+ "updated": "2026-12-27T21:29:13.997Z"
 }
