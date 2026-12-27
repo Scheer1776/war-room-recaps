@@ -1271,7 +1271,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/734e0728-493d-4a32-965b-33d76892447f/734e0728-493d-4a32-965b-33d76892447f/playlist.m3u8"
+  },
+  {
+   "id": 50894262,
+   "headline": "Browns tie game in improbable fashion on Derrick Henry's fumble",
+   "published": "2026-12-27T21:14:19Z",
+   "gameId": "401873149",
+   "playIds": [
+    "4018731494055"
+   ],
+   "duration": 46,
+   "athletes": [
+    {
+     "id": "3915535",
+     "name": "Denzel Ward"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/bcf37e35-d233-488b-9219-5cf4c4055500/bcf37e35-d233-488b-9219-5cf4c4055500.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/bcf37e35-d233-488b-9219-5cf4c4055500/bcf37e35-d233-488b-9219-5cf4c4055500/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:31:47.525Z"
+ "updated": "2026-12-27T21:34:18.494Z"
 }
