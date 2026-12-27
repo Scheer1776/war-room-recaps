@@ -1063,7 +1063,37 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/fd45aa23-a270-4230-926b-124ed62d5511/fd45aa23-a270-4230-926b-124ed62d5511.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/fd45aa23-a270-4230-926b-124ed62d5511/fd45aa23-a270-4230-926b-124ed62d5511/playlist.m3u8"
+  },
+  {
+   "id": 50894037,
+   "headline": "Live on FOX: Panthers, Steelers turn ball over three times in four plays",
+   "published": "2026-12-27T20:54:44Z",
+   "gameId": "401873144",
+   "playIds": [
+    "4018731443012"
+   ],
+   "duration": 81,
+   "athletes": [
+    {
+     "id": "4360763",
+     "name": "Brycen Tremayne"
+    },
+    {
+     "id": "3917853",
+     "name": "Mike Jackson"
+    },
+    {
+     "id": "4570044",
+     "name": "Jaquan Brisker"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/8a43836f-3aca-49c7-8de9-c82a67a54a4e/8a43836f-3aca-49c7-8de9-c82a67a54a4e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/8a43836f-3aca-49c7-8de9-c82a67a54a4e/8a43836f-3aca-49c7-8de9-c82a67a54a4e/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:06:30.007Z"
+ "updated": "2026-12-27T21:15:03.111Z"
 }
