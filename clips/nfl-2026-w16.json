@@ -1553,7 +1553,24 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/dm_261227_hampton_fantasy/dm_261227_hampton_fantasy.mp4",
    "hls916": null
+  },
+  {
+   "id": 50895206,
+   "headline": "Why Caleb Douglas is a viable starter in the fantasy championship",
+   "published": "2026-12-27T22:45:11Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 58,
+   "athletes": [
+    {
+     "id": "4869645",
+     "name": "Caleb Douglas"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_174512024_3807589/ss_20261227_174512024_3807589.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-27T23:02:02.441Z"
+ "updated": "2026-12-27T23:12:34.244Z"
 }
