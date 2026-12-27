@@ -1429,7 +1429,63 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/83230f99-b69a-4127-abc9-baa870422db7/83230f99-b69a-4127-abc9-baa870422db7.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/83230f99-b69a-4127-abc9-baa870422db7/83230f99-b69a-4127-abc9-baa870422db7/playlist.m3u8"
+  },
+  {
+   "id": 50894736,
+   "headline": "Live on FOX:  Mendoza all smiles after Jeanty scores opening TD for Raiders",
+   "published": "2026-12-27T22:02:43Z",
+   "gameId": "401873152",
+   "playIds": [
+    "4018731521089"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4890973",
+     "name": "Ashton Jeanty"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/c599956d-fe45-4d94-af52-245075f905e9/c599956d-fe45-4d94-af52-245075f905e9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/c599956d-fe45-4d94-af52-245075f905e9/c599956d-fe45-4d94-af52-245075f905e9/playlist.m3u8"
+  },
+  {
+   "id": 50894729,
+   "headline": "Los Angeles Chargers vs. Miami Dolphins: Game Highlights",
+   "published": "2026-12-27T22:02:20Z",
+   "gameId": "401873150",
+   "playIds": [
+    "4018731501258"
+   ],
+   "duration": 68,
+   "athletes": [
+    {
+     "id": "3051909",
+     "name": "Daniel Carlson"
+    },
+    {
+     "id": "4038941",
+     "name": "Justin Herbert"
+    },
+    {
+     "id": "4711533",
+     "name": "Ollie Gordon II"
+    },
+    {
+     "id": "4685246",
+     "name": "Kaytron Allen"
+    }
+   ],
+   "teams": [
+    "MIA",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/27a80d8d-d8ab-4599-a1c6-0804ce55bc92/27a80d8d-d8ab-4599-a1c6-0804ce55bc92.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/27a80d8d-d8ab-4599-a1c6-0804ce55bc92/27a80d8d-d8ab-4599-a1c6-0804ce55bc92/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:57:52.880Z"
+ "updated": "2026-12-27T22:08:25.101Z"
 }
