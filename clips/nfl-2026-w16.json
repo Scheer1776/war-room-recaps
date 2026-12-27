@@ -1196,7 +1196,22 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/playlist.m3u8"
+  },
+  {
+   "id": 50894310,
+   "headline": "Chargers hold on to win after Dolphins doink 58-yard FG attempt",
+   "published": "2026-12-27T21:17:27Z",
+   "gameId": "401873150",
+   "playIds": [],
+   "duration": 53,
+   "athletes": [],
+   "teams": [
+    "MIA",
+    "LAC"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/2120458d-0ea5-43a4-b01b-55f77d7b9462/2120458d-0ea5-43a4-b01b-55f77d7b9462.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/2120458d-0ea5-43a4-b01b-55f77d7b9462/2120458d-0ea5-43a4-b01b-55f77d7b9462/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:20:08.368Z"
+ "updated": "2026-12-27T21:22:40.245Z"
 }
