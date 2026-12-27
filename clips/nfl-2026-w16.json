@@ -1353,7 +1353,83 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d8a0be7c-205c-498a-80e9-e38aafecf90e/d8a0be7c-205c-498a-80e9-e38aafecf90e.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/d8a0be7c-205c-498a-80e9-e38aafecf90e/d8a0be7c-205c-498a-80e9-e38aafecf90e/playlist.m3u8"
+  },
+  {
+   "id": 50894613,
+   "headline": "Tampa Bay Buccaneers vs. Atlanta Falcons: Game Highlight",
+   "published": "2026-12-27T21:52:44Z",
+   "gameId": "401873146",
+   "playIds": [
+    "401873146343"
+   ],
+   "duration": 55,
+   "athletes": [
+    {
+     "id": "4372066",
+     "name": "Jake Moody"
+    },
+    {
+     "id": "4567750",
+     "name": "Emeka Egbuka"
+    },
+    {
+     "id": "4430871",
+     "name": "Sean Tucker"
+    },
+    {
+     "id": "4890885",
+     "name": "Ayden Garnes"
+    }
+   ],
+   "teams": [
+    "ATL",
+    "TB"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/46fedd52-3d26-4462-b89a-c1e82cec1bd5/46fedd52-3d26-4462-b89a-c1e82cec1bd5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/46fedd52-3d26-4462-b89a-c1e82cec1bd5/46fedd52-3d26-4462-b89a-c1e82cec1bd5/playlist.m3u8"
+  },
+  {
+   "id": 50894607,
+   "headline": "Ravens pick up first win since October in wild one over the Browns",
+   "published": "2026-12-27T21:51:55Z",
+   "gameId": "401873149",
+   "playIds": [
+    "401873149265"
+   ],
+   "duration": 85,
+   "athletes": [
+    {
+     "id": "4697745",
+     "name": "Tyler Loop"
+    },
+    {
+     "id": "3915535",
+     "name": "Denzel Ward"
+    },
+    {
+     "id": "4832800",
+     "name": "Denzel Boston"
+    },
+    {
+     "id": "4038441",
+     "name": "Justice Hill"
+    },
+    {
+     "id": "5088338",
+     "name": "Elijah Sarratt"
+    },
+    {
+     "id": "4870847",
+     "name": "Ja'Kobi Lane"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/83230f99-b69a-4127-abc9-baa870422db7/83230f99-b69a-4127-abc9-baa870422db7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/83230f99-b69a-4127-abc9-baa870422db7/83230f99-b69a-4127-abc9-baa870422db7/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:53:22.599Z"
+ "updated": "2026-12-27T21:57:52.880Z"
 }
