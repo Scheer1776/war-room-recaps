@@ -1570,7 +1570,62 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_174512024_3807589/ss_20261227_174512024_3807589.mp4",
    "hls916": null
+  },
+  {
+   "id": 50895484,
+   "headline": "Live on CBS: Patrick Mahomes slings a pass to Rashee Rice for a Chiefs TD",
+   "published": "2026-12-27T23:13:37Z",
+   "gameId": "401873153",
+   "playIds": [
+    "4018731532185"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "4428331",
+     "name": "Rashee Rice"
+    }
+   ],
+   "teams": [
+    "KC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/83f1bc9c-3c5a-46f4-8b12-df9e4659614d/83f1bc9c-3c5a-46f4-8b12-df9e4659614d.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/83f1bc9c-3c5a-46f4-8b12-df9e4659614d/83f1bc9c-3c5a-46f4-8b12-df9e4659614d/playlist.m3u8"
+  },
+  {
+   "id": 50895347,
+   "headline": "Panthers players face tough fantasy matchup with Seahawks in Week 17",
+   "published": "2026-12-27T22:57:40Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 59,
+   "athletes": [
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    },
+    {
+     "id": "4241416",
+     "name": "Chuba Hubbard"
+    },
+    {
+     "id": "4685472",
+     "name": "Tetairoa McMillan"
+    },
+    {
+     "id": "4695883",
+     "name": "Jalen Coker"
+    },
+    {
+     "id": "4372780",
+     "name": "Tommy Tremble"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_175740968_3807610/ss_20261227_175740968_3807610.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-27T23:12:34.244Z"
+ "updated": "2026-12-27T23:21:12.083Z"
 }
