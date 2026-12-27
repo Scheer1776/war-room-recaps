@@ -1115,7 +1115,88 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/e9660d84-7b0a-402f-8e02-868c057afa3e/e9660d84-7b0a-402f-8e02-868c057afa3e.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/e9660d84-7b0a-402f-8e02-868c057afa3e/e9660d84-7b0a-402f-8e02-868c057afa3e/playlist.m3u8"
+  },
+  {
+   "id": 50894242,
+   "headline": "Bryce Young finds Jalen Coker for a 4th-down TD to extend Carolina's lead",
+   "published": "2026-12-27T21:11:30Z",
+   "gameId": "401873144",
+   "playIds": [
+    "4018731443783"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4685720",
+     "name": "Bryce Young"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/b7df8eb2-f238-4efc-a4ce-256feea7b5d4/b7df8eb2-f238-4efc-a4ce-256feea7b5d4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/b7df8eb2-f238-4efc-a4ce-256feea7b5d4/b7df8eb2-f238-4efc-a4ce-256feea7b5d4/playlist.m3u8"
+  },
+  {
+   "id": 50894180,
+   "headline": "Will Howard gets benched after throwing his 4th INT",
+   "published": "2026-12-27T21:06:28Z",
+   "gameId": "401873144",
+   "playIds": [
+    "4018731443578"
+   ],
+   "duration": 25,
+   "athletes": [
+    {
+     "id": "5151083",
+     "name": "Will Lee III"
+    }
+   ],
+   "teams": [
+    "CAR",
+    "PIT"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/ac43d619-7318-4848-bd59-fd54a1dbb75f/ac43d619-7318-4848-bd59-fd54a1dbb75f/playlist.m3u8"
+  },
+  {
+   "id": 50893998,
+   "headline": "Audric Estimé punches in second TD as Saints pull away from Cardinals",
+   "published": "2026-12-27T20:50:33Z",
+   "gameId": "401873148",
+   "playIds": [
+    "4018731483475"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4569682",
+     "name": "Audric Estime"
+    }
+   ],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/2e699789-7c8d-4fe9-9552-325d18dc9451/2e699789-7c8d-4fe9-9552-325d18dc9451.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/2e699789-7c8d-4fe9-9552-325d18dc9451/2e699789-7c8d-4fe9-9552-325d18dc9451/playlist.m3u8"
+  },
+  {
+   "id": 50893737,
+   "headline": "Superdome crew repaints misaligned hashmarks before Saints game",
+   "published": "2026-12-27T20:35:10Z",
+   "gameId": "401873148",
+   "playIds": [],
+   "duration": 19,
+   "athletes": [],
+   "teams": [
+    "NO",
+    "ARI"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/6a90bd4c-dc1b-4adb-8fba-f509fd22acc7/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:17:36.573Z"
+ "updated": "2026-12-27T21:20:08.368Z"
 }
