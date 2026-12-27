@@ -1331,7 +1331,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
+  },
+  {
+   "id": 50894564,
+   "headline": "Ravens survive with FG in final seconds of OT to beat the Browns",
+   "published": "2026-12-27T21:47:18Z",
+   "gameId": "401873149",
+   "playIds": [
+    "4018731495039"
+   ],
+   "duration": 29,
+   "athletes": [
+    {
+     "id": "4697745",
+     "name": "Tyler Loop"
+    }
+   ],
+   "teams": [
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/d8a0be7c-205c-498a-80e9-e38aafecf90e/d8a0be7c-205c-498a-80e9-e38aafecf90e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/d8a0be7c-205c-498a-80e9-e38aafecf90e/d8a0be7c-205c-498a-80e9-e38aafecf90e/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:48:51.324Z"
+ "updated": "2026-12-27T21:53:22.599Z"
 }
