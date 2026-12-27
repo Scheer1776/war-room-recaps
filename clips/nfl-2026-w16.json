@@ -1293,7 +1293,45 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/bcf37e35-d233-488b-9219-5cf4c4055500/bcf37e35-d233-488b-9219-5cf4c4055500.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/bcf37e35-d233-488b-9219-5cf4c4055500/bcf37e35-d233-488b-9219-5cf4c4055500/playlist.m3u8"
+  },
+  {
+   "id": 50894556,
+   "headline": "New England Patriots vs New York Jets: Game Highlights",
+   "published": "2026-12-27T21:44:53Z",
+   "gameId": "401873151",
+   "playIds": [
+    "401873151380"
+   ],
+   "duration": 68,
+   "athletes": [
+    {
+     "id": "4685413",
+     "name": "Cade Klubnik"
+    },
+    {
+     "id": "4723820",
+     "name": "Omar Cooper Jr"
+    },
+    {
+     "id": "15864",
+     "name": "Geno Smith"
+    },
+    {
+     "id": "4569618",
+     "name": "Garrett Wilson"
+    },
+    {
+     "id": "4685247",
+     "name": "Braelon Allen"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/9ead379a-4918-4543-aa5f-b13a6877c7c9/9ead379a-4918-4543-aa5f-b13a6877c7c9/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T21:34:18.494Z"
+ "updated": "2026-12-27T21:48:51.324Z"
 }
