@@ -1536,7 +1536,24 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/dm_261227_shakir_fantasy/dm_261227_shakir_fantasy.mp4",
    "hls916": null
+  },
+  {
+   "id": 50895293,
+   "headline": "Can Omarion Hampton be trusted in fantasy lineups in Week 17?",
+   "published": "2026-12-27T22:55:03Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 59,
+   "athletes": [
+    {
+     "id": "4685382",
+     "name": "Omarion Hampton"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/dm_261227_hampton_fantasy/dm_261227_hampton_fantasy.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-27T22:53:30.950Z"
+ "updated": "2026-12-27T23:02:02.441Z"
 }
