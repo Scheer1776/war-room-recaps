@@ -1875,7 +1875,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/9e60b9bd-953b-45d4-b333-992249a90f31/9e60b9bd-953b-45d4-b333-992249a90f31.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/9e60b9bd-953b-45d4-b333-992249a90f31/9e60b9bd-953b-45d4-b333-992249a90f31/playlist.m3u8"
+  },
+  {
+   "id": 50896936,
+   "headline": "Live on NBC: Bhayshul Tuten takes it to the edge for a Jags TD",
+   "published": "2026-12-28T01:49:51Z",
+   "gameId": "401873154",
+   "playIds": [
+    "401873154306"
+   ],
+   "duration": 40,
+   "athletes": [
+    {
+     "id": "4882093",
+     "name": "Bhayshul Tuten"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/93ae5a52-b049-40aa-b141-4c26a1509961/93ae5a52-b049-40aa-b141-4c26a1509961.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/93ae5a52-b049-40aa-b141-4c26a1509961/93ae5a52-b049-40aa-b141-4c26a1509961/playlist.m3u8"
   }
  ],
- "updated": "2026-12-28T00:54:36.833Z"
+ "updated": "2026-12-28T01:53:15.066Z"
 }
