@@ -1799,7 +1799,61 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/e8e329fa-22d1-46ec-96cc-b08d11d24339/e8e329fa-22d1-46ec-96cc-b08d11d24339.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/e8e329fa-22d1-46ec-96cc-b08d11d24339/e8e329fa-22d1-46ec-96cc-b08d11d24339/playlist.m3u8"
+  },
+  {
+   "id": 50896236,
+   "headline": "Chiefs bounce back, take down 49ers",
+   "published": "2026-12-28T00:25:23Z",
+   "gameId": "401873153",
+   "playIds": [
+    "4018731532185"
+   ],
+   "duration": 61,
+   "athletes": [
+    {
+     "id": "3139477",
+     "name": "Patrick Mahomes"
+    },
+    {
+     "id": "4567048",
+     "name": "Kenneth Walker III"
+    },
+    {
+     "id": "3129310",
+     "name": "Drue Tranquill"
+    },
+    {
+     "id": "4684432",
+     "name": "Ashton Gillotte"
+    }
+   ],
+   "teams": [
+    "KC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/d4f81611-4871-4291-a29f-0cfd62696045/d4f81611-4871-4291-a29f-0cfd62696045.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/d4f81611-4871-4291-a29f-0cfd62696045/d4f81611-4871-4291-a29f-0cfd62696045/playlist.m3u8"
+  },
+  {
+   "id": 50896059,
+   "headline": "Titans rookie Anthony Hill Jr. mistakenly lines up at QB in Raiders' huddle",
+   "published": "2026-12-28T00:11:03Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 42,
+   "athletes": [
+    {
+     "id": "4870805",
+     "name": "Anthony Hill Jr"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/b7752cf9-1eb3-4adc-994e-6af8c05709fa/b7752cf9-1eb3-4adc-994e-6af8c05709fa.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/b7752cf9-1eb3-4adc-994e-6af8c05709fa/b7752cf9-1eb3-4adc-994e-6af8c05709fa/playlist.m3u8"
   }
  ],
- "updated": "2026-12-28T00:27:29.826Z"
+ "updated": "2026-12-28T00:32:03.615Z"
 }
