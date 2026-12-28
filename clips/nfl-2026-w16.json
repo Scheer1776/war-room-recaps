@@ -1957,7 +1957,231 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_210905051_3807884/ss_20261227_210905051_3807884.mp4",
    "hls916": null
+  },
+  {
+   "id": 50898022,
+   "headline": "Dak Prescott comes up short on fourth down as Jags hold on",
+   "published": "2026-12-28T04:50:47Z",
+   "gameId": "401873154",
+   "playIds": [
+    "4018731544423"
+   ],
+   "duration": 42,
+   "athletes": [
+    {
+     "id": "4429168",
+     "name": "Antonio Johnson"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/a6c1df73-b27c-4907-b8dc-d90fb3685ab9/a6c1df73-b27c-4907-b8dc-d90fb3685ab9.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/a6c1df73-b27c-4907-b8dc-d90fb3685ab9/a6c1df73-b27c-4907-b8dc-d90fb3685ab9/playlist.m3u8"
+  },
+  {
+   "id": 50897991,
+   "headline": "Jaguars take down Cowboys for third straight win",
+   "published": "2026-12-28T04:47:55Z",
+   "gameId": "401873154",
+   "playIds": [
+    "401873154712"
+   ],
+   "duration": 71,
+   "athletes": [
+    {
+     "id": "4429168",
+     "name": "Antonio Johnson"
+    },
+    {
+     "id": "4360310",
+     "name": "Trevor Lawrence"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/d012d8b7-c606-47f0-b3ea-ad21d5bf3e89/d012d8b7-c606-47f0-b3ea-ad21d5bf3e89.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/d012d8b7-c606-47f0-b3ea-ad21d5bf3e89/d012d8b7-c606-47f0-b3ea-ad21d5bf3e89/playlist.m3u8"
+  },
+  {
+   "id": 50897832,
+   "headline": "Ameer Abdullah cuts inside and restores Jags' lead with a TD",
+   "published": "2026-12-28T04:16:27Z",
+   "gameId": "401873154",
+   "playIds": [
+    "4018731543605"
+   ],
+   "duration": 23,
+   "athletes": [
+    {
+     "id": "2576336",
+     "name": "Ameer Abdullah"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/f5831722-6cda-4ec2-a4ef-d20fb60c20dd/f5831722-6cda-4ec2-a4ef-d20fb60c20dd.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/f5831722-6cda-4ec2-a4ef-d20fb60c20dd/f5831722-6cda-4ec2-a4ef-d20fb60c20dd/playlist.m3u8"
+  },
+  {
+   "id": 50897750,
+   "headline": "Sunday's top NFL plays from Week 16",
+   "published": "2026-12-28T04:04:01Z",
+   "gameId": "",
+   "playIds": [
+    "401873149265"
+   ],
+   "duration": 93,
+   "athletes": [
+    {
+     "id": "4569618",
+     "name": "Garrett Wilson"
+    },
+    {
+     "id": "3915535",
+     "name": "Denzel Ward"
+    },
+    {
+     "id": "4426354",
+     "name": "George Pickens"
+    },
+    {
+     "id": "4870847",
+     "name": "Ja'Kobi Lane"
+    }
+   ],
+   "teams": [
+    "NE",
+    "DAL",
+    "JAX",
+    "NYJ",
+    "BAL",
+    "CLE"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_230402263_3808034/ss_20261227_230402263_3808034.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50897610,
+   "headline": "Prescott hits Brevyn Spann-Ford for go-ahead Cowboys TD",
+   "published": "2026-12-28T03:32:38Z",
+   "gameId": "401873154",
+   "playIds": [
+    "4018731542723"
+   ],
+   "duration": 35,
+   "athletes": [
+    {
+     "id": "4360967",
+     "name": "Brevyn Spann-Ford"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/d6083a7e-d047-40fa-82d8-c8e7027917a6/d6083a7e-d047-40fa-82d8-c8e7027917a6.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/d6083a7e-d047-40fa-82d8-c8e7027917a6/d6083a7e-d047-40fa-82d8-c8e7027917a6/playlist.m3u8"
+  },
+  {
+   "id": 50897604,
+   "headline": "New England Patriots vs New York Jets: Game Highlights",
+   "published": "2026-12-28T03:30:54Z",
+   "gameId": "401873151",
+   "playIds": [
+    "401873151380"
+   ],
+   "duration": 57,
+   "athletes": [
+    {
+     "id": "4685413",
+     "name": "Cade Klubnik"
+    },
+    {
+     "id": "4723820",
+     "name": "Omar Cooper Jr"
+    },
+    {
+     "id": "15864",
+     "name": "Geno Smith"
+    },
+    {
+     "id": "4685247",
+     "name": "Braelon Allen"
+    }
+   ],
+   "teams": [
+    "NE",
+    "NYJ"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/01630a28-5044-40cb-a951-272db5ba7b05/01630a28-5044-40cb-a951-272db5ba7b05.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/01630a28-5044-40cb-a951-272db5ba7b05/01630a28-5044-40cb-a951-272db5ba7b05/playlist.m3u8"
+  },
+  {
+   "id": 50897433,
+   "headline": "George Pickens hauls in a highlight-reel snag for his second TD",
+   "published": "2026-12-28T03:03:08Z",
+   "gameId": "401873154",
+   "playIds": [
+    "4018731542222"
+   ],
+   "duration": 32,
+   "athletes": [
+    {
+     "id": "4426354",
+     "name": "George Pickens"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/cb41a5fd-079a-49d4-9c52-970982a8d4a4/cb41a5fd-079a-49d4-9c52-970982a8d4a4.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/cb41a5fd-079a-49d4-9c52-970982a8d4a4/cb41a5fd-079a-49d4-9c52-970982a8d4a4/playlist.m3u8"
+  },
+  {
+   "id": 50897283,
+   "headline": "Prescott finds Pickens on fourth down for a Cowboys TD",
+   "published": "2026-12-28T02:38:12Z",
+   "gameId": "401873154",
+   "playIds": [
+    "4018731541632"
+   ],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "4426354",
+     "name": "George Pickens"
+    },
+    {
+     "id": "2577417",
+     "name": "Dak Prescott"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/d8d1022e-f6e4-4e9c-9805-381bf5da983a/d8d1022e-f6e4-4e9c-9805-381bf5da983a.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/d8d1022e-f6e4-4e9c-9805-381bf5da983a/d8d1022e-f6e4-4e9c-9805-381bf5da983a/playlist.m3u8"
   }
  ],
- "updated": "2026-12-28T02:36:51.436Z"
+ "updated": "2026-12-28T08:00:21.926Z"
 }
