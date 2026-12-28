@@ -1897,7 +1897,50 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/93ae5a52-b049-40aa-b141-4c26a1509961/93ae5a52-b049-40aa-b141-4c26a1509961.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/93ae5a52-b049-40aa-b141-4c26a1509961/93ae5a52-b049-40aa-b141-4c26a1509961/playlist.m3u8"
+  },
+  {
+   "id": 50897017,
+   "headline": "Live on NBC: Lawrence and Meyers connect for a short Jags TD",
+   "published": "2026-12-28T02:01:52Z",
+   "gameId": "401873154",
+   "playIds": [
+    "401873154712"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "3916433",
+     "name": "Jakobi Meyers"
+    },
+    {
+     "id": "4360310",
+     "name": "Trevor Lawrence"
+    }
+   ],
+   "teams": [
+    "DAL",
+    "JAX"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/df4217a9-1289-4099-9c40-725e97a88c59/df4217a9-1289-4099-9c40-725e97a88c59.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/df4217a9-1289-4099-9c40-725e97a88c59/df4217a9-1289-4099-9c40-725e97a88c59/playlist.m3u8"
+  },
+  {
+   "id": 50896957,
+   "headline": "Why Eric Moody calls Ashton Jeanty a 'must start' ahead of fantasy championship week",
+   "published": "2026-12-28T01:54:08Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 65,
+   "athletes": [
+    {
+     "id": "4890973",
+     "name": "Ashton Jeanty"
+    }
+   ],
+   "teams": [],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_205409523_3807867/ss_20261227_205409523_3807867.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-28T01:53:15.066Z"
+ "updated": "2026-12-28T02:05:46.300Z"
 }
