@@ -1755,7 +1755,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/20ea7ca0-f68b-4b40-8dad-38b74f653ff5/20ea7ca0-f68b-4b40-8dad-38b74f653ff5.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/20ea7ca0-f68b-4b40-8dad-38b74f653ff5/20ea7ca0-f68b-4b40-8dad-38b74f653ff5/playlist.m3u8"
+  },
+  {
+   "id": 50896024,
+   "headline": "Patrick Mahomes finds Kenneth Walker III for another Chiefs TD",
+   "published": "2026-12-28T00:07:32Z",
+   "gameId": "401873153",
+   "playIds": [
+    "4018731533494"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4567048",
+     "name": "Kenneth Walker III"
+    }
+   ],
+   "teams": [
+    "KC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/f844738c-d039-402e-a55e-43d4b3e66677/f844738c-d039-402e-a55e-43d4b3e66677.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/f844738c-d039-402e-a55e-43d4b3e66677/f844738c-d039-402e-a55e-43d4b3e66677/playlist.m3u8"
   }
  ],
- "updated": "2026-12-28T00:12:19.202Z"
+ "updated": "2026-12-28T00:24:58.112Z"
 }
