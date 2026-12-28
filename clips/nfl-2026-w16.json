@@ -1853,7 +1853,29 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/b7752cf9-1eb3-4adc-994e-6af8c05709fa/b7752cf9-1eb3-4adc-994e-6af8c05709fa.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/b7752cf9-1eb3-4adc-994e-6af8c05709fa/b7752cf9-1eb3-4adc-994e-6af8c05709fa/playlist.m3u8"
+  },
+  {
+   "id": 50896359,
+   "headline": "Ashton Gillotte seals win for Chiefs by sacking Brock Purdy",
+   "published": "2026-12-28T00:37:04Z",
+   "gameId": "401873153",
+   "playIds": [
+    "4018731533961"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4684432",
+     "name": "Ashton Gillotte"
+    }
+   ],
+   "teams": [
+    "KC",
+    "SF"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/9e60b9bd-953b-45d4-b333-992249a90f31/9e60b9bd-953b-45d4-b333-992249a90f31.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/9e60b9bd-953b-45d4-b333-992249a90f31/9e60b9bd-953b-45d4-b333-992249a90f31/playlist.m3u8"
   }
  ],
- "updated": "2026-12-28T00:32:03.615Z"
+ "updated": "2026-12-28T00:54:36.833Z"
 }
