@@ -1681,7 +1681,81 @@
    "teams": [],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1227/ss_20261227_175339616_3807602/ss_20261227_175339616_3807602.mp4",
    "hls916": null
+  },
+  {
+   "id": 50896030,
+   "headline": "Tennessee Titans vs. Las Vegas Raiders: Game Highlights",
+   "published": "2026-12-28T00:08:33Z",
+   "gameId": "401873152",
+   "playIds": [
+    "4018731521089"
+   ],
+   "duration": 41,
+   "athletes": [
+    {
+     "id": "4426340",
+     "name": "Nakobe Dean"
+    },
+    {
+     "id": "3916148",
+     "name": "Tony Pollard"
+    },
+    {
+     "id": "4890973",
+     "name": "Ashton Jeanty"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/2ca33aa3-ff15-4b1a-a3df-f4ebf91f18ce/playlist.m3u8"
+  },
+  {
+   "id": 50896025,
+   "headline": "Tony Pollard's 1-yard TD brings Titans within six",
+   "published": "2026-12-28T00:07:48Z",
+   "gameId": "401873152",
+   "playIds": [
+    "4018731523896"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "3916148",
+     "name": "Tony Pollard"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/c35ab7bb-a9ee-4201-82a5-9e4ac061e507/c35ab7bb-a9ee-4201-82a5-9e4ac061e507.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/c35ab7bb-a9ee-4201-82a5-9e4ac061e507/c35ab7bb-a9ee-4201-82a5-9e4ac061e507/playlist.m3u8"
+  },
+  {
+   "id": 50895706,
+   "headline": "Nakobe Dean forces a Titans fumble for the Raiders",
+   "published": "2026-12-27T23:34:12Z",
+   "gameId": "401873152",
+   "playIds": [
+    "4018731521619"
+   ],
+   "duration": 30,
+   "athletes": [
+    {
+     "id": "4426340",
+     "name": "Nakobe Dean"
+    }
+   ],
+   "teams": [
+    "TEN",
+    "LV"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1227/20ea7ca0-f68b-4b40-8dad-38b74f653ff5/20ea7ca0-f68b-4b40-8dad-38b74f653ff5.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1227/20ea7ca0-f68b-4b40-8dad-38b74f653ff5/20ea7ca0-f68b-4b40-8dad-38b74f653ff5/playlist.m3u8"
   }
  ],
- "updated": "2026-12-27T23:41:46.814Z"
+ "updated": "2026-12-28T00:12:19.202Z"
 }
