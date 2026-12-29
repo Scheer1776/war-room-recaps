@@ -1,0 +1,288 @@
+{
+ "platform": "espn",
+ "league": "Dylons League 26-27",
+ "week": 16,
+ "myTeamId": 2,
+ "games": [
+  {
+   "win": {
+    "id": 10,
+    "name": "Trust the Process... Again ",
+    "pts": 130.6,
+    "left": 11.6
+   },
+   "lose": {
+    "id": 3,
+    "name": "Fly Eagles Fly ",
+    "pts": 111.7,
+    "left": 28.7
+   },
+   "margin": 18.9
+  },
+  {
+   "win": {
+    "id": 12,
+    "name": "Rocco's Rowdy Team",
+    "pts": 127.9,
+    "left": 0
+   },
+   "lose": {
+    "id": 9,
+    "name": "Fourth and Freaking Out",
+    "pts": 105,
+    "left": 35.6
+   },
+   "margin": 22.9
+  },
+  {
+   "win": {
+    "id": 4,
+    "name": "JAHMYRACLE WORKERS",
+    "pts": 127.4,
+    "left": 11.4
+   },
+   "lose": {
+    "id": 8,
+    "name": "The goat ",
+    "pts": 91.2,
+    "left": 14.8
+   },
+   "margin": 36.2
+  },
+  {
+   "win": {
+    "id": 1,
+    "name": "Dictators Death Squad",
+    "pts": 111.2,
+    "left": 30.5
+   },
+   "lose": {
+    "id": 2,
+    "name": "4th and Delusional",
+    "pts": 90.4,
+    "left": 15.5
+   },
+   "margin": 20.8
+  },
+  {
+   "win": {
+    "id": 11,
+    "name": "Belt To Ass",
+    "pts": 101.5,
+    "left": 43.5
+   },
+   "lose": {
+    "id": 6,
+    "name": "FORE RIGHT ",
+    "pts": 60.9,
+    "left": 52.2
+   },
+   "margin": 40.6
+  },
+  {
+   "win": {
+    "id": 7,
+    "name": "My Ball Zach Ertz",
+    "pts": 89,
+    "left": 28.6
+   },
+   "lose": {
+    "id": 5,
+    "name": "Codys team",
+    "pts": 75.6,
+    "left": 10.6
+   },
+   "margin": 13.5
+  }
+ ],
+ "high": {
+  "id": 10,
+  "name": "Trust the Process... Again ",
+  "pts": 130.6,
+  "left": 11.6,
+  "star": {
+   "id": "4600981",
+   "n": "Pat Bryant",
+   "pos": "WR",
+   "nfl": "DEN",
+   "act": 27.1
+  }
+ },
+ "low": {
+  "id": 6,
+  "name": "FORE RIGHT ",
+  "pts": 60.9,
+  "left": 52.2
+ },
+ "close": {
+  "win": {
+   "id": 7,
+   "name": "My Ball Zach Ertz",
+   "pts": 89,
+   "left": 28.6
+  },
+  "lose": {
+   "id": 5,
+   "name": "Codys team",
+   "pts": 75.6,
+   "left": 10.6
+  },
+  "margin": 13.5
+ },
+ "blow": {
+  "win": {
+   "id": 11,
+   "name": "Belt To Ass",
+   "pts": 101.5,
+   "left": 43.5
+  },
+  "lose": {
+   "id": 6,
+   "name": "FORE RIGHT ",
+   "pts": 60.9,
+   "left": 52.2
+  },
+  "margin": 40.6
+ },
+ "mvp": {
+  "player": {
+   "id": "3116389",
+   "n": "Samaje Perine",
+   "pos": "RB",
+   "nfl": "CIN",
+   "act": 31.6
+  },
+  "team": {
+   "id": 3,
+   "name": "Fly Eagles Fly ",
+   "pts": 111.7,
+   "left": 28.7
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 6,
+   "name": "FORE RIGHT ",
+   "pts": 60.9,
+   "left": 52.2
+  },
+  "bench": {
+   "id": "4373678",
+   "n": "Khalil Shakir",
+   "pos": "WR",
+   "nfl": "BUF",
+   "act": 23.3
+  }
+ },
+ "standings": [
+  {
+   "id": 3,
+   "name": "Fly Eagles Fly ",
+   "w": 13,
+   "l": 1,
+   "t": 0,
+   "pf": 1724.6,
+   "odds": 100
+  },
+  {
+   "id": 12,
+   "name": "Rocco's Rowdy Team",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1849.4,
+   "odds": 100
+  },
+  {
+   "id": 9,
+   "name": "Fourth and Freaking Out",
+   "w": 11,
+   "l": 3,
+   "t": 0,
+   "pf": 1610.3,
+   "odds": 100
+  },
+  {
+   "id": 2,
+   "name": "4th and Delusional",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1710.4,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "Trust the Process... Again ",
+   "w": 8,
+   "l": 6,
+   "t": 0,
+   "pf": 1585.6,
+   "odds": 100
+  },
+  {
+   "id": 1,
+   "name": "Dictators Death Squad",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1594.7,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "JAHMYRACLE WORKERS",
+   "w": 7,
+   "l": 7,
+   "t": 0,
+   "pf": 1581.5,
+   "odds": 0
+  },
+  {
+   "id": 11,
+   "name": "Belt To Ass",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1587.1,
+   "odds": 0
+  },
+  {
+   "id": 8,
+   "name": "The goat ",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1423.7,
+   "odds": 0
+  },
+  {
+   "id": 7,
+   "name": "My Ball Zach Ertz",
+   "w": 5,
+   "l": 9,
+   "t": 0,
+   "pf": 1366.6,
+   "odds": 0
+  },
+  {
+   "id": 6,
+   "name": "FORE RIGHT ",
+   "w": 3,
+   "l": 11,
+   "t": 0,
+   "pf": 1523.4,
+   "odds": 0
+  },
+  {
+   "id": 5,
+   "name": "Codys team",
+   "w": 1,
+   "l": 13,
+   "t": 0,
+   "pf": 1322.4,
+   "odds": 0
+  }
+ ],
+ "next": null
+}
