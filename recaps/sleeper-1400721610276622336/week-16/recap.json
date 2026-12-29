@@ -1,0 +1,255 @@
+{
+ "platform": "sleeper",
+ "league": "JV Gooners ",
+ "week": 16,
+ "myTeamId": 10,
+ "games": [
+  {
+   "win": {
+    "id": 6,
+    "name": "carsonismylilho",
+    "pts": 175.5,
+    "left": 9.8
+   },
+   "lose": {
+    "id": 10,
+    "name": "WhyBebe805",
+    "pts": 125.9,
+    "left": 22.5
+   },
+   "margin": 49.5
+  },
+  {
+   "win": {
+    "id": 9,
+    "name": "Ocho",
+    "pts": 157.2,
+    "left": 8.1
+   },
+   "lose": {
+    "id": 7,
+    "name": "galardih",
+    "pts": 83.2,
+    "left": 33.8
+   },
+   "margin": 74.1
+  },
+  {
+   "win": {
+    "id": 5,
+    "name": "danny879",
+    "pts": 148.2,
+    "left": 71
+   },
+   "lose": {
+    "id": 2,
+    "name": "Shaw has feet for hands ",
+    "pts": 144,
+    "left": 25.9
+   },
+   "margin": 4.3
+  },
+  {
+   "win": {
+    "id": 4,
+    "name": "Pharoh20",
+    "pts": 144.5,
+    "left": 10.2
+   },
+   "lose": {
+    "id": 8,
+    "name": "Nandolor1an15",
+    "pts": 90.4,
+    "left": 28
+   },
+   "margin": 54.1
+  },
+  {
+   "win": {
+    "id": 3,
+    "name": "perez411",
+    "pts": 84.7,
+    "left": 25.4
+   },
+   "lose": {
+    "id": 1,
+    "name": "Steeler Virginity ",
+    "pts": 67.5,
+    "left": 87.7
+   },
+   "margin": 17.2
+  }
+ ],
+ "high": {
+  "id": 6,
+  "name": "carsonismylilho",
+  "pts": 175.5,
+  "left": 9.8,
+  "star": {
+   "id": "9488",
+   "n": "Jaxon Smith-Njigba",
+   "pos": "WR",
+   "nfl": "SEA",
+   "act": 38.2
+  }
+ },
+ "low": {
+  "id": 1,
+  "name": "Steeler Virginity ",
+  "pts": 67.5,
+  "left": 87.7
+ },
+ "close": {
+  "win": {
+   "id": 5,
+   "name": "danny879",
+   "pts": 148.2,
+   "left": 71
+  },
+  "lose": {
+   "id": 2,
+   "name": "Shaw has feet for hands ",
+   "pts": 144,
+   "left": 25.9
+  },
+  "margin": 4.3
+ },
+ "blow": {
+  "win": {
+   "id": 9,
+   "name": "Ocho",
+   "pts": 157.2,
+   "left": 8.1
+  },
+  "lose": {
+   "id": 7,
+   "name": "galardih",
+   "pts": 83.2,
+   "left": 33.8
+  },
+  "margin": 74.1
+ },
+ "mvp": {
+  "player": {
+   "id": "4984",
+   "n": "Josh Allen",
+   "pos": "QB",
+   "nfl": "BUF",
+   "act": 46.6
+  },
+  "team": {
+   "id": 5,
+   "name": "danny879",
+   "pts": 148.2,
+   "left": 71
+  }
+ },
+ "blunder": {
+  "team": {
+   "id": 1,
+   "name": "Steeler Virginity ",
+   "pts": 67.5,
+   "left": 87.7
+  },
+  "bench": {
+   "id": "4892",
+   "n": "Baker Mayfield",
+   "pos": "QB",
+   "nfl": "TB",
+   "act": 27.7
+  }
+ },
+ "standings": [
+  {
+   "id": 5,
+   "name": "danny879",
+   "w": 12,
+   "l": 3,
+   "t": 0,
+   "pf": 2626.8,
+   "odds": 100
+  },
+  {
+   "id": 6,
+   "name": "carsonismylilho",
+   "w": 11,
+   "l": 4,
+   "t": 0,
+   "pf": 2923.8,
+   "odds": 100
+  },
+  {
+   "id": 10,
+   "name": "WhyBebe805",
+   "w": 10,
+   "l": 5,
+   "t": 0,
+   "pf": 2429.8,
+   "odds": 100
+  },
+  {
+   "id": 8,
+   "name": "Nandolor1an15",
+   "w": 9,
+   "l": 6,
+   "t": 0,
+   "pf": 2217.5,
+   "odds": 100
+  },
+  {
+   "id": 2,
+   "name": "Shaw has feet for hands ",
+   "w": 7,
+   "l": 8,
+   "t": 0,
+   "pf": 2293.4,
+   "odds": 100
+  },
+  {
+   "id": 4,
+   "name": "Pharoh20",
+   "w": 7,
+   "l": 8,
+   "t": 0,
+   "pf": 2218,
+   "odds": 100
+  },
+  {
+   "id": 3,
+   "name": "perez411",
+   "w": 6,
+   "l": 9,
+   "t": 0,
+   "pf": 1963.1,
+   "odds": 0
+  },
+  {
+   "id": 9,
+   "name": "Ocho",
+   "w": 6,
+   "l": 9,
+   "t": 0,
+   "pf": 1812.1,
+   "odds": 0
+  },
+  {
+   "id": 1,
+   "name": "Steeler Virginity ",
+   "w": 5,
+   "l": 10,
+   "t": 0,
+   "pf": 2074.4,
+   "odds": 0
+  },
+  {
+   "id": 7,
+   "name": "galardih",
+   "w": 2,
+   "l": 13,
+   "t": 0,
+   "pf": 1340.9,
+   "odds": 0
+  }
+ ],
+ "next": null
+}
