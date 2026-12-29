@@ -2181,7 +2181,195 @@
    ],
    "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1228/d8d1022e-f6e4-4e9c-9805-381bf5da983a/d8d1022e-f6e4-4e9c-9805-381bf5da983a.mp4",
    "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1228/d8d1022e-f6e4-4e9c-9805-381bf5da983a/d8d1022e-f6e4-4e9c-9805-381bf5da983a/playlist.m3u8"
+  },
+  {
+   "id": 50906673,
+   "headline": "Lions fend off Giants for wild win on MNF",
+   "published": "2026-12-29T04:33:02Z",
+   "gameId": "401873155",
+   "playIds": [
+    "4018731551181"
+   ],
+   "duration": 77,
+   "athletes": [
+    {
+     "id": "4429795",
+     "name": "Jahmyr Gibbs"
+    },
+    {
+     "id": "4433970",
+     "name": "JJ McCarthy"
+    },
+    {
+     "id": "3045463",
+     "name": "Chuck Clark"
+    },
+    {
+     "id": "3046779",
+     "name": "Jared Goff"
+    },
+    {
+     "id": "4361050",
+     "name": "Isaiah Likely"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2026/1229/a4a7bc16-97ac-4458-ad3a-68fe4613e2fd/a4a7bc16-97ac-4458-ad3a-68fe4613e2fd.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2026/1229/a4a7bc16-97ac-4458-ad3a-68fe4613e2fd/a4a7bc16-97ac-4458-ad3a-68fe4613e2fd/playlist.m3u8"
+  },
+  {
+   "id": 50906661,
+   "headline": "Giants' Hail Mary attempt fails as Lions hold on for the win",
+   "published": "2026-12-29T04:29:54Z",
+   "gameId": "401873155",
+   "playIds": [],
+   "duration": 47,
+   "athletes": [
+    {
+     "id": "2969939",
+     "name": "Jameis Winston"
+    }
+   ],
+   "teams": [
+    "DET",
+    "NYG"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_232955639_3809167/ss_20261228_232955639_3809167.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50906631,
+   "headline": "Troy Aikman can’t believe there’s no flag for holding on Malik Nabers",
+   "published": "2026-12-29T04:25:39Z",
+   "gameId": "401873155",
+   "playIds": [],
+   "duration": 42,
+   "athletes": [
+    {
+     "id": "4595348",
+     "name": "Malik Nabers"
+    },
+    {
+     "id": "3139387",
+     "name": "DJ Reed"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_232540435_3809162/ss_20261228_232540435_3809162.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50906420,
+   "headline": "Lions mascot 'Roary' gifts Scott Van Pelt a matching wig",
+   "published": "2026-12-29T03:56:00Z",
+   "gameId": "",
+   "playIds": [],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "12689",
+     "name": "Pat McAfee"
+    }
+   ],
+   "teams": [
+    "DET",
+    "NYG"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_225601312_3809122/ss_20261228_225601312_3809122.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50906327,
+   "headline": "J.J. McCarthy finds Isaiah Likely wide-open for a Giants TD",
+   "published": "2026-12-29T03:42:13Z",
+   "gameId": "401873155",
+   "playIds": [
+    "4018731553086"
+   ],
+   "duration": 35,
+   "athletes": [
+    {
+     "id": "4361050",
+     "name": "Isaiah Likely"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_224214114_3809100/ss_20261228_224214114_3809100.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50905913,
+   "headline": "J.J. McCarthy takes huge hit trying to take it himself near goal line",
+   "published": "2026-12-29T02:46:50Z",
+   "gameId": "401873155",
+   "playIds": [],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4433970",
+     "name": "JJ McCarthy"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214651100_3808992/ss_20261228_214651100_3808992.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50905893,
+   "headline": "J.J. McCarthy finds Jalin Hyatt for outstanding catch",
+   "published": "2026-12-29T02:44:02Z",
+   "gameId": "401873155",
+   "playIds": [
+    "4018731551985"
+   ],
+   "duration": 50,
+   "athletes": [
+    {
+     "id": "4692590",
+     "name": "Jalin Hyatt"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_214403655_3808979/ss_20261228_214403655_3808979.mp4",
+   "hls916": null
+  },
+  {
+   "id": 50905854,
+   "headline": "Jahmyr Gibbs blows by Giants' defense for his second TD",
+   "published": "2026-12-29T02:34:46Z",
+   "gameId": "401873155",
+   "playIds": [
+    "4018731551807"
+   ],
+   "duration": 24,
+   "athletes": [
+    {
+     "id": "4429795",
+     "name": "Jahmyr Gibbs"
+    }
+   ],
+   "teams": [
+    "NYG",
+    "DET"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/2026/1228/ss_20261228_213446933_3808966/ss_20261228_213446933_3808966.mp4",
+   "hls916": null
   }
  ],
- "updated": "2026-12-28T13:31:42.777Z"
+ "updated": "2026-12-29T08:08:30.578Z"
 }
