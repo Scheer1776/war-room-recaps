@@ -1,0 +1,167 @@
+{
+ "clips": [
+  {
+   "id": 50935551,
+   "headline": "Bengals beat Ravens in OT to clinch AFC North title",
+   "published": "2027-01-01T04:55:29Z",
+   "gameId": "401873156",
+   "playIds": [
+    "401873156420"
+   ],
+   "duration": 77,
+   "athletes": [
+    {
+     "id": "2578570",
+     "name": "Jacoby Brissett"
+    },
+    {
+     "id": "4368003",
+     "name": "Andrei Iosivas"
+    },
+    {
+     "id": "3915511",
+     "name": "Joe Burrow"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/43aab8e7-994a-4366-bfac-b8842e258cc3/43aab8e7-994a-4366-bfac-b8842e258cc3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/43aab8e7-994a-4366-bfac-b8842e258cc3/43aab8e7-994a-4366-bfac-b8842e258cc3/playlist.m3u8"
+  },
+  {
+   "id": 50935540,
+   "headline": "Dexter Lawrence seals the Bengals victory with a game winning sack",
+   "published": "2027-01-01T04:53:03Z",
+   "gameId": "401873156",
+   "playIds": [
+    "4018731564663"
+   ],
+   "duration": 28,
+   "athletes": [
+    {
+     "id": "4035483",
+     "name": "Dexter Lawrence II"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/09e3f2b1-7c72-4715-8553-673810975830/09e3f2b1-7c72-4715-8553-673810975830.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/09e3f2b1-7c72-4715-8553-673810975830/09e3f2b1-7c72-4715-8553-673810975830/playlist.m3u8"
+  },
+  {
+   "id": 50935487,
+   "headline": "Joe Burrow finds Andrei Iosivas for go-ahead TD in OT",
+   "published": "2027-01-01T04:47:00Z",
+   "gameId": "401873156",
+   "playIds": [
+    "4018731564502"
+   ],
+   "duration": 26,
+   "athletes": [
+    {
+     "id": "4368003",
+     "name": "Andrei Iosivas"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/3ac6b023-97db-43ce-8256-2df75dd82a97/3ac6b023-97db-43ce-8256-2df75dd82a97.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/3ac6b023-97db-43ce-8256-2df75dd82a97/3ac6b023-97db-43ce-8256-2df75dd82a97/playlist.m3u8"
+  },
+  {
+   "id": 50935291,
+   "headline": "Ja'Marr Chase and Joe Burrow team up for third TD to tie game",
+   "published": "2027-01-01T04:16:41Z",
+   "gameId": "401873156",
+   "playIds": [
+    "4018731563815"
+   ],
+   "duration": 41,
+   "athletes": [
+    {
+     "id": "4362628",
+     "name": "Ja'Marr Chase"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/46e588e1-0788-48ab-8b2a-57845c2957b3/46e588e1-0788-48ab-8b2a-57845c2957b3.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/46e588e1-0788-48ab-8b2a-57845c2957b3/46e588e1-0788-48ab-8b2a-57845c2957b3/playlist.m3u8"
+  },
+  {
+   "id": 50935035,
+   "headline": "Gage Larvadain scores wild TD for Ravens",
+   "published": "2027-01-01T03:26:47Z",
+   "gameId": "401873156",
+   "playIds": [
+    "4018731562562"
+   ],
+   "duration": 36,
+   "athletes": [
+    {
+     "id": "4877203",
+     "name": "Gage Larvadain"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/a9223638-2e22-474d-b134-ce445d2d24ff/a9223638-2e22-474d-b134-ce445d2d24ff.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/a9223638-2e22-474d-b134-ce445d2d24ff/a9223638-2e22-474d-b134-ce445d2d24ff/playlist.m3u8"
+  },
+  {
+   "id": 50934776,
+   "headline": "Ja'Marr Chase ties it up with his second TD for the Bengals",
+   "published": "2027-01-01T02:47:09Z",
+   "gameId": "401873156",
+   "playIds": [
+    "4018731561954"
+   ],
+   "duration": 18,
+   "athletes": [
+    {
+     "id": "4362628",
+     "name": "Ja'Marr Chase"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/490be123-7f30-4f62-935a-1037bc086d92/490be123-7f30-4f62-935a-1037bc086d92.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/490be123-7f30-4f62-935a-1037bc086d92/490be123-7f30-4f62-935a-1037bc086d92/playlist.m3u8"
+  },
+  {
+   "id": 50934720,
+   "headline": "Derrick Henry runs in untouched for his second TD",
+   "published": "2027-01-01T02:40:29Z",
+   "gameId": "401873156",
+   "playIds": [
+    "4018731561735"
+   ],
+   "duration": 21,
+   "athletes": [
+    {
+     "id": "3043078",
+     "name": "Derrick Henry"
+    }
+   ],
+   "teams": [
+    "CIN",
+    "BAL"
+   ],
+   "mp4": "https://espnmedia-cdn.akamaized.net/espn/media/16x9/wsc/2027/0101/805d9081-cdfa-4ee6-af63-9ffd8de4c05e/805d9081-cdfa-4ee6-af63-9ffd8de4c05e.mp4",
+   "hls916": "https://cmp-espn.media.dssott.com/opp/hls/espn/9x16/wsc/2027/0101/805d9081-cdfa-4ee6-af63-9ffd8de4c05e/805d9081-cdfa-4ee6-af63-9ffd8de4c05e/playlist.m3u8"
+  }
+ ],
+ "updated": "2027-01-01T08:10:01.819Z"
+}
